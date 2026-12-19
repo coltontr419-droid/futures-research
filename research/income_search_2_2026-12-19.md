@@ -860,3 +860,15 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 4. Atlassian Forge dashboard gadgets / Fiverr gigs — MEDIUM-LOW (unchanged).
 - WATCH: Samsung Themes window, Meta Horizon's new bonus programme, Reddit Developer Funds' next cycle, TikTok Minis terms, ChatGPT digital goods, aescripts (70 %, data thin).
 - Round 2b closed: Garmin IQ, Nexus DP, MSFS, TV apps, Roll20/Foundry, Superhive, TrainingPeaks (credentials), embroidery, Silhouette/Design Bundles, fonts, HubSpot themes, FlutterFlow, Autodesk (licence), XR stores, Playdate, toolbox talks, Nimble Fox/Sandbox, VRChat. Atomm is parked (needs a laser).
+
+### 136. Snapchat AR Lenses: Lens+ Payouts + Top Performer Payouts — **MEDIUM, new third-slot candidate**
+- **How it pays (official Lens Studio docs, read 12-19):**
+  - *Lens+ Payouts* (launched 10-16-2025): a revenue share "based on engagement they receive from Lens+ and Platinum subscribers", scored per Lens and reset monthly, with a minimum Lens+ score of 100 per month, **"no limits"** on rewards per Lens, and the pool split by community performance. **No application any more** ("you no longer need to apply"); 18+; **the US is eligible**. Payouts are posted on the 5th of each month via Hyperwallet; $100 minimum withdrawal.
+  - *Top Performer Payouts*: ≥ 15,000 unique posters in qualified regions (US/UK/FR/DE/CA/AU …) within 90 days of submission; excludes simple filters, frames and duplicates. Snap's 11-2025 blog: Top Performer creators have earned > $1M in total.
+  - Third-party report: **≈ $1M in one month (June) through Lens+ Payouts to > 1,000 creators; > 100 creators earned > $1k that month; top creators > $10k in a single month.**
+- **AI fit:** generative AI lenses that run on Snap's servers ("AI Clips", "Morphing Dreams" types) **are published as Exclusive (Lens+) by default**, so Snap is actively pushing AI lenses into the paid tier. Easy Lens (prompt → lens) works for the payout programmes; Lens Studio has AI tools. **Snap distributes lenses itself** (Lens Explorer, Spotlight), so no marketing and no talking to people.
+- **Limits:** 10 Lenses/month for payouts without a subscription; **150/month with Lens+ or Platinum** (≈ $9–16/mo, inside the budget); daily anti-spam limits; Easy Lens lenses can't be updated.
+- **Fit with the rules:** cost ≈ $0–16/mo; Lens Studio runs on Windows (the user's PC); signal comes fast (lens analytics daily, first payout result the following month); dashboard money counts; no face or voice needed.
+- **Numbers:** if ≈ 10 % of paid creators clear $1k/mo, reaching $3.3k/mo means roughly the top 2–3 % of lens creators. That's a hit-driven pool (≈ $12M/yr), but with no curation gate and Snap pushing distribution.
+- **Risks:** a proprietary, opaque formula that can change; pool dilution as AI lenses flood in; Snap's platform risk; "all payout decisions are final".
+- **Next step if chosen:** read the Top Performer terms for amounts; build 10 lenses in month 1 (AI-generative types first), track Lens+ score per lens, and keep making the formats that work.
