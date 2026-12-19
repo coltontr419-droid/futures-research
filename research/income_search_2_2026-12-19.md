@@ -962,3 +962,15 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - **Tensor.art** (TensorHub, launched 02-2026): pays weekly by run count and unique users. Incentives were restructured into 3 tracks on 07-22-2026. No rates published.
 - **SeaArt**: an incentive programme open to all, plus creator subscriptions at a 70/30 split (500+ followers required), and AI-character chat credits at 10% then 5%. "Top creators earn thousands" (36Kr 01-2026) is a claim, not data.
 - The pools are tiny next to Snap's $1.8M a month, and these are crowded hobbyist and NSFW-leaning communities. Not worth a stream.
+
+### 146. Mobile-publisher prototype tests (Voodoo / Homa / Supersonic / SayGames / Kwalee) — LOW-MEDIUM, as a follow-on to #1 only
+- How it works: you send a 30-second gameplay video or an APK/IPA. The publisher cuts 2–5 ad creatives and runs a **free CPI test on iOS US** (a few hundred to about $2k of its own spend, 3–7 days). Pass bars quoted (gametactics.io and others):
+  - hypercasual: CPI under $0.30–0.50 and D1 above 40%;
+  - another publisher: CPI under $0.90, D1 above 25%, 8+ ad impressions on D0.
+  - If it passes, the publisher pays for user acquisition and you get a revenue share (terms not public, set per deal).
+- Problems:
+  - Hypercasual is shrinking; publishers now want **hybrid-casual** (meta-progression, IAP), which takes months of work per title.
+  - Pass rates are traditionally around 1–3% of prototypes.
+  - Deals mean contracts and ongoing back-and-forth with a publishing manager (text and Discord, but still a relationship).
+  - The work is in Unity/mobile, which is heavier for AI than HTML5.
+- **Synergy:** Poki's exclusivity leaves app stores to the developer. So a #1 game that **already proved itself on Poki** (playtime above 3 minutes and good CTR) can be sent as a video to these publishers' free CPI tests. That uses their money to find a mobile upside. Only worth it for proven titles; don't treat it as a stream of its own.
