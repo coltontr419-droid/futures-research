@@ -778,3 +778,11 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 ### 119. Autodesk App Store (AutoCAD/Revit plug-ins) — LOW (licence cost)
 - ≈ 4,000 apps (2022), Revit ≈ 1,200 and AutoCAD ≈ 960; professional buyers with budgets; payment via PayPal/BlueSnap; split unconfirmed. Blocker: developing and testing needs a Revit or AutoCAD licence (≈ $2–3k/yr; only a 30-day trial) → over budget. CLOSED unless the user has a licence.
+- (#118 update) aescripts' author page (old subdomain, dated 01-2025) says aescripts takes **a flat 30 % commission with no other fees** (≈ 70 % to the developer); entry is curated ("if we accept your tool, it is because we believe it will succeed with our audience"); aescripts provides the licensing system. Its site blocks automated fetches (403), so the AI policy is still unknown. Stays MEDIUM-LOW. Good fit if the user ever wants a dev-tool niche: small buyer pool, but professionals who pay $20–100 per tool.
+
+### 120. TrainingPeaks training-plan store (endurance plans) — LOW-MEDIUM
+- A marketplace with built-in buyers (endurance athletes); TrainingPeaks takes 30 %; minimum $4.95, at least 7 workouts; monthly payouts. Promo figures: "$10,000+ monthly" for top sellers, 70k+ plans sold in 2023. Unverified: Garmin bought TrainingPeaks on 07-22-2026 (one third-party site).
+- The catch: buyers choose by **coach credentials and reputation**. An AI-written plan under an uncredentialled persona sells poorly, and inventing credentials would be deceptive (not an option). Works only if the user has real endurance-sport credibility. No AI policy found. PARKED.
+
+### 121. Machine-embroidery design files — LOW
+- A mature, price-sensitive Etsy market (shops with 22k–43k sales since 2018–21; files ≈ $3.99); auto-digitizing costs ≈ $12/mo but produces jump-stitch and tension errors that buyers check for; sellers advertise "100 % manually digitized". AI's weakness is the product's main quality factor. CLOSED.
