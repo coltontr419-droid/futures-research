@@ -672,3 +672,11 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - Income spread (2026 summaries): committed indie median ≈ $13.5k/yr; all-author median ≈ $2k/yr; 44 % of indies earn < $100/mo. Japanese reports on new mass-AI catalogues: ¥393 for 6 books, ¥0 in the launch month, ¥30k/mo for 5 books. **Mass catalogues fail; series quality is what counts.**
 - Disclosure: if AI wrote the text it counts as "AI-generated", even after heavy editing (Amazon). Declare it honestly; disclosure isn't shown to buyers.
 - No change to the MEDIUM-LOW rating; supports "1 genre, 1 pen name, a real series, better than average quality, not volume".
+
+### 105. Meta Horizon Worlds (mobile worlds + Creator Fund) — MEDIUM-LOW, WATCH as a possible #3
+- How it pays: the $50M Creator Fund (from 02-2025) pays **monthly bonuses by share of the ecosystem**: time spent on mobile (weighted highest), time on headset, retention, and in-world purchases. Opt-in each month; amounts vary. Members of the creator program can also sell items, levels and power-ups. Meta's own editor has gen-AI that builds layouts, audio, TypeScript and textures from prompts (AI-built content is expected).
+- Evidence: mobile-only worlds went from 0 to **2,000+** in a year (Meta); one report says **≈ 100 creators earned six figures in 2025** (unverified; Meta gives no figures). If true, about 5 % of the field is at six figures, a better ratio than most channels in this search.
+- Risks: Reality Labs cut ≈ 10 % of staff in 01-2026 and up to 30 % of spending; Horizon Worlds is being split off as a phone app competing with Roblox; a forum thread asks about "2026 competitions after budget changes" (competitions may be cut); the fund's 2026 size is unconfirmed. Platform risk is high.
+- Hardware: the desktop editor is likely Windows-only (Meta's simulator and Link tools are). The user has a Chromebook → would need a cloud Windows VM with a GPU (≈ $0.5–1/h; 14 h/wk ≈ $7–14/wk, inside the $100/wk budget) or a borrowed PC.
+- Signal speed: bonus payouts are monthly, and visits and time spent show in the dashboard within days of publishing.
+- Verdict: higher upside than #3 (Atlassian/Fiverr) if the 2026 fund is still paying, but it depends on Meta. Next step: confirm the 2026 bonus programme and the editor's OS requirements before choosing.
