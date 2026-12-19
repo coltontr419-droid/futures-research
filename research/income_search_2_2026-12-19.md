@@ -598,3 +598,15 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 ### 91. Free online tool sites (calculators, converters) + display ads — LOW-MEDIUM, too slow
 - For: tools hold up against AI Overviews better than articles (Ahrefs). One converter page gets ≈ 31k US visits/mo (Clockify's military-time converter); RPM $2–10 (vendor estimates).
 - Against: the space is already flooded with AI-built tool sites (the results themselves are full of *.pages.dev calculator clones). A new domain needs 6–12 months to rank, which fails the "trend in 1–2 weeks" rule. At ≈ $150/mo per winning page, $3.3k/mo needs 20+ winning pages. Same reason as #-SEO earlier: CLOSED for this search.
+
+### 92. AI agent marketplaces (GPT Store, agent stores, Hugging Face) — LOW
+- The GPT Store rev-share (US builders, engagement-based) is called "sobering" in practice (agentmarketcap 04-2026). Hugging Face pays nothing per query. Other agent marketplaces are early, and their figures are their own marketing. ChatGPT apps (#-earlier) remain the only WATCH item here. CLOSED.
+
+### 93. Add-on to #1: Google H5 Games Ads (AdSense for your own game site)
+- Rewarded and interstitial ads inside HTML5 games on your own domain; you apply, approval isn't guaranteed, and an approved AdSense account is required. Fits #1's "direct traffic = 100 % to us" leg (Poki pays 100 % on traffic we send it, so own-domain ads are mostly useful for games Poki declines). Low priority.
+
+### 94. Overwolf in-game apps (desktop overlays for PC games) — MEDIUM-LOW, blocked by hardware
+- Money is real: Overwolf paid ≈ $400M to "in-game creators" in 2026 (> $1.2B lifetime; announced 11-2026). But most of that is Tebex (server stores for GTA/FiveM, Minecraft) and CurseForge mods, not apps. An older TechCrunch piece: some app developers earn $100k–$1M/yr from ads.
+- Process: app proposal must be approved → build → Overwolf QA → ads + Payoneer. Overwolf's growth programs want ≥ 500 DAU, 50 % week-2 retention for 4 weeks and a rating ≥ 4. No published split.
+- Blockers: apps run on Windows next to live PC games; the user has a Chromebook, so the app can't be tested on the target platform (would need a Windows box or a cloud VM with a GPU and the game). Popular games already have big established apps (Porofessor, Blitz, Mobalytics); a niche game companion would need game knowledge and taste. 1–2-week trend not realistic (proposal approval plus QA).
+- Verdict: PARKED unless the user has Windows gaming hardware.
