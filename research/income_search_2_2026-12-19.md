@@ -294,7 +294,7 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 ### 65. New 2026 creator programs sweep — nothing fits
 - Picsart pays by engagement on social campaign posts (social posting). X OCR excludes automated content (#3). YouTube raises YPP thresholds for new channels from 02-2027 (YouTube gets harder). Amaze is a commerce platform (not a fit).
 
-## RUNNING RANKING (updated 12-19 ≈ 1:50 PM; for the user's return)
+## RUNNING RANKING (updated 12-19 ≈ 1:40 PM; for the user's return)
 1. **AI-built HTML5 web-game portfolio** (Poki fit tests → Poki/CrazyGames/Playgama Bridge → YouTube Playables, MSN, Discord, Telegram, own Wrap site). MEDIUM.
    - $0 cost. Poki's 500-player fit test gives a signal within days.
    - Hit-driven at ≈ €1–5 per 1k plays, so $3.3k/mo needs ≈ 0.7–2.7M plays/mo.
@@ -462,7 +462,7 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - **Playgama has an MCP server, so an agent can publish directly from Claude Code.** That's a fully automatable pipeline for the overflow outlets.
   - Commentators note there's no retention or revenue data yet showing AI-made games can sustain a business.
 
-## RUNNING RANKING v2 (12-19 ≈ 2:15 PM) — supersedes v1 above
+## RUNNING RANKING v2 (12-19 ≈ 1:50 PM) — supersedes v1 above
 1. **Poki-first AI-built web games** — MEDIUM, best evidence found.
    - Poki is curated: ≈ 600 developers share 1B plays/mo. Top developers make $50k–1M/yr. A solo developer made ≈ six figures from 2 games. Poki likely pays ≈ $3–10 per 1k plays.
    - Free player and web fit tests give the 1–2-week trend signal.
@@ -511,3 +511,33 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - **Admin notes for all streams:**
   - Every platform needs a W-9 tax interview before the first payout. The 2026 1099-NEC threshold is $2,000 (up from $600). The 1099-K threshold is reportedly back to $20k/200 transactions (verify with the IRS). All income is taxable whether or not a form arrives.
   - No Texas-specific restrictions were found for KDP or the game portals; Texas has no state income tax.
+- #27 YouTube Playables, more detail:
+  - Applying directly takes **5–6 months for approval** (Mediacube), so publishers are the practical route. Mediacube runs 50+ titles at ≈ 16M plays/day and is in the revenue pilot. Playgama is another route.
+  - Ads are pre-roll (automatic), interstitial and rewarded. No third-party SDKs or external calls are allowed, and audio must mute on pause.
+  - Pilot markets: US, CA, UK, AU, IN, MY, TR. CPM is said to be higher than most web portals, with no number given. Splits depend on the title.
+  - Fits the same HTML5 builds. Submit any game that passes Poki's or CrazyGames' tests to Playables through Playgama or Mediacube.
+- #40 add-on: LitRPG / progression fantasy follows a known path from a free Royal Road serial to Patreon early-access chapters to KU and Audible (Dungeon Crawler Carl, He Who Fights with Monsters). But Royal Road readers filter out the AI tag, and Patreon needs fan contact. For us, only the KU end applies, so this belongs in #6.
+
+## FIRST-2-WEEKS PLAN (draft; nothing bought, no accounts opened; needs the user's yes)
+**Games (stream 1):**
+- **Days 1–3:** I build 3 small Phaser or PixiJS prototypes in the scratch repo: hypercasual, physics puzzle and word game. Each follows the rules: portrait mode, < 8 MB, hook within seconds, no text tutorial.
+- **Days 3–5:** the user plays each for ≈ 20 min and picks a direction. I polish the art by editing it, not shipping raw AI output.
+- **Week 2:**
+  - The user creates a Poki developer account and a CrazyGames developer account (KYC, real name, W-9).
+  - Poki: 10 playtest recordings, then the 500-player fit test, which gives the signal within days.
+  - CrazyGames Basic Launch for the games Poki doesn't want, which gives the 7–21-day signal.
+  - The word game also goes to the Arkadium form.
+- **Kill or keep:** Poki ≥ 3 min average with ≥ 25 % of players over 3 min; CrazyGames ≥ 10 min average, D1 ≥ 10 %, conversion ≥ 80 %.
+
+**KDP (stream 2):**
+- **Days 1–2:** pick a cozy fantasy or cozy mystery sub-niche from bestseller-list research; I draft the series bible.
+- **Days 3–7:** I draft book 1 (≈ 50–60k words) with Claude; the user reviews ≈ 3–4 h.
+- **Week 2:**
+  - The user opens a KDP account under a pen name (KYC, W-9).
+  - Cover: an AI cover edited by hand.
+  - Publish book 1 in KDP Select, ticking the AI disclosure for text and cover.
+- **Signal:** KU page reads in the dashboard within days of launch, though with no ads early volume may be ≈ 0, so judge on books 1–3.
+- **Cost:** $0–30.
+
+**Stream 3:** decide after the 2-week read; the Atlassian chart gadget or Fiverr.
+- #6 launch visibility: BookBub's "New in Kindle Unlimited" email feature is a paid launch placement, i.e. a paid ad. That's excluded unless the user approves a one-off within the $100/wk budget. With no promotion, a debut book from a new pen name may get close to zero reads, and organic visibility mostly comes from series read-through and also-boughts after books 3–5.
