@@ -814,3 +814,9 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 ### 128. Playdate Catalog (Panic's curated handheld store) — LOW
 - Curated, low competition, and anyone can submit through a form; Panic keeps 25 %; average price $5.94 (02-2026). But all developers combined made **$1.04M from 289k sales over ≈ 2 years** (04-2025), about $40k/mo across the whole store; ≈ 95k devices sold. Far too small for $3.3k/mo except for a top hit. CLOSED.
+
+### 129. Niche subscription apps found through app-store search (no ads) — MEDIUM-LOW (re-opened from the earlier app-store LOW)
+- Re-check with the niche lens: a review-gap analysis by a vendor (BigIdeasDB, 136,898 reviews across 7,758 apps) finds niches with only **29–128 apps each** and 11–15 critical reviews per app (hyperlocal weather, offline trail navigation, family-sync meal planning). AppScout's own console claims a crochet/knitting tracker at $500k/mo and a **worship-pads app (ambient pads for church musicians) at ≈ $20k/mo on 6k downloads** (unverified). Underserved groups named: seniors, tradespeople, non-English speakers in rich countries.
+- Fit: AI writes the app (Expo/React Native, so iOS builds work without a Mac through cloud builds); costs are Apple $99/yr and Google $25 once. Organic search installs show within 1–3 weeks of release (impressions and conversion in the console), which meets the trend rule. Users pay through subscriptions; support is text only.
+- Risks: Apple's spam and duplicate-app rules (guideline 4.3) reject template clones; niches need real usefulness; ≈ 90 % of apps make nothing (unsourced).
+- Next step if chosen: pick 3 niches with fewer than ~50 competitors and bad reviews, build a polished MVP for one, and judge it on 3-week store analytics. Links to #117 (tradespeople, exam prep) → an **exam-prep practice app plus book bundle** for the same trade exam is a natural pair.
