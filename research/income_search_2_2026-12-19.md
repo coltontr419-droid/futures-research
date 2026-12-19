@@ -1097,3 +1097,74 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - (#136 niche angle) The docs say "all engagement from Lens+ subscribers is treated equally" whatever the country. All 44 eligible countries pay the same per engagement, and Snap's big markets include India (213M users), the US (104M), Pakistan, France (29.8M) and Saudi Arabia (24.7M; DataReportal via aggregators).
   - No per-country subscriber split is public (Statista paywall). Total subscriptions are 30M+ across Snapchat+, Lens+, Platinum and storage plans.
   - **Idea to test in month 1:** lenses localised for under-served big markets, using Arabic, French and Hindi text and themes (evergreen only, no religious or seasonal hooks). Lens supply in those languages is likely thinner than in English while the pay per engagement is the same. It's a cheap A/B: the same generative core with localised prompt, icon and preview.
+
+---
+## SNAP PRODUCTION DIVE: what to make, based on what has worked (12-19, user request)
+**Limits of the evidence:** Snap publishes **no per-lens earnings or play counts**. What follows comes from aggregate figures, Snap's own advice, award winners, featured lenses and the live Trending list. These are informed guesses to test, not proven winners.
+
+**What the evidence shows**
+1. **Lens+ pays only for engagement from subscribers**, plus new subscriptions the lens drives (docs). Subscribers pay mainly for AI: Lens+ launched with "exclusive AI video lenses and a Bitmoji game lens", and its 09-2026 features are all generative (AI Photoshoot, AI Remix, Chat-to-Song, AI fonts). → **Generative lenses fit Lens+ best.**
+2. **Games**: 175M+ monthly players; sharing up 130% year on year (Lens Fest 2025); about 28% of Top Performer rewards. Snap's advice: turn-based games over chat ("pass the turn by sending a Snap"), leaderboards and score widgets for endless runners and high-score games, Bitmoji ("seeing yourself and your friends"), and "sticky, turn-based loops".
+   - Games Lensathon 2026 winners were simple, readable concepts: Fly Up, Don't Fall!, Lava Escape Run, Roll Ball, Snap and Swing, Juice Pro, Clock Out, Tactical Toe (tic-tac-toe variant), Wobble Clash, Streak Counter, Pixel Art, Tiny Life 3D.
+   - Lens Fest 2025: Best Game was Tower Defence, the Lensathon winner was Tongue Topple (a new tracking input), and a turn-based Knockout Combo was a finalist.
+3. **The AI Clips lenses Snap featured** fall into two families:
+   - (a) **"___ Me" identity transforms**: Medieval Me, Mermaid Me, Surfer Filter;
+   - (b) **funny or satisfying 5-second actions**: Retro Diner Dance, Into the Bushes (a meme), Pour the Coffee, Dribble the Ball, Gold Coins.
+   - Snap's advice is to make people "stop, watch, and share". Note that one creator (Mohamad El Asmar) appears both as a featured AI Clips developer and as the Lens Fest "Best Engaging" winner (Hug Me Please), so engagement-led action and emotion concepts work.
+4. **Live Trending list (snapchat.com/lens/category/trending, 12-19)** is mostly face and video effects: Clone Yourself, Mirrored Delay, Loop Me, Face Lapse, Slow/Face Zoom, Rainbow Breath, FishBowl, Wallpaper Eyes, 1000 Degree Ball. There are a few simple games (Snake.io, POP THE BALLOON, SEESAW LAUNCH) and a seasonal one (Santa, Gingerbread). Snap's own zoom and green-screen tools take several slots.
+5. **What to avoid:**
+   - basic colour filters, beauty and makeup (Snap's own Style lenses dominate), frames and collages, static 2D, and copies (Top Performer excludes all of these);
+   - music of any kind (blocks Lens+);
+   - real people, brands or IP (Snap's prompt filter strips IP anyway);
+   - seasonal themes (user rule; also short-lived).
+
+**Strategy**
+- **Lens+ Exclusive** (pays monthly and repeatedly) for **AI Clips and games with depth**.
+- **Top Performer** (one payout at 15k unique posters within 90 days) only for **viral, shareable public video effects** like Clone or Loop. Snap's advice: "public Lenses to grow demand, exclusive to make more money". Default to Lens+, and test 2–3 public viral effects.
+
+**Ease vs quality per format**
+| Format | Who makes it | Effort each | Quality ceiling | Volume/month |
+|---|---|---|---|---|
+| AI Clips (Lens Studio, PC) | I write prompt, icon and preview; user clicks | about 10 minutes plus a 4-hour training wait | **High** (Snap's video model does the visuals) | 60–90 (1 per 4 hours) |
+| Web Lens game (HTML5, CLI) | Me, fully | 1–3 days for a polished one | High if the game feel is good | 8–15 |
+| Easy Lens camera lens (CLI) | Me, fully | under 1 hour | Medium (crowded, template-like) | 30–50 |
+→ **Volume engine = AI Clips. Depth engine = games.** Easy Lens fills the gaps and supplies the public viral tests. The quota is 150 Lens+ per month with the $8.99 subscription.
+
+**First batch, week 1 (all original, evergreen, no IP)**
+- *AI Clips: identity transforms ("___ Me")*:
+  1. Knight Me (armour reveal)
+  2. Astronaut Me (helmet visor reflection)
+  3. Claymation Me
+  4. Tiny Toy Me (vinyl figure on a desk)
+  5. Old-Film Me (1920s reel, silent film)
+  6. Superhero-Landing Me (original suit, no brand)
+  7. Pet as Royal Portrait (photo of a pet → painted portrait that winks)
+  8. Me as a Garden Statue (stone, then a bird lands)
+- *AI Clips: funny or satisfying actions*:
+  9. Slip on a Banana
+  10. Tiny Dancer on the Table
+  11. Pour Liquid Gold
+  12. Pet Starts Talking (mouth animates, no audio)
+  13. Room Fills with Balloons
+  14. Food Bites Back
+  15. Hair Turns into a Galaxy
+- *Web Lens games (Lens+ extra modes, leaderboards, Bitmoji)*:
+  - G1 one-tap "Stack Tower" with leaderboard;
+  - G2 turn-based "Tactical 4×4 Tic-Tac" (pass the turn by Snap);
+  - G3 endless "Lava Rise" climber.
+  - Week 2: a Bitmoji dodge game and a daily puzzle.
+- *Easy Lens*:
+  - 3 public viral video effects (Top Performer test): clone trail, echo or delay, infinite zoom-out;
+  - 2 generative-flavoured face transforms for Lens+.
+- **Localised duplicates** of the best 3 AI Clips (Arabic, French, Hindi text in the icon and preview), using the same core prompt, to test the "same pay per engagement" angle.
+
+**Production rules for quality**
+- The first frame of the preview must show the payoff (before → after in 1 second). Icons must be bold and readable at small size, with no text (Web Lens rule).
+- One clear idea per lens. Avoid generic names ("AI Filter 3"). Use names people would search: "Knight Me" beats "Medieval Transformation Effect".
+- Games: hook in 3 seconds, a run under 60 seconds, instant retry, a leaderboard, and a reason to send to a friend. Lens+ gate = extra modes, skins or daily challenge, never the core loop.
+- Check performance: 30 fps target, never below 15; under 150 MB RAM; test on a low-end Android.
+
+**Read and iterate**
+- Days 3–7: compare Lens+ score and plays by family (identity vs action vs game).
+- Day 14: produce 3× more of whatever family leads, and cut families with under 20% of the leader's score.
+- Month end: count the lenses that cleared 100. This feeds the kill rule from the starter kit (if zero qualify by month 1, stop).
