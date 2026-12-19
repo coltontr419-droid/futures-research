@@ -996,3 +996,9 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 ### 148. Bethesda Creations / Verified Creator Program (paid Skyrim, Fallout 4, Starfield mods) — LOW
 - Curated: you apply with a portfolio, Bethesda QA approves each item, and the royalty split is not public. GamesRadar reported at launch that the programme **bans AI mods**, and the Creation Kit work is manual GUI work. Not a fit.
+
+### 149. Discord Activities (HTML5 games inside voice and chat calls) — LOW-MEDIUM add-on only
+- Open to all developers. Uses the Embedded App SDK with in-app purchases (durable or consumable SKUs). Discord's fee is 15% on the first $1M (newsroom; whether it applies to Activities isn't confirmed). The US is supported.
+- **No payout pool**: money comes only from IAP, and discovery inside the app is weak. Poki's exclusivity **covers Discord**, so only non-Poki games can go here.
+- The social, multiplayer format fits party games better than our solo puzzle and hypercasual loops. Treat it as a port target for Snap Web Lens games with an IAP layer, not as a stream.
+- (Note 12-19) The user's PC removes no other hardware blockers. Fortnite UEFN (#29) and Horizon (#105) stay LOW for other reasons (top-1% concentration; the bonus programme was suspended).
