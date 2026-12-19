@@ -889,3 +889,6 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 ### 139. Snap Specs AR glasses lenses — LOW (hardware $2,195), but confirms Snap's direction
 - Consumer Specs at $2,195, shipping fall 2026 in US/UK/FR; Lens Studio "now supports agentic development" with Claude Code, Codex and Cursor; no Specs-specific payout fund found. Hardware is far over budget → skip, but it shows Snap is betting the company on lenses and on agent-built development, which supports #136 lasting.
+
+### 140. Picsart Earn (pay-per-performance for content made with Picsart and posted on your own socials) — LOW
+- Launched 04-07-2026; open to all with no audience minimum; campaign-based; **80k+ creators shared > $1M in under 2 months** (≈ $6 each on average) → a short-form posting and clipping model (#68 pattern) on our own social accounts. CLOSED. (Facebook Creator Fast Track pays up to $3k/mo but needs an existing TikTok or YouTube following → not us.)
