@@ -741,3 +741,11 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - **Failure:** TheDeepFeed: "most people who try this lose money"; "Every honest case study ends in a ban" (those were the undisclosed ones).
 - **Verdict:** MEDIUM-LOW, with very high variance. Higher ceiling than KDP, a much lower median than the hype. The bottleneck is building an audience on Instagram/Reddit under AI labels, not making realistic content. Fits the rules (AI-handled text) only if Fanvue's automated-chat limits allow it.
 - **Possible cheap test (2–3 weeks, ≈ $50–100):** one labelled persona; Instagram plus the Reddit communities that allow AI; Fanvue with a free tier. Track followers per week, link clicks and subscribers. Kill if there are fewer than ~10 paying subscribers by week 4.
+
+## ROUND 2b — NICHE SEARCH (user 12-19, ≈ 2:20 PM: "the more niche, the less competitive"; Fanvue test plan and Poki both kept; don't stop until the user is back)
+
+### 111. Garmin Connect IQ paid apps and watch faces — LOW
+- Garmin keeps 15 %; $100/yr merchant fee; Garmin's own pricing guidance is $4.99; paid apps run only on a supported-device list. Developer anecdotes (2026 forum): a ski app's sales peaked in February and declined; "one paid app with a unique feature set, zero purchases". Small buyer pool; less crowded than Facer, but too small for $3.3k/mo. CLOSED.
+
+### 112. Nexus Mods Donation Points — LOW
+- 1 DP = $0.001; Nexus's own pool was ≈ $5–10k/mo across all authors (2023), and the allocation formula has been hidden since 08-2024; authors report falling earnings. Too small. CLOSED.
