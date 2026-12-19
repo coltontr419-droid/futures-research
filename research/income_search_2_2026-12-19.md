@@ -642,3 +642,9 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 ### 98. GX.games (Opera) / Samsung Instant Plays — LOW
 - GX.games: free publishing, developer sets the price; Opera pitches it as a marketing touchpoint, and no rev share was found. Samsung Instant Plays: no developer terms found. Both are within or near the "open web" that Poki exclusivity covers → skip.
+
+### 99. Reddit Devvit games (Developer Funds + Reddit Gold) — WATCH, not live now
+- Developer Funds paid for engagement and installs in communities with ≥ 1k members: up to $116.5k–167k per app; the November-2025 payout round passed $163k in total. **The program ran 04-01-2025 → 07-31-2026 and no successor had been announced as of 12-19** (third-party blog; the official page should be checked).
+- What remains: Reddit Gold in-app purchases at $0.01 per gold, $10 minimum payout. Third-party ads are banned; content must be SFW and 13+. Without the Fund, that's a small market.
+- Why it matters: HTML5-style games (Devvit web views) built for #1 could be ported. Poki's exclusivity covers the open web, Discord and YouTube Playables; Reddit isn't listed (check the agreement).
+- Action: if a new Developer Funds cycle is announced, it becomes a strong add-on to #1 (payout by engagement, no curation gate). Re-check developers.reddit.com monthly.
