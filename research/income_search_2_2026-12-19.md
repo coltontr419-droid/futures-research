@@ -555,3 +555,17 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - Poki actively manages variety: it declines extra submissions in crowded genres and wants web-first games (not mobile ports) with a fresh angle on a trend.
   - Out of scope: gambling, scary themes, chat systems.
   - Poki publishes no genre-demand data, so use the CrazyGames hypercasual and puzzle share data.
+### 82. Telegram bots charging in Stars (AI image/chat bots) — LOW
+- About 65 % of the user's price reaches the developer (≈ $0.013 per Star at launch), withdrawn as TON through Fragment, or spent on Telegram ads at a 30 % discount. No earnings data was found.
+- Discovery depends on in-Telegram search and promotion. AI bots are a commodity, and the per-message inference cost eats the margin.
+
+## STACK MATH v2 (after Poki evidence; supersedes v1)
+- **Games:** assume 12 prototypes over 3 months, with ≈ 1 in 4 passing the Poki fit tests and ≈ 1 in 3 of those accepted, so ≈ 1 Poki release by month 4–6.
+  - If that release reaches ≈ 300k plays/mo at $3–10 per 1k, it makes ≈ $0.9–3k/mo.
+  - Overflow on CrazyGames, Playgama, Kongregate and Arkadium: ≈ 10 games at ≈ $30–150/mo each, so ≈ $0.3–1.5k.
+  - **Month 12 range ≈ $0.5–4.5k/mo.** One real hit (≈ 1M+ plays/mo) adds ≈ $3–10k.
+- **KDP:** a 12–20-book series by month 12, at ≈ $50–200/book/mo in a good niche, gives ≈ $0.6–4k/mo. A miss gives ≈ $50–300.
+- **3rd stream:** ≈ $0–1.5k.
+- **Total month 12:** ≈ $1–10k, likely **$2.5–5k**. **$10k needs a Poki hit, which is plausible but not the base case.**
+### 83. Gumroad Discover / Payhip / Lemon Squeezy — LOW
+- Gumroad has "zero organic discovery" (Indie Hackers seller): Discover reportedly shows products only after the first sale, then charges 30 % on Discover sales. The minimum payout rose to $100 (03-2026). Payhip and Lemon Squeezy are checkout tools with no marketplace traffic.
