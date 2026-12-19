@@ -1002,3 +1002,38 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - **No payout pool**: money comes only from IAP, and discovery inside the app is weak. Poki's exclusivity **covers Discord**, so only non-Poki games can go here.
 - The social, multiplayer format fits party games better than our solo puzzle and hypercasual loops. Treat it as a port target for Snap Web Lens games with an IAP layer, not as a stream.
 - (Note 12-19) The user's PC removes no other hardware blockers. Fortnite UEFN (#29) and Horizon (#105) stay LOW for other reasons (top-1% concentration; the bonus programme was suspended).
+
+### 150. Squarespace templates — LOW
+- There is no official template marketplace (templates are sold as duplicate links from your own site), and 2026 guides call the market "quite saturated". Webflow's 95% marketplace was screened earlier. Closed.
+
+---
+## WEEK-1 STARTER KIT for #1 + #136 (prepared 12-19 ≈ 4:25 PM; nothing created or bought, everything below waits for the user's OK)
+**What the user does, about 20 minutes:**
+1. Create a Snapchat account (18+, US, real name, verified phone), then sign in to My Lenses / Lens Studio portal.
+2. Optional: buy Lens+ at $8.99/month. That raises the submission quota from 10 to 150 a month, and it lets us see the subscriber side for ourselves. It is worth it once we pass 10 lenses a month.
+3. Tax and payout setup (Hyperwallet) when the first payout gets close. Never paste credentials into chat; enter them in the browser.
+
+**What I do on the PC with Claude Code:**
+- Install the Easy Lens CLI (free; Mac, Windows and Linux) and Node. Build a scratch repo `snap-lab/` with a shared asset pipeline: icon 512×512, preview 720×1280 at 5 s H.264/AAC 30 fps faststart, made with ffmpeg.
+- **Camera / generative lenses (Lens+ Exclusive, 5 in week 1):** focus on AI Clips and AI Edits formats. Generation runs on Snap's servers, so we pay no compute. What we make is the prompt, the hook, the icon and the preview.
+  - Rules:
+    - Pick themes that are evergreen, not seasonal, per the user's rule.
+    - No real people or brands, and no music.
+    - Test 5 distinct hooks rather than 5 variations of one.
+  - Example directions to test (originals, no IP):
+    - "Your pet as a tiny knight" (photo → 5 s clip)
+    - "You, 1920s film-reel"
+    - "Your room turned into a cozy cartoon"
+    - "Your selfie as a claymation figure"
+    - "Your photo becomes a moving storybook page"
+- **Web Lens games (2 in week 1):** Phaser or Pixi, under 8 MB, portrait, no network. Each has a free core loop plus Lens+ extra modes via `snapchat.subscription`, and uses leaderboards and Bitmoji.
+  - Game 1: a one-thumb arcade game (stack, dodge or timing).
+  - Game 2: a daily puzzle with a leaderboard (a word game or tile slide). This one can be ported to Reddit Devvit if the 2027 fund is confirmed.
+  - **Keep these game concepts separate from the Poki pipeline**, because of Poki's exclusivity.
+- **Daily read:** Lens+ score per lens in the portal (it has to reach at least 100 per calendar month), plus plays and shares. Decision rule at day 14: double down on any format that has reached a score of 100 or more; drop formats that have under 20% of the leader's score.
+- **Kill or continue (same spirit as the Fanvue rule):**
+  - If no lens has reached 100 by the end of month 1, stop. The cost was $9 (the sub) plus time.
+  - If 1–3 lenses qualify, scale to 30–60 lenses a month on the formats that win.
+  - First payout arrives on the 5th of the following month, with $100 minimum to withdraw. So a lens submitted in late December pays about 02-05 for January engagement.
+- **Budget:** $0–9/month plus electricity, far inside $100/week. User time is about 1–2 hours a week for review and approval of what gets published (taste check), plus account steps.
+- **Poki pipeline (back pocket):** the same Phaser toolchain. Start once the user says go. It is separate from Snap games.
