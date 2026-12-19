@@ -28,7 +28,7 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - Invite-only, no rate card.
 - Creator Fast Track (03-2026) pays up to $3k/month but is aimed at creators with an existing TikTok/YouTube audience.
 ### 6. Amazon KDP AI books / Virtual Voice — LOW-MEDIUM (to size)
-- AI-generated content must be disclosed; reported cap of 3 new titles/day; detection sweeps since 04-2026.
+- AI-generated content must be disclosed. **Cap (verified 12-19): 2 new titles AND 2 submissions per format (ebook/paperback/hardcover) per week since 09-21-2026, resetting Sunday 00:00 UTC** (the old cap of 3/day was from 2023). Detection sweeps since 04-2026.
 - Virtual Voice audiobooks at 40 % royalty (beta). Kindle+ launched 10-22 and changed page-read pay. Flooded market.
 - **Web-game sizing (2026 reports):**
   - Developer-reported ≈ $5 per 1k plays on CrazyGames ($250 / 50k plays).
@@ -329,3 +329,42 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - **Verdict:** not ranked. Present it as an option the user must explicitly opt into; don't recommend it by default.
 ### 67. Snapchat / Pinterest / LinkedIn creator pay — CLOSED for AI
 - Snap: fully AI-generated videos are no longer recommended on Spotlight and are no longer paid by the Unified Monetization Program (2026). Pinterest Creator Rewards ended in 2022. LinkedIn is limiting the reach of AI content "lacking original perspective". This confirms the user's warning: short-form AI payouts are closed nearly everywhere.
+### 68. Clipping campaigns (Content Rewards, ex-Whop) — LOW-MEDIUM, needs the user's posting time
+- **Scale:** $18M+ paid to 600k+ posters across 6k campaigns. 3M sign-ups.
+- **Pay rates:**
+  - Median listed rate is ≈ $1.25–1.50 per 1k views. **Actual spend is ≈ $0.65 per 1k** (722 campaigns: $1.37M on 2.12B views, 11-2026).
+  - The median approved clip earns ≈ $7.90 (top quartile ≈ $19.80). Per-clip cap ≈ $150–200; 10 % fee.
+  - Campaign budgets run out: the median campaign had ≈ $1k left.
+- **Scale needed for $3.3k/mo:**
+  - ≈ 5M paid views/month, or ≈ 420 approved median clips/month (≈ 14/day).
+  - The vendor's own example: 20 clips/week ≈ $685/mo.
+- **Rules:**
+  - A human approves each clip, and every submission gets a bot-likelihood score. Reused content is rejected, and fake views mean a permanent ban.
+  - Clips are posted from the user's own TikTok, IG, YT or X accounts, and links must be submitted within 30 minutes of posting. Posting by bot is risky under those platforms' rules.
+- **Automation:** AI (OpusClip-style) can make the clips, but posting and submission stay manual.
+- **Verdict:** hard to reach $3.3k within 14 h/wk; best case ≈ $500–1k/mo of manual work. It doesn't fit "AI-automated, no talking to people".
+- #1 add-on: MSN Games and Samsung are reachable only through distributors (Playgama lists 15+ platforms including YouTube Playables, MSN and Samsung; claims 50–90 % retained). MSN's own ad-share programme dates from 2007; nothing current found.
+### 69. Crypto non-prop quick screen (no searches needed; known structure) — LOW
+- DEX/CEX arbitrage and MEV bots: capital-bound and dominated by pro searchers; $100/wk can't compete.
+- Copy-trading leader (Bybit/Bitget): needs a real trading edge, and our futures research found none.
+- Airdrop farming: multi-account sybil farming breaks the rules, and a single account pays little and unpredictably.
+- DePIN bandwidth nodes (Grass etc.): ≈ $10–50/mo and close to a "reward programme" (excluded).
+### 70. Reddit Contributor Program / Q&A pay — LOW
+- Small gold/karma payouts. AI answers are banned on most Q&A platforms (Chegg, Stack Overflow).
+- **#1 add-on — game licensing (doesn't depend on traffic):**
+  - Non-exclusive HTML5 licences sell for ≈ $300–800 per platform per game (Playgama blog; MDN ≈ $500). Exclusive "sponsorships" go for $5k–25k+ for strong games, and recurring licences for ≈ $20–50/mo per game per portal.
+  - Buyers are portals and publishers (Famobi, Gamezop, MarketJS marketplace, forum buyers). Deals are made by email or forum, which is text and AI-draftable but still a negotiation; the user decides whether that counts as "talking to people".
+  - Prices are older or secondary and the market has shrunk since the Flash era. Still, a decent AI-built game could earn $300–1,500 from a few licences on top of rev-share. Needs testing: list 2–3 games on MarketJS or post on the html5gamedevs licensing forum.
+- **#1 Playgama sizing (my estimate from their numbers):**
+  - All developers together earn ≈ $50k/wk (≈ $215k/mo; this includes pending balances, not just cash). New developers joined at 600+/week by 10-2026, and most new games are AI-built. The top 100 developers average 14 games each.
+  - If the top 100 take ≈ 70 %, the average top-100 developer earns ≈ $1.5k/mo from ≈ 14 games (≈ $100/game/mo). **$3.3k/mo on Playgama alone would mean being roughly a top-30 developer.**
+  - Poki (600 developers, 1B plays) is the bigger pool per developer, but it is curated and exclusive.
+  - **Implication:** web games alone probably top out at ≈ $1–3k/mo for a strong AI-assisted portfolio of 15–30 games within 6–12 months, unless a Poki hit lands.
+- #6 KDP market data (arXiv 2607.20349: 14,419 self-published genre-fiction books with daily sales, 2023–06-2026):
+  - From Q1-2023 to Q1-2026 the catalogue grew **38.3x**, titles selling per quarter grew 19.2x, and quarterly revenue grew only **8.9x**. Revenue per book is falling, including for non-AI books.
+  - Separately, NBER w34777 (Reimers & Waldfogel; 333k-release sample) finds average ratings of new books dropping as AI spreads.
+  - **Implication:** the category still grows in total, but per-title revenue is diluting fast. Only series with good read-through win, and generic AI books lose.
+- #16 Fiverr add-on: **Fiverr revenue fell 10 % in Q2-2026** ("AI-led market shift"), so the marketplace is shrinking. Searches for "faceless YouTube video creator" rose +488 % (that's buyer demand). The AI Video Hub (03-2026) is a *curated* set of directors.
+  - Beginner earnings are claimed at $100–500/mo in the first 90 days; full-time AI/video sellers at $3–7k/mo (WalletGrower, gross and unverified).
+  - Seller commission is 20 % (Fiverr's total take ≈ 28 %).
+  - **Verdict:** stays MEDIUM-LOW. $3.3k/mo means full-time-level order volume, which the user's 14 h/wk can't oversee.
