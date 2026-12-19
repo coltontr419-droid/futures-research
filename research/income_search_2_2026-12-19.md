@@ -461,3 +461,31 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - The browser game Grumbulus was built by 2 developers in 2 evenings with Claude; its demo drew 10.5k players at 71 min average session (self-reported).
   - **Playgama has an MCP server, so an agent can publish directly from Claude Code.** That's a fully automatable pipeline for the overflow outlets.
   - Commentators note there's no retention or revenue data yet showing AI-made games can sustain a business.
+
+## RUNNING RANKING v2 (12-19 ≈ 2:15 PM) — supersedes v1 above
+1. **Poki-first AI-built web games** — MEDIUM, best evidence found.
+   - Poki is curated: ≈ 600 developers share 1B plays/mo. Top developers make $50k–1M/yr. A solo developer made ≈ six figures from 2 games. Poki likely pays ≈ $3–10 per 1k plays.
+   - Free player and web fit tests give the 1–2-week trend signal.
+   - Overflow outlets: CrazyGames, Playgama (MCP publishing), Kongregate (70 % reopen window), FB Instant, Discord, and licences ($300–800 each).
+   - Risk: Poki acceptance (≈ 230 releases/yr), originality and polish rules, and hits are rare.
+2. **KDP cozy-fantasy / cozy-mystery series under one pen name** — MEDIUM-LOW.
+   - Amazon-exclusive; disclosure is private; free Kindle Translate into 5 languages. Cap 2 titles per format per week.
+   - Per-book revenue is diluting (catalogue ×38 vs revenue ×9) and outcomes are skewed. Months to compound.
+3. **Third slot is weak:** a focused Atlassian Forge app (copy a proven category or replace a stale Connect utility; 0 % share) **or** Fiverr AI-video/automation gigs (needs oversight per order). Both MEDIUM-LOW.
+- Flagged for the user's decision: the Fanvue AI persona (real money, but adult and ethical concerns).
+- Expectation: month-12 median ≈ $3–5k/mo total. $10k needs a Poki hit plus a KDP series that catches on.
+- **#52 category data (own pull, 12-19):** installs per app by category, all apps against new apps:
+  - Dashboard gadgets: 1,098 vs **281** (n = 5 new).
+  - Charts & diagramming: 999 vs **111** (n = 13).
+  - Reports: 561 vs **63.5** (n = 24).
+  - Project management: 512 vs 33 (n = 52).
+  - Uncategorised new apps: 3,014 apps at 16 installs each.
+  - Integrations, Utilities, Admin tools: 11–13 per new app.
+  - **The only categories where new apps get traction are Jira dashboard gadgets, charts and reports**, matching the top new apps (Monte Carlo, CFD, Throughput, Created-vs-Resolved).
+  - If #52 is chosen, build reporting and dashboard gadgets (agile metrics) as Forge apps. They are pure reads of Jira data, work as "Runs on Atlassian" (0 % share) and need no egress.
+- **#1 CrazyGames launch metrics (docs, read 12-19):**
+  - Basic Launch ends after ≥ 7 days **and** ≥ 500 plays, or automatically at 21 days.
+  - Strong games show: ≥ 10 min average playtime; D1 retention 10–15 %; conversion ≥ 80 % (a page visit that leads to ≥ 1 min of play); load < 10 s; build < 20 MB; click-through rate in the top 20 % of the category (new from 11-23-2026).
+  - Payment is Net-60 via Tipalti with a €100 minimum. No revenue-per-1k-plays figure is published.
+  - Midgame ads are capped at 1 every 3 minutes, and rewarded ads have the highest eCPM.
+  - **Signal timing:** CrazyGames gives a kill-or-keep read within 7–21 days per game, which fits the user's 1–2-week trend rule.
