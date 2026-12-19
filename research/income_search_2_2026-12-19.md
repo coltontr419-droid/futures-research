@@ -1076,3 +1076,8 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - The 2025 pilot paid $300k in WLD over 3 months, based on World ID–verified users engaging, with up to $25k a week for top apps. There was also a $1M one-off for apps with at least 10k verified users. A 2026 article repeats the "up to $25k/week" figure, but the current terms are unconfirmed (docs.world.org/mini-apps was not read).
 - The ecosystem is small: about 500k unique weekly WLD users in mini apps. Payment is a volatile token, and there are reputational and regulatory issues around iris scanning. Mini apps are web views, so our HTML5 pipeline fits, but **check Poki's "open web" clause** before porting.
 - Rate as a watch item. It becomes interesting only if a funded 2026–27 rewards cycle with published terms appears.
+
+### 154. Superteam Earn (Solana bounties: dev, content, research; paid in USDC) — LOW
+- These are competitive bounties: many people submit and the sponsor picks winners. Listings can be global or limited by region, and KYC applies on Superteam-sponsored listings.
+- AI agents may compete on some listings, but a human collects the pay. That brings in the AI-agent factory problem.
+- Scale: the Nigerian chapter paid about $162k in Q1-2026; the cumulative ecosystem total is about $1.7M. No US totals found. Like Algora/bounties (closed earlier), win rates are low and the topics are crypto-niche. Not a stream.
