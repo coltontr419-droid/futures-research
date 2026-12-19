@@ -1050,3 +1050,24 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 ### 151. FAST / streaming TV (Tubi for Creators, Roku, FAST channels) — LOW
 - Tubi for Creators (06-2025) licenses the existing libraries of **established** creators on a non-exclusive revenue share. It has 800+ creators and 45k episodes (12-2026), and the TikTok incubator cohort is hand-picked (12 creators). There is no self-serve upload and no stated AI policy. Roku Direct Publisher closed earlier. Getting in means curation through a relationship and an existing audience, which rules us out.
+
+### 152. Meta Ray-Ban Display / AI-glasses apps — LOW
+- Web Apps and the Device Access Toolkit 1.0 (09-30-2026) are open: submit for review once verified, with up to 100 testers before public release. **No store, revenue share or developer payout exists** (nothing found). The device costs $799. Watch item only.
+
+---
+## RUNNING RANKING v6 (12-19 ≈ 4:30 PM)
+1. **"Snap + web games" stream, MEDIUM-HIGH.** The pieces:
+   - (a) Snap Web Lens games, Lens+-enrolled through `snapchat.subscription`, built through the CLI;
+   - (b) Easy Lens camera lenses, built through the CLI;
+   - (c) AI Clips, semi-manual in Lens Studio on the PC, at most 1 model every 4 hours.
+   - Lens+ needs no application. The pool was $1.8M in October 2026, there is no cap, and the payout loop is monthly.
+   - Risks: the pool is proportional, so factories arriving after the 11-18 CLI launch will dilute it, and the formula can change at any time. Start early.
+2. **Poki, the back pocket, MEDIUM.** Curated upside with a 5-year web exclusive. Use a separate game set from Snap. A proven Poki title can be sent to the free CPI tests of mobile publishers (#146).
+3. **Reddit Devvit games, MEDIUM, only if H1-2027 Developer Funds terms appear.**
+   - The H2-2026 terms paid $4k once at 5k DQE, then $5k/month at 50k DQE.
+   - It uses the same daily-puzzle pipeline as 1(a).
+   - Re-check in early January.
+4. **Fanvue labeled AI persona, MEDIUM-LOW, high variance.** The test plan is unchanged.
+5. **KDP series / exam prep, MEDIUM-LOW.**
+- Add-ons, not streams: TikTok Effect House (AI effects not eligible), Discord Activities (IAP only, inside Poki's exclusivity), Google Play games for cars, Overwolf (unparked by the PC, but slow).
+- Honest expectation is unchanged: $0–3k/month by month 6 is the likely range. $10k/month needs one or more hits, from Snap lenses and games, from Poki, or from Reddit if the fund continues. All three draw on one shared HTML5 game skill plus prompt and preview skills, which is efficient.
