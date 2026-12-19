@@ -978,3 +978,11 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 ### 147. Boom Learning (interactive task cards for K-12) — LOW
 - Boom acts as a retailer, not a marketplace, and lists through TpT. AI text is allowed if it is fact-checked and disclosed. **AI images are allowed only from Adobe Firefly, Shutterstock AI or Getty AI**, with disclosure. No ads. Boom "proactively edits and depublishes" decks.
 - No earnings data. The buyers are the same teachers as TpT, which is already crowded and was screened earlier. Not worth a stream.
+- (#1 / #136 Web Lens details, from developers.snap.com/web-lenses/{home,publishing,requirements,lens-plus,faq,leaderboards,capabilities})
+  - **Web Lens games CAN earn Lens+**: "Submitting a Lens whose code calls `snapchat.subscription` enrolls it in Lens+". This has to be decided before the first submission. Requirements: a verified phone number, "Lens+ program eligibility", a video as the first preview, a slot left in the monthly Lens+ quota, and no music or lyrics. Snapchat handles payment and "may make a Lens+ Lens free for everyone".
+  - **Format:** a zip of at most **8 MB** with `index.html` (at most 1 MB) at the root and only relative paths; "Any framework works" (Snap recommends PlayCanvas; Phaser and Pixi are fine). Portrait touchscreen.
+  - **No network at all:** no web APIs, remote config, analytics, game servers, WebSocket, WebRTC or iframes. localStorage resets on close, so use the Storage API.
+  - **APIs:** leaderboards (`submitScore`), Bitmoji, storage, haptics, and multiplayer (separate review; no in-game chat between players).
+  - Review follows the standard Lens guidelines, and every update is re-reviewed. Assets: a 512×512 icon (no text or transparency) and a 720×1280 5-second H.264 preview.
+  - Still in beta ("details can change"), with no access gate listed. Nothing in the docs bans ported browser games or AI-made content.
+  - **Pipeline fit:** Poki also wants < 8 MB, portrait-friendly HTML5, so one Phaser/Pixi build pipeline can produce both. The game sets stay separate because of Poki's exclusivity. The best Web Lens design is a free core loop with Lens+ extra levels or modes behind `snapchat.subscription`, plus leaderboards and Bitmoji for social pull.
