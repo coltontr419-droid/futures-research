@@ -757,3 +757,16 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 ### 114. MSFS 2024 marketplace payware (airports and scenery) — LOW
 - ≈ 295 approved third parties (02-2025), 90+ new products a week; buyers resist ≈ $15 airports; strong default scenery cuts add-on sales; "airport scenery is not very profitable outside major hubs and holiday destinations" (AVSIM). New: the StrataWX team opened its own store where developers keep 85 % (10-2026). Real skill is needed (3D modelling); AI help is limited. CLOSED.
+
+### 115. Smart-TV app stores (Samsung Tizen, LG webOS) HTML5 games — LOW
+- Huge install base (Tizen: 75M devices in Europe, ≈ 23 % of US TV OS usage), but Samsung's Tizen 8 **removed the app-store front page and app-store search**, so discovery for small developers is close to zero. LG curates its own gaming portal through partners (Miniclip). No ad-revenue data. CLOSED.
+
+### 116. Roll20 / Foundry VTT marketplaces — CLOSED
+- Roll20/DriveThru: no standalone AI-art products (since 03-2023) and no mainly AI-written commercial content (since 07-2023). Foundry's revised AI policy (03-18-2026) archives or deletes non-compliant packages. Banned.
+
+### 117. Niche KDP non-fiction: licensing-exam prep (CDL, EPA 608, electrician, HVAC, notary, real-estate licences) — MEDIUM-LOW → candidate niche variant of #2
+- Why it's niche: buyers search Amazon for a specific exam on a deadline ("urgent buyer intent tied to exam dates"); demand holds up in any economy. One Acquire.com listing: a **test-prep and certification KDP portfolio with $23,258 royalties in 9 months (≈ $2.6k/mo)**, a seller's figure. Price points $14.99–19.99 for 150–200 page paperbacks (vendor table), plus ebook and Kindle Unlimited reads.
+- AI fit: AI drafts practice questions and explanations from **public official sources** (the FMCSA CDL manual and state CDL manuals, EPA 608 regulations, NEC summaries without copying NEC text). Accuracy is the risk: wrong answers get 1-star reviews and returns → every question needs checking against the source (AI cross-check plus spot checks by the user).
+- Watch-outs: copyrighted standards (AMA CPT codes, NFPA/NEC full text) must not be reproduced; exam vendors' trademarked names are OK only descriptively; AI disclosure applies.
+- Unknown: how crowded each exam's search results are. Next step if chosen: a 1-hour check of Amazon search results for 20 exams (number of results, review counts, BSR of the top 5) to find exams with fewer than ~10 serious competitors.
+- Also: **Kindle Translate** (free, KU-eligible) now covers ES/DE/FR/IT/PT, and "less than 5 % of titles on Amazon.com are available in other languages" (Slator). Exam prep is mostly US-specific, but the cozy-fiction books (#2) can be translated at no cost.
