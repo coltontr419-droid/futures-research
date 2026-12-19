@@ -610,3 +610,14 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - Process: app proposal must be approved → build → Overwolf QA → ads + Payoneer. Overwolf's growth programs want ≥ 500 DAU, 50 % week-2 retention for 4 weeks and a rating ≥ 4. No published split.
 - Blockers: apps run on Windows next to live PC games; the user has a Chromebook, so the app can't be tested on the target platform (would need a Windows box or a cloud VM with a GPU and the game). Popular games already have big established apps (Porofessor, Blitz, Mobalytics); a niche game companion would need game knowledge and taste. 1–2-week trend not realistic (proposal approval plus QA).
 - Verdict: PARKED unless the user has Windows gaming hardware.
+
+### 95. AI translations of public-domain books not yet in English, on KDP — LOW
+- KDP allows a differentiated public-domain edition; an original translation qualifies, and the title must carry "(Translated)". But public-domain content is not eligible for KDP Select (so no Kindle Unlimited page reads, which is #2's main income) and not for every royalty option (≈ 35 %). Kindle Translate refuses public-domain sources. Demand for untranslated old works is thin. CLOSED (it doesn't help #2).
+
+### 96. Quick batch 2 (screened from known structure plus one look each)
+- Redbubble / Spring / Teespring POD with AI designs: same flood as Merch (#-earlier) and Etsy, with no curation limit → LOW.
+- Kaggle competitions: prize lottery against professional teams → LOW.
+- Outlier / DataAnnotation / AI-training gig work: real pay of $15–40/h, but it is the user's labour and those sites forbid using AI → excluded by the rules (14 h/wk ≈ $1–2k/mo at best). Mention only as a non-AI fallback.
+- Zendesk / Salesforce AppExchange / HubSpot / Slack / Zoom marketplaces: smaller than Atlassian, where my data pull already showed the median new paid app has 1 install; sales-led and security reviews → LOW.
+- TradingView invite-only scripts: selling and access are handled off-platform (needs marketing and DMs); the house rules ban misleading performance claims → LOW, and it talks to people.
+- Sheet music (SMP Press 50 %, MuseScore): arrangements need musical judgement; AI arrangements are poor; a small market → LOW.
