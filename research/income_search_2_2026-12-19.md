@@ -146,3 +146,72 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - AI video/animation searches +278 % (11-2025→04-2026). "Claude Code specialists" +938 % in 6 months. n8n automation +130–207 % in some markets. GEO (generative engine optimisation) was the fastest-growing holiday service.
 - Basic writing, design and voiceover prices are crushed by AI. No earnings data for new sellers.
 - The best fit is a "Claude Code / AI automation builder" gig fulfilled by an agent, but buyers expect revisions and chat (AI-handled text is OK), and each order needs about 1–3 h of the user's oversight.
+### 37. Medium Partner Program — CLOSED
+- AI-generated writing is banned from the paywall, even when disclosed. Removal is permanent with no appeal.
+
+### 38. AI tool directory site (paid listings) — LOW
+- Listings sell for $47–350 one-off. The only verified figure is Magicbox.tools at $121 MRR ($8.2k lifetime). A Flippa seller claims $1.5–2.6k/mo, but at DR 71 (years of backlinks). The market is saturated with hundreds of directories, and traffic depends on SEO (see #9).
+
+### 39. Domain flipping (hand-registrations) — LOW
+- Industry sell-through is ≈ 1 %/yr. The $100/wk budget buys ≈ 500 names/yr, which should sell ≈ 5 per year. Renewals cost ≈ $5k/yr. Results are slow (years) with high variance, and no reliable beginner data was found.
+### 40. Web-novel apps (Webnovel, GoodNovel, Dreame) and Royal Road + Patreon — LOW
+- The apps use coin-unlock royalties, but only on "premium" contracts chosen by the platform. Writer Beware flags the contracts as predatory (rights grabs, power of attorney). No current AI policy was found.
+- Royal Road allows AI text if it is tagged "AI-generated", and many readers filter that tag out. Patreon income needs a fan community, which means talking to people.
+### 41. Smart-contract audit contests with AI agents — LOW
+- No AI agent has won a 2026 Code4rena, Sherlock or Cantina contest. The best result was Savant Chat, 6th in a Sherlock contest (09-2025, press release). Cecuro: 5 Opus 4.6 agents produced 93 findings and 0 real bugs (03-2026). BlockSec says "replacing humans is not close".
+- Contests are winner-take-most among elite humans with AI help. It is a lottery for us.
+
+### 42. ChatGPT Apps (Apps SDK) — WATCH
+- 800M users. As of early 2026, digital goods and subscriptions could not be sold in-app; only links out for physical goods. Monetization (Agentic Commerce Protocol) is "coming".
+- Not a stream until it pays developers. Re-check in 2027.
+
+### 43. Framer Marketplace templates — MEDIUM-LOW (new, real money)
+- Official: the creator keeps 100 % of paid-template sales. A commission is paid when remixers upgrade to a paid Framer plan (rate not public); free templates appear to earn referrals as well. Framer reported paying out $537k in one June (year not given).
+- Creator reports: $13.3k in one month (one creator); a top template made ≈ $58k over 12 months; one creator ramped from $11.60 (06-2025) to ≈ $2.5k/mo (05-2026) over 11 months. Third-party: 5–10 templates earn ≈ $1–5k/mo, and the top 10 % of templates take most sales.
+- The bar is design quality and originality: responsive, accessible, clean components, real CMS content. AI can draft but the design taste is the moat. Build happens in Framer's visual editor, so it is not fully automatable; most of the user's 14 h/wk would go to design. The shelf is crowded and big creators are leaving.
+- Verdict: possible 2nd/3rd stream if the user likes design; weak fit for "AI-automated".
+### 44. Telegram Mini-App games (Adsgram) — ADD-ON to #1, LOW alone
+- Adsgram pays developers ≈ 0.5–2 TON per 1k views (≈ $3.8–16; undated). The clicker-game bubble has faded, and the audience is mostly low-CPM regions. The same HTML5 build could be wrapped for Telegram as an extra outlet. Paid in TON (crypto, allowed).
+
+### 45. Fab / Unity Asset Store AI assets — LOW
+- AI is allowed with disclosure. Fab is "flooded with AI slop" (one seller has 38k AI assets), and buyers filter out the AI tag. Shares are claimed at 88 % (Fab) and 70 % (Unity), unverified. No $3.3k evidence for AI-asset sellers.
+### 46. Numerai tournament (ML staking) — LOW
+- Payouts are proportional to NMR staked, and bad models get burned. The whole platform paid ≈ $182k in one month (01-2026) across 1.1M NMR staked. $3.3k/mo would need a six-figure stake plus a top model. Fails the $100/wk budget.
+
+### 47. Udemy AI courses — CLOSED for full automation
+- Fully AI-generated courses are rejected. The instructor's real expertise must lead; good-quality TTS is allowed only to assist, and AI use must be disclosed.
+### 48. Envato (ThemeForest/CodeCanyon) — CLOSED for AI
+- AI-generated content cannot be the main part of an item; Envato "is not accepting AI-generated content". All authors moved to a flat 50 % fee from 07-2026.
+
+### 49. Notion templates — LOW
+- Most sellers make < €100 in total. Grounded estimates: $0–3k/mo after 6–12 months. 10 % fee + $0.40 per sale. Commodity categories are saturated, and Notion's built-in AI raises the bar for what a template must do.
+### 50. Minecraft mods (CurseForge points / Modrinth ad share) — LOW
+- Pay is per-download points with no published rate. Modrinth gives creators 75 % of ad revenue. No evidence of meaningful money outside the top modpacks, and an AI-coded mod has to win downloads against thousands of others.
+
+### 51. Webtoon/comics (WEBTOON Canvas ad share, Tapas, GlobalComix) — LOW
+- GlobalComix removed fully AI works (03-2026). WEBTOON Canvas has an ad share, now in 7 languages, but readers and the community are hostile to AI art. No earnings evidence.
+### 52. Atlassian Marketplace (Jira/Confluence Forge apps) — MEDIUM (new top-3 candidate)
+- **What:** small paid add-ons for Jira and Confluence Cloud, built on Forge (Atlassian-hosted JS). Claude Code can write them, and they bill per user per month through Atlassian, so there's no payment setup or invoicing.
+- **Economics:**
+  - The marketplace has paid out $7B lifetime and lists 6,000+ cloud apps, 3,700 of them public Forge apps.
+  - From 2026, Forge apps pay a **0 % revenue share until $1M lifetime Forge revenue**; the standard rate is 16–17 % after that.
+  - Customers are businesses buying per seat, so ARPU is high compared with consumer stores.
+- **Evidence:**
+  - Agile Docs (solo founder): $1,285 MRR at 6 months and $4,149 MRR at 18 months, organic via the Jira forums and marketplace search.
+  - HN solo developer (≈ 2021): ≈ $3.5k MRR on 5–10 h/month.
+  - Jexo grew from two people to an app portfolio and was acquired by Appfire.
+  - All of this is older and anecdotal; there is no 2026 indie data.
+- **Costs:**
+  - Forge is free within a per-app monthly allowance. Usage-based billing started 01-2026 and overage is billed to the developer, so keep apps light.
+  - A free Atlassian developer site is available.
+  - Listing review takes 10–15 business days, often over several rounds.
+  - Paid listing needs an EULA, privacy policy and support channel; text support handled by AI is OK under the user's rules.
+- **Timeline:** ≈ 3–6 weeks to the first listed app. The trend shows as free-trial installs in weeks 1–3 after listing; money starts after the 30-day trials end. Reaching $3.3k MRR likely takes 9–18 months across 3–5 apps.
+- **Risks:**
+  - Security and trust programme requirements.
+  - Customer data handling: use Forge storage only, with no external egress.
+  - Competition from big vendors (Appfire, Tempo).
+  - Bug and support load.
+  - It's B2B, so a broken app hurts reviews.
+- **User time:** ≈ 2–4 h/wk (reviews, approvals, listing copy) once apps are built.
+- **Verdict:** a real-money channel with no ad spend and organic marketplace discovery. Slower than web games but more durable, recurring income. Possible #2.
