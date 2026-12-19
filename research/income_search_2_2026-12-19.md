@@ -368,3 +368,24 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - Beginner earnings are claimed at $100–500/mo in the first 90 days; full-time AI/video sellers at $3–7k/mo (WalletGrower, gross and unverified).
   - Seller commission is 20 % (Fiverr's total take ≈ 28 %).
   - **Verdict:** stays MEDIUM-LOW. $3.3k/mo means full-time-level order volume, which the user's 14 h/wk can't oversee.
+### 71. DriveThruRPG / DMs Guild TTRPG supplements — CLOSED
+- Primarily AI-written products are banned, and AI products are labelled and filterable. Chaosium pulled 40+ AI titles (10-2026).
+### 72. Spotify for Authors audiobook royalties — UNKNOWN (add-on to #6)
+- Pay comes from the Premium streaming pool plus à la carte sales, monthly via Spotify Payouts. No per-hour rate is published.
+
+## STACK MATH (honest; for the rundown)
+| Stream | Month 3 | Month 6 | Month 12 (good case) | Main driver |
+|---|---|---|---|---|
+| Web-game portfolio (15–30 games; Poki tests → CrazyGames/Playgama; licences) | $50–300 | $300–1,500 | $1–3k (a Poki hit: $3–10k) | hits |
+| KDP AI-assisted series (2 titles/wk cap; KU + Translate ×5 languages + AI audio) | $50–300 | $300–1,500 | $1–4k | read-through and catalogue size |
+| B2B add-ons (1–3 focused Forge/WP apps) | $0–100 | $100–800 | $0.5–3k | landing one proven category |
+| **Total** | **$0.1–0.7k** | **$0.7–3.8k** | **$2.5–10k** | |
+- $10k/mo from these three needs the top of every range or one outsized hit. Likely median at month 12 ≈ $3–5k.
+- Costs stay ≤ $100/wk: KDP covers ≈ $0–30 each (AI art allowed with disclosure), a domain for privacy/EULA pages ≈ $12/yr, Forge free tier, no ads.
+- The user's time is ≈ 14 h/wk:
+  - KDP ≈ 5 h (review and approve AI drafts, upload).
+  - Games ≈ 5 h (playtesting, portal submissions).
+  - Add-ons ≈ 2–4 h (listing, review rounds, AI-drafted support replies).
+- **#6 KDP: Kindle+ (KU renamed 10-21/22-2026):** same $11.99 price, now with audiobooks for US subscribers. **Listened pages, including Amazon's free AI "Virtual Voice" narration, count as KENP from the same KDP Select fund.** The 10-2026 fund was $67.7M plus $3.4M All-Stars. KENP ≈ $0.0042–0.0049 per page in 2026.
+  - **Implication:** every ebook gets a free AI audiobook through Virtual Voice that earns from the same pool, roughly doubling the surfaces per title at $0. It also means more competition for the pool.
+  - Correction: Virtual Voice is still an **invite-only beta**. It needs an eligible language and a $3.99–14.99 list price, and pays 40 % royalty on à la carte audio. How Kindle+ listening is paid is unclear across sources (KENP vs a separate fund). Treat audio as a bonus, not a planned income line.
