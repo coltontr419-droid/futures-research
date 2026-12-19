@@ -1046,3 +1046,7 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
     - **(b) Semi-manual:** AI Clips. I write the prompt, seed notes, icon and preview; the user (or I, if a desktop-control tool becomes available) clicks through Lens Studio on the PC in about 10 minutes per lens. That allows up to about 6 a day because of the 4-hour training limit.
   - Week 1 becomes: 3 AI Clips through Lens Studio on the PC, 3–5 Easy Lens camera lenses through the CLI, and 2 Web Lens games. User time goes up by about 30–60 minutes a week. Still well inside 14 hours.
   - Note: "Using AI Clips doesn't automatically enroll you in Lens+ Payouts." You must toggle enrollment at submission (the blog's "automatically monetizable" claim is marketing).
+- (#133 re-check 12-19) ChatGPT apps: digital goods, subscriptions and in-app services are **still not allowed**. The newest source found is a July 2026 review: physical goods via link-out only; developer revenue is 'promised later'. Nothing found for December 2026. Stays WATCH.
+
+### 151. FAST / streaming TV (Tubi for Creators, Roku, FAST channels) — LOW
+- Tubi for Creators (06-2025) licenses the existing libraries of **established** creators on a non-exclusive revenue share. It has 800+ creators and 45k episodes (12-2026), and the TikTok incubator cohort is hand-picked (12 creators). There is no self-serve upload and no stated AI policy. Roku Direct Publisher closed earlier. Getting in means curation through a relationship and an existing audience, which rules us out.
