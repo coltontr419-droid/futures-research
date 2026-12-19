@@ -986,3 +986,13 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - Review follows the standard Lens guidelines, and every update is re-reviewed. Assets: a 512×512 icon (no text or transparency) and a 720×1280 5-second H.264 preview.
   - Still in beta ("details can change"), with no access gate listed. Nothing in the docs bans ported browser games or AI-made content.
   - **Pipeline fit:** Poki also wants < 8 MB, portrait-friendly HTML5, so one Phaser/Pixi build pipeline can produce both. The game sets stay separate because of Poki's exclusivity. The best Web Lens design is a free core loop with Lens+ extra levels or modes behind `snapchat.subscription`, plus leaderboards and Bitmoji for social pull.
+- (#94 update) The user **has a fast PC** (memory, 12-19), so the hardware blocker is gone. Re-rated from PARKED to **MEDIUM-LOW**. What still counts against it:
+  - App proposals need approval, and there is a QA pass.
+  - Growth programmes ask for at least 500 DAU and 50% week-2 retention.
+  - Big established apps already own the popular games.
+  - A 1–2-week trend is unrealistic.
+  - It needs a game the user actually plays and knows. Taste matters, and AI can't supply it.
+  - Possible angle: a companion overlay (timers, build helper or tracker) for a mid-size PC game with no good Overwolf app yet. Only if the user plays such a game.
+
+### 148. Bethesda Creations / Verified Creator Program (paid Skyrim, Fallout 4, Starfield mods) — LOW
+- Curated: you apply with a portfolio, Bethesda QA approves each item, and the royalty split is not public. GamesRadar reported at launch that the programme **bans AI mods**, and the Creation Kit work is manual GUI work. Not a fit.
