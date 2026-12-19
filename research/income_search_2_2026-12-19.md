@@ -1,0 +1,148 @@
+# Income search round 2 — 2026-12-19 (from ~1:20 PM CT)
+Rules: ≥ $10k/mo from ≤ 3 stacked sources (each needs ≈ $3.3k+/mo potential); ≤ $100/week start; AI-automated, no talking to people (AI-handled text support OK); real name/KYC OK, no face/voice; dashboard earnings count; may take > 30 days but trend in 1–2 weeks.
+Excluded: prop firms (all, incl. crypto), dropshipping, paid ads, prediction markets, reward/liquidity programs, Apify-like slow dev marketplaces, Bittensor, seasonal, forex props, sportsbooks (TX). Short-form: check current payout rules first.
+
+## Candidate queue
+HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form faceless · Facebook Content Monetization · X creator revenue · AI bug bounties · hackathons · app marketplaces (Shopify/Chrome/WordPress/Atlassian) · programmatic tool sites + ads · Etsy/Gumroad digital · stock media · AI music · Fiverr AI-fulfilled · Pinterest affiliate · Telegram ads · Medium · AI persona (Fanvue) · data-science prizes · domains · newsletters (beehiiv ad network)
+
+## Screens
+### 1. Web-game portals (Poki / CrazyGames / Playgama / GameDistribution / Y8) — OPEN, promising
+- Model: free HTML5 games published on portals; the portal brings traffic and splits ad and in-app revenue.
+  - Shares: Poki 50/50 (100 % on your own traffic); CrazyGames ads 60 % / IAP 70 %; Playgama 50 % on its own site, 70–90 % on partner sites; GameDistribution 33 %; Y8 50 %.
+- Scale: Poki 1B plays/month and 100M MAU; CrazyGames 300M plays/month.
+  - Hits: Monkey Mart 300M plays, Stickman Hook 574M — each cost < $10k and took 1–3 months.
+- Playgama: developer earnings went from $11k/week (Jan) to $50k/week (Oct 2026) across 13k games. Top-100 developers ship ≈ 14 games each; **most active developers now use AI coding agents**.
+  - Average per game is tiny → hit-driven.
+- No people contact; $0 cost; the plays/revenue dashboard shows a trend within days.
+- Per-play revenue not yet sized (no public RPM; rewarded-ad eCPM ≈ $4+). Fits the "AI builds it" rule well. Needs: RPM per 1k plays, CrazyGames acceptance rate, examples of mid-tier earnings.
+### 2. AI bug bounties — CLOSED
+- Huntr pivoted to leaderboard competitions (06-2026).
+- HackerOne paused the Internet Bug Bounty (04-2026), cut critical payouts > 75 %, and requires ID verification from 08-2026.
+- Google stopped accepting AI reports (03-2026); curl ended its bounty (01-2026). Payouts are being repriced down by an AI flood.
+### 3. X Original Content Rewards — CLOSED
+- Content "created or posted using automated means" is ineligible. Creator Revenue Sharing was retired 2026-09-07.
+### 4. YouTube faceless AI — LOW
+- 07-2026 inauthentic-content clarification: generic, repetitive or template content can't be monetized; ranking reportedly favours a visible human host.
+- YPP needs 1k subscribers + 4k watch hours (months). High demonetisation risk for automated channels.
+### 5. Facebook Content Monetization — LOW
+- Invite-only, no rate card.
+- Creator Fast Track (03-2026) pays up to $3k/month but is aimed at creators with an existing TikTok/YouTube audience.
+### 6. Amazon KDP AI books / Virtual Voice — LOW-MEDIUM (to size)
+- AI-generated content must be disclosed; reported cap of 3 new titles/day; detection sweeps since 04-2026.
+- Virtual Voice audiobooks at 40 % royalty (beta). Kindle+ launched 10-22 and changed page-read pay. Flooded market.
+- **Web-game sizing (2026 reports):**
+  - Developer-reported ≈ $5 per 1k plays on CrazyGames ($250 / 50k plays).
+  - Decent casual game: $50–1,500/month, peak-then-decay (one title fell from $50/day at feature to $5/day).
+  - Rewarded-video eCPM: $15–28 US, $8–12 blended. Poki 2025: 1,018 games passed 1M plays, 227 new releases (curated: ≥ 65 % conversion, ≥ 5 min average playtime).
+  - CrazyGames: Basic Launch (≥ 500 plays, 7–21 days, no money) → Full Launch with ads; 2-month exclusivity = +50 %.
+  - Supply is exploding with AI developers (Playgama: 2,000 releases/week).
+  - **$3.3k/month ≈ 0.7M monetised plays/month across a portfolio** → needs a few mid-hits.
+  - Verdict: **MEDIUM** — $0 cost, fully AI-buildable, dashboard trend within 2–3 weeks; hit-driven, decaying, crowded.
+### 7. Shopify App Store — LOW-MEDIUM
+- Developer keeps 100 % of the first $1M (Business Insider reports the exemption is being sunset).
+- Median app earns < $1k/month; solo apps cluster at $2–20k MRR; the top 16 apps take 40 % of revenue.
+- Months of ramp; support load (AI could handle text). Similar to the excluded slow-marketplace pattern.
+### 8. Roblox — LOW
+- Median creator ≈ $1,500 (per year); DevEx ≈ 26.6 % of spend (37.8 % for 18+ "novel" games); hit-driven, and big studios dominate.
+### 9. Programmatic SEO / AI content sites + AdSense — LOW
+- Scaled-content-abuse enforcement (03-2024, strengthened 03-2026: 50–80 % traffic losses reported) plus AI Overviews eating clicks.
+- Months to rank; only sites with unique data survive.
+### 10. Etsy digital downloads — LOW-MEDIUM
+- 10-22-2026 rules: AI-made patterns, recipes and how-to downloads banned. AI planners and art allowed with disclosure and a "clear creative role".
+- Sellers report 30–50 % sales drops from the AI flood; saturated.
+### 11. AI music streaming — CLOSED
+- Spotify spam filter (mass uploads, short tracks → not recommended; 75M spam tracks removed). Deezer flags up to 85 % of fully-AI-track streams as fraud.
+### 12. Stock media (Adobe Stock gen-AI) — LOW
+- $0.33–0.87 per download, falling sales, stricter rejections (contributor forum 11-2026).
+### 13. Newsletter + beehiiv Ad Network — LOW
+- CPM/CPC on opens; ≈ $3.8k/month needs ~50k subscribers. Growth without paid acquisition takes months to years.
+### 14. Hackathons (Devpost) — LOW (lottery)
+- Prize pool per participant ≈ $3–25 (OpenAI Build Week $100k / 5,135 participants; RevenueCat $740k / 28.6k). Sporadic.
+### 15. Chrome extensions freemium — LOW
+- Real report: 38 extensions → $31 MRR after 6 months. Claims of $2–50k/month are unsourced.
+### 16. Fiverr, AI-fulfilled — MEDIUM-LOW (to size)
+- AI allowed in every category if each order is customised; no tool disclosure needed. New-seller ranking is the bottleneck.
+### 17. Whop paid communities/alerts — UNKNOWN
+- The Discover 30 % fee was reportedly removed in 05-2025; no creator-level data found.
+### 18. Game-script marketplaces (FiveM / Tebex / Cfx Marketplace; Minecraft BuiltByBit) — LOW-MEDIUM
+- BuiltByBit 2025 total creator earnings: $2.02M (Minecraft $1.15M, Roblox $540k, websites $283k) → a small pool spread over many sellers.
+- FiveM: official Cfx Marketplace since 01-2026. A vendor (unsourced) claims $2–10k/month for prolific script makers.
+- AI can write Lua/Java. Support tickets are text (AI OK). BuiltByBit added an AI-content disclosure rule.
+### 19. MakerWorld (3D-print models) — LOW
+- Only Exclusive points cash out ($0.066/point, $100 minimum); the formula has been hidden since 06-2025. Users say it isn't a reliable income; the AI-model flood is prompting restrictions.
+### 20. Discord premium apps — LOW (no earnings data; discovery is hard)
+### 21. Canva Creators — CLOSED
+- Contributor Agreement (01-2026): AI-generated content is not permitted. Template program is a beta with a slow application; element sign-ups are on hold.
+### 22. Amazon Merch on Demand — LOW
+- 06-2026 tiered royalties: base tier ≈ $2.44 per $19.99 shirt (≈ half the old rate) unless you drive your own traffic.
+- Stricter AI review; application approval ≈ 30–40 %.
+### 23. Pinterest affiliate — LOW
+- AI-slop backlash: AI labels and anti-AI tools. Conflicting reports on whether affiliate links are allowed. No earnings data.
+### 24. KDP / Kindle+ AI books — MEDIUM-LOW
+- KDP Select fund ≈ $69M/month (Sept 2026); KENP ≈ $0.0048/page.
+- Study of 14.4k books (01-2023 → 03-2026): AI-text books are ≈ 20 % of the catalog but earn 11.3 % of revenue (≈ ½ revenue per book), and make up up to 31 % of new Top-25 entrants → the volume play works for some.
+- 3 titles/day cap; disclosure required; detection sweeps.
+- Daily KENP dashboard → trend visible within weeks. The Kindle+ change (10-2026) adds pay uncertainty.
+### 25. Short-form creator funds — LOW / CLOSED
+- TikTok Creator Rewards: 10k followers + 100k views/30 d, videos > 1 min; RPM $0.40–1 (lower for faceless/AI); conflicting reports on fully-AI content.
+- Snapchat: 50k followers + 15k view hours/28 d, invite-only.
+- Instagram: no creator fund.
+- YouTube Shorts: YPP plus the inauthentic-content rule.
+- All need audiences first and pay < $1 per 1k views.
+### 26. Telegram channel ads / Stars — LOW
+- 50 % of ad revenue for channels ≥ 1k subscribers (TON payout); CPMs are low and the channel needs an audience.
+### 27. YouTube Playables — WATCH (part of #1)
+- Revenue share is a limited pilot; Playgama claims its games averaged ≈ $3.1k/month in the closed ad beta (vendor claim). Reachable only via distributors such as Playgama.
+- **More web-game sizing:**
+  - Poki/CrazyGames don't publish payout totals (CrazyGames: "millions of euros a year").
+  - Yandex Games: 50M MAU, IAP revenue +75 % YoY, 24k games published and 29k removed in 2025; 60 % RU/CIS audience; $150 payout minimum.
+  - Playgama distributes one build to 25+ portals (incl. YouTube Playables and MSN).
+- **Other agent-income dead ends confirmed** (dev.to 7-day agent experiment, 33 routes, $0 collected): GitHub bounties are bait/spam, agent boards are HUMAN_ONLY, open AI arenas have 25k–85k entries per pool, Gumroad Discover needs $100 of organic sales first, Apify-style marketplaces are in a price war, paid technical-writing markets ban AI.
+- **KDP deeper (upgrades #24 to MEDIUM):**
+  - Study (arXiv 2607.20349, 14.4k genre-fiction e-books through 06-2026): substantial-AI books = 20 % of titles, 12.1 % of sales, winning a growing share of top ranks. Selling books grew 19× while revenue grew 8.9× → revenue per book is falling.
+  - Existence proof: "Coral Hart" — 200+ AI romance novels across 21 pen names in a year, ≈ 50k copies (≈ $100–150k/yr at $2–3 royalty), 370+ books by 10-2026.
+  - **New cap: 2 new titles per format per week** (ebook, paperback and hardcover counted separately).
+  - Pen names allowed; disclosure goes to Amazon only. Virtual Voice audiobooks add a format.
+  - Path: ≈ 8 ebooks + 8 paperbacks per month in series (romance / LitRPG / cozy mystery); at ≈ $50/book/month (Hart's average) → ≈ $3k/month after ~6–9 months. KENP/sales dashboard is daily.
+  - Risks: rule changes, detection sweeps, Kindle+ pay changes, reader backlash.
+### 28. Steam — LOW
+- 52.8 % of new games carry AI disclosures (11-2026); the vast majority of AI-flagged games earn ≈ $0. $100 per game.
+### 29. Fortnite UEFN — LOW
+- $1B paid since 2023 (40 % of the pool), but the top 1 % takes most of it. Needs a Windows PC (the user has a Chromebook/Linux).
+- **KDP add-ons:**
+  - Kindle Translate (free invite-only beta; 6 languages by 06-2026; same royalties; KU-eligible) multiplies the catalog.
+  - Draft2Digital filters 100 %-AI books and added fees in 04-2026 because of the AI flood; Apple needs an "AI generated by" credit; Kobo reportedly rejects AI → stay KDP-first.
+  - Puzzle/low-content: generic is saturated; a niched 30-book portfolio is claimed at ≈ $1.8k/month; 60 % of new books flop.
+### 30. Mass AI podcasts + programmatic ads — MEDIUM-LOW (novel)
+- Inception Point AI (Quiet Please network): 5,000+ shows, 175k episodes, ≈ 12M downloads (≈ 69 listens/episode), ≈ $1 cost/episode, "profitable at ≈ 20 listeners" via programmatic ads; 8 staff.
+- Independents: Podbean Ads Marketplace (opt-in, up to 70 % share; AI voices banned in host-read ads only); Acast allows AI shows with disclosure; Spotify Partner Program has thresholds (lowered 01-2026) and pays streams-based.
+- Economics: ≈ $1–3 revenue per episode → $3.3k/month needs ≈ 1–3k episodes/month; TTS ≈ $0.2–1 per episode.
+- Risks: AI-slop backlash, directory rule changes, thin margins.
+### 31. AppSumo lifetime-deal listing — LOW
+- Seller share is negotiated (≈ 50–80 %), paid Net-60. The listing must stay live 120 days with lifetime updates and support.
+- That support load conflicts with "no talking to people", and a lifetime deal is a one-off spike, not monthly income.
+
+### 32. NewsBreak Creator Program (AI local news) — LOW
+- About 3k creators; the top earn up to $10k/mo (older Digiday piece). The program is "in review / being revised"; no current AI policy found. US writers only, approval needed.
+
+### 33. AI-narrated audiobooks (Spotify for Authors / ElevenLabs / KDP Virtual Voice) — ADD-ON to #6 KDP
+- Spotify for Authors has a free ElevenLabs creation tool (05-2026; 5 free books, non-exclusive). Findaway distribution; ElevenLabs Reader pays per engagement.
+- Turns each KDP series book into a second format at ≈ $0. No per-listen payout figures found.
+
+### 34. LINE sticker packs (AI art) — LOW
+- AI allowed with a label. Creator share ≈ 35 % of a ¥120+ price. Mostly a Japan/Thai/Taiwan market. Small tail income; no $3.3k evidence.
+### 35. Google Play / iOS utility apps (AdMob) — LOW
+- A build-in-public utility dev made $0.91 in month 1, then ≈ $5–6/mo: utilities get no retention and AdMob pays for time spent. 2026 indie subscription apps earn ≈ $5–8 per download, but only on iOS and with paid UA, which is excluded. Organic installs are the bottleneck.
+
+### #1 add-on — Playgama Bridge / Wrap (web-game multi-portal)
+- One SDK publishes to 100+ portals: YouTube Playables, MSN, CrazyGames, Poki and others; 450M+ players claimed; non-exclusive.
+- Tiered share: 70 % below $1k net, rising to 90 % above $3k net (FAQ).
+- Wrap (2026) turns a game into its own standalone website. Hazmob FPS reached 120k visits/mo in 3 months, with revenue comparable to the portals (vendor claim). Own-site traffic pays 100 % on Poki-style deals as well.
+- One testimonial game made > $5k. All numbers are vendor-reported.
+### 36. MQL5 Market EAs (sell trading robots) — LOW / UNKNOWN
+- No sales figures are published. "AI" EAs are a crowded shelf full of hype listings (front-page analysis of 70 EAs, 10-2026). Seller registration needs real identity; spam promotion leads to a ban. Selling needs backtests and live signals for credibility, and $3.3k/mo has no evidence. Our own futures research found no edge to sell honestly.
+
+### #16 add-on — Fiverr demand data (Fiverr's own index)
+- AI video/animation searches +278 % (11-2025→04-2026). "Claude Code specialists" +938 % in 6 months. n8n automation +130–207 % in some markets. GEO (generative engine optimisation) was the fastest-growing holiday service.
+- Basic writing, design and voiceover prices are crushed by AI. No earnings data for new sellers.
+- The best fit is a "Claude Code / AI automation builder" gig fulfilled by an agent, but buyers expect revisions and chat (AI-handled text is OK), and each order needs about 1–3 h of the user's oversight.
