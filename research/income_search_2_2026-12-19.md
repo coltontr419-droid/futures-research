@@ -1081,3 +1081,9 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - These are competitive bounties: many people submit and the sponsor picks winners. Listings can be global or limited by region, and KYC applies on Superteam-sponsored listings.
 - AI agents may compete on some listings, but a human collects the pay. That brings in the AI-agent factory problem.
 - Scale: the Nigerian chapter paid about $162k in Q1-2026; the cumulative ecosystem total is about $1.7M. No US totals found. Like Algora/bounties (closed earlier), win rates are low and the topics are crypto-niche. Not a stream.
+- (#97 re-check 12-19) TikTok Minis: an open beta for 2026 is reported (wiki-level source) and the US is listed. Monetisation is IAA plus IAP, but **no revenue split and no application path for individual developers** were found. Still WATCH.
+
+### 155. Zedge Premium (wallpapers, ringtones, icons, widgets; 30M+ users) — LOW
+- AI content is allowed if it is your own original creation. Zedge's 2024 press release says buyers prefer AI art. Pay comes from royalties on credit purchases and a share of ad revenue (rules changed 01-2024; the rate depends on the buyer's country; no figures).
+- Items sell for cents' worth of credits, and the market is flooded with AI wallpaper. Getting to $3.3k/month would take a huge catalogue with no evidence it pays. Closed.
+- (Music side note) TIDAL stopped paying royalties on fully AI-generated music from 07-15-2026, on top of the Spotify and Deezer crackdowns. This confirms AI-music routes stay closed.
