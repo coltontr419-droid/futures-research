@@ -215,3 +215,37 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - It's B2B, so a broken app hurts reviews.
 - **User time:** ≈ 2–4 h/wk (reviews, approvals, listing copy) once apps are built.
 - **Verdict:** a real-money channel with no ad spend and organic marketplace discovery. Slower than web games but more durable, recurring income. Possible #2.
+### 53. Google Workspace (Sheets/Docs) add-ons — MEDIUM-LOW (B2B add-on cluster with #52)
+- Examples: Sync2Sheets (solo, Notion↔Sheets) at ≈ $8.4–9k MRR, 400+ paying customers out of 40k installs, $0 marketing. Sheet Monkey at $8.5k MRR (13k users, 2024). A CSV-style tool reached $750 MRR in a few months. These are survivorship-biased indie stories.
+- Billing must be self-run (Stripe plus licence checks), so this is more work than Atlassian. Google OAuth verification and security assessment are needed for sensitive scopes, which can cost $ and weeks. Organic search inside the Workspace Marketplace works for niche utilities.
+- Fits the same build pipeline as #52 (AI-written Apps Script/JS). The ≈ 1 % paid conversion means each app needs tens of thousands of installs.
+### 54. monday.com Apps Marketplace — MEDIUM-LOW (B2B add-on cluster)
+- About 900 apps, a less crowded shelf than Atlassian. monday.com bills customers and pays the developer. No revenue share until $200k lifetime, then 85/15 (developer pages; terms may vary). The developer blog cites a "$30k SaaS on monday marketplace" case.
+- Same build pipeline as #52. Smaller customer base than Jira, but less competition.
+- **Cluster verdict (#52–54):** "AI-built B2B marketplace add-ons" is one stream: 3–6 small apps across Atlassian, monday and Workspace. The marketplaces supply discovery and billing, and support is text-only.
+- #1 add-on (third-party 2026 guides): Poki allows AI tools if the result is original (may ask for tools and prompts). Poki needs web exclusivity; CrazyGames doesn't (60 % ads / 70 % IAP, €100 monthly payout minimum). A well-performing casual title makes ≈ $200–2,000/mo, typically spiking then decaying (e.g. $50/day falling to $5/day). Outcomes are hit-skewed, so a portfolio is needed.
+### 55. Chatbot creator programs (Poe, Chai, Character.AI) — LOW
+- Poe: the creator sets a per-message price (in code or flat) and earns up to $20 per referred subscriber (2023–24 terms). The terms say the program can be changed or dropped at any time, and there is no 2026 payout data. Chai reportedly pays by engagement: top 1 % earn thousands a month, most bots single-digit dollars a day (second-hand). Character.AI has no cash-out and filed Chapter 11 on 10-13-2026.
+- Discovery inside these apps is a popularity lottery.
+### 56. Freepik/Magnific AI stock — LOW
+- Contributors make ≈ $0.04–0.07 per download, and near-identical AI batches are discouraged. Across stock, Shutterstock and Depositphotos are cutting royalties for 2027, and Alamy changed commissions 09-2026. The sector is shrinking.
+
+### #27 update — YouTube Playables
+- Revenue share is still a pilot "with select creators" with undisclosed terms. Outside monetization is not allowed. Now live in 50 markets. Mediacube claims 10x portfolio revenue growth from May to June 2026. Playgama's closed beta averaged ≈ $3.1k/mo per game (vendor claim). Revenue shows only as a portfolio total with a 48 h delay.
+- Access is only through aggregators (Playgama, Mediacube), so it is part of #1.
+### 57. White-noise / sleep-sound podcasts — LOW
+- Top makers reportedly made ≈ $18k/mo in 2023. Spotify then cut them from Ambassador Ads and considered removing them; automated (programmatic) ads are still allowed. The niche is saturated by early movers, and background listening means low CPMs. Spotify is moving Megaphone publishers to its own ad stack in mid-2026. No 2026 data.
+### 58. JetBrains Marketplace paid plugins — LOW-MEDIUM (B2B add-on cluster)
+- 85 % to the developer (JetBrains handles billing; agreement v3.1, 06-2026). Subscriptions are allowed. No indie revenue data found. Buyers are developers, who are price-sensitive and expect plugins to be free.
+
+### 59. WordPress freemium plugins (wordpress.org + Freemius) — MEDIUM-LOW (B2B add-on cluster)
+- The free version goes on wordpress.org (≈ 2-week review), which gives large organic search. Freemius takes 4.7 % + 2.3 % + gateway fees for billing and licensing.
+- Anecdotes: $5k MRR within 5 months (Freemius case study); $5–50k/yr for a well-kept solo plugin (unverified guide). The free version brings a support-forum load (AI text OK) and the market is crowded.
+- **#1 CORRECTION (important):** one developer's real numbers: 8 WebGL games, 451,327 CrazyGames plays, €556.92 lifetime, which is ≈ **€1.2 per 1k plays**. That is 4x below the $5/1k figure used earlier. At €1.2–5 per 1k, $3.3k/mo needs **0.7–2.7M monetised plays/month**, i.e. a featured hit or a big portfolio.
+  - The "vibe-coded game makes $50k/mo" story (404 Media, 03-2025) is Pieter Levels' fly.pieter.com. Its money came from direct brand sponsorships sold to his large X audience, so it can't be copied here.
+  - Poki claims 625M players in 2025 and ≈ 100M MAU; CrazyGames ≈ 50M MAU.
+  - Vibe1Up lists 1,032 AI-made games, so the AI-game shelf is filling up. The #1 confidence drops to MEDIUM-LOW→MEDIUM, and it depends on hits.
+### 60. Etsy personalised AI pet portraits — LOW-MEDIUM
+- Etsy's Creativity Standards name "a custom AI portrait of a buyer's pet" as a permitted item, with disclosure. Listings built entirely by bots are banned (10-2026); a person must prompt and choose. From 12-16-2026 the new Terms let Etsy train AI on seller content.
+- Each order means a buyer photo and messages (AI text OK, but quality checks need a human, ≈ 5–10 min per order). The niche is crowded with $5–20 portraits. Without Etsy Ads, early visibility is slow. No earnings data. $3.3k/mo ≈ 250–400 orders/mo, which breaks the user's 14 h/wk.
+- #6 KDP add-on: a rough benchmark is ≈ 1,000 full KU reads/mo across the catalogue ≈ $1.3–1.5k/mo from KU alone. Romance KU authors get 40–70 % of income from page reads. A catalogue of 10+ books in one genre earns far more than 1–3 books. Coral Hart has published 370+ AI books since 02-2025 under 10+ pen names (AFP); her income is not public.
