@@ -956,3 +956,9 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - **Twitch Extensions (Bits):** the developer gets 20% of 1¢ per Bit, i.e. 0.2¢. To earn $3.3k/month an extension would need about 1.65M Bits/month spent through it. No earnings data at all. LOW.
 - **Decentraland Creator Fund (launched 11-2026):** the beta season pool is $30k in total ($10k USDC per cycle) through 12-31, shared among all live games. Too small. LOW.
 - **Character.AI:** no creator payouts, only the in-app "Charms" currency with no cash-out. **GPT Store** revenue programme: never went beyond a 2024 US pilot, and nothing was found for 2026. **Alexa+ add-ons:** no 2026 monetisation terms published. All LOW.
+
+### 145. AI-model platforms (Civitai / Tensor.art / SeaArt) — LOW
+- **Civitai** Creator Program: the total monthly pool for **all** creators was **$26,903 in June 2026**, shared out by banked Buzz across 39M Buzz. Conversion loses 30–50%. You need a $10–25/month membership plus a Creator Score of 10–40k. Generator compensation became unbankable from 11-01-2026 (community posts on civitai.com/articles/33294 and 36254).
+- **Tensor.art** (TensorHub, launched 02-2026): pays weekly by run count and unique users. Incentives were restructured into 3 tracks on 07-22-2026. No rates published.
+- **SeaArt**: an incentive programme open to all, plus creator subscriptions at a 70/30 split (500+ followers required), and AI-character chat credits at 10% then 5%. "Top creators earn thousands" (36Kr 01-2026) is a claim, not data.
+- The pools are tiny next to Snap's $1.8M a month, and these are crowded hobbyist and NSFW-leaning communities. Not worth a stream.
