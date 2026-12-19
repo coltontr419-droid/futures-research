@@ -648,3 +648,11 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - What remains: Reddit Gold in-app purchases at $0.01 per gold, $10 minimum payout. Third-party ads are banned; content must be SFW and 13+. Without the Fund, that's a small market.
 - Why it matters: HTML5-style games (Devvit web views) built for #1 could be ported. Poki's exclusivity covers the open web, Discord and YouTube Playables; Reddit isn't listed (check the agreement).
 - Action: if a new Developer Funds cycle is announced, it becomes a strong add-on to #1 (payout by engagement, no curation gate). Re-check developers.reddit.com monthly.
+
+### 100. Samsung Galaxy Themes (curated theme designers) — MEDIUM-LOW, WATCH for a recruitment window
+- Fits the meta-finding (curated, limited supply): designers are chosen by portfolio screening, but **only during recruitment windows** (older material: about every 2 years; Samsung support page updated 02-2026 says to check the dates). Selected designers get Galaxy Themes Studio. Galaxy Store split since 05-15-2025: **80 % to the developer** on paid themes.
+- Unknowns: when the next window opens; whether AI-made art counts as "original" (the guidance bans copyrighted or stock images and says nothing about AI). Sales data is old (2017 decks).
+- Action: check the Samsung recruitment page monthly; if a window opens, an AI-assisted, hand-curated portfolio costs little to submit.
+
+### 101. Facer watch faces — LOW
+- The whole Facer app makes ≈ $100k/mo (Adapty estimate), so the pool for creators is small; the partner program is by application; and **Facer Imagine (AI watch faces generated in-app) launched 12-15-2026**, meaning AI now competes directly with creators. CLOSED.
