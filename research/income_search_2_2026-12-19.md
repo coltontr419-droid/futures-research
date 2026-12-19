@@ -662,3 +662,13 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 ### 103. Choice of Games / Hosted Games interactive fiction — CLOSED
 - "We Don't Use AI": they don't accept AI-produced prose, art or code across all three labels. Banned.
+
+### 104. GameMonetize / Y8 / Newgrounds (long-tail HTML5 portals) — LOW
+- GameMonetize: ≈ 45 % developer share (unverified guide), paid via PayPal or USDT; one developer "only got like a couple of dollars" for a year; a Trustpilot complaint says the dashboard stayed empty after setup. Y8 has a revenue-share page too. These are long-tail outlets, and they are inside Poki's "open web" exclusivity → use only for games that Poki and CrazyGames both decline. CLOSED as a stream.
+
+### #2 update (KDP, searched 12-19)
+- KENP rate: **Sep-2026 $0.005359 per page, an all-time high**, with the KDP Select fund at $69.3M (Jul-2026: $71M). A 300-page book read in full ≈ $1.45–1.60.
+- arXiv study (as reported): among **fresh Top-25 entries, the share with substantial AI content rose from ≈ 0 to 31 %** over the study window. AI-assisted books can reach the top lists; the market isn't closed to them, just crowded.
+- Income spread (2026 summaries): committed indie median ≈ $13.5k/yr; all-author median ≈ $2k/yr; 44 % of indies earn < $100/mo. Japanese reports on new mass-AI catalogues: ¥393 for 6 books, ¥0 in the launch month, ¥30k/mo for 5 books. **Mass catalogues fail; series quality is what counts.**
+- Disclosure: if AI wrote the text it counts as "AI-generated", even after heavy editing (Amazon). Declare it honestly; disclosure isn't shown to buyers.
+- No change to the MEDIUM-LOW rating; supports "1 genre, 1 pen name, a real series, better than average quality, not volume".
