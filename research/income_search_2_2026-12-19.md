@@ -489,3 +489,13 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - Payment is Net-60 via Tipalti with a €100 minimum. No revenue-per-1k-plays figure is published.
   - Midgame ads are capped at 1 every 3 minutes, and rewarded ads have the highest eCPM.
   - **Signal timing:** CrazyGames gives a kill-or-keep read within 7–21 days per game, which fits the user's 1–2-week trend rule.
+### 80. Creative Market / Cubebrush / design-asset shops — LOW
+- Creative Market labels primarily AI-generated products, with buyer filters coming. Cubebrush hides tagged AI assets automatically. This is the same pattern as Etsy, Fab, Envato and stock: AI is allowed but labelled and pushed down.
+- #6 audio add-on (non-Amazon): Google Play Books makes free auto-narrated audiobooks in 6 languages with a **52 % revenue share** (beta), and Apple Books offers free digital narration for eligible English ebooks. But both need the ebook distributed outside Amazon, which breaks KDP Select exclusivity for that ebook. Option: keep ebooks in KDP Select, and if Virtual Voice doesn't invite us, use Spotify/ElevenLabs for the audio rights (non-exclusive). Minor upside.
+- #1 jam add-on: the Coolmath Game Jam 2026 paid **$10k / $5k / $5k** for web games (05–06-2026; watch for 2027). Micro Jam pays $200 every two weeks. Gamedev.js (Poki-backed, April) gives mostly licence prizes. SlapJam AI explicitly allows AI with disclosure. Jams are lottery side income, but they also give portal exposure and prototype practice.
+- #1 add-on (Arkadium, developers.arkadium.com):
+  - Licenses or publishes HTML5 games across 300+ media partners (USA Today, Washington Post, AARP, MSN, Daily Mail, Dictionary.com), ≈ 18M monthly users.
+  - **Audience is adult casual players (25+)**: solitaire, mahjong, crossword, word and puzzle, a different audience from Poki's kids and teens.
+  - 30 % revenue share, with an exclusivity period of unstated length. Submission is a playable link through a form, with feedback within ≈ 2 weeks. No violence or adult content.
+  - This is a good outlet for AI-built word and puzzle games, which are easy for AI to build well.
+  - Coolmath also licenses non-exclusively (games@coolmath.com, terms unpublished).
