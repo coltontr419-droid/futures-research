@@ -278,3 +278,54 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - **Small standalone Connect utilities that could be copied:** Render Markdown (3,798 installs, last update 2021, free), CQL Search (954, paid), Manage Users (932, paid), Issue Time in Status (814), GitHub Gists (753), Swagger UI for Confluence (646, paid), Q&A (640, paid), Workflow Rules (555), Description History (479).
   - Apps are typically **free for ≤ 10 users**, so many installs pay $0.
   - **Verdict:** #52 drops to **MEDIUM-LOW**. It works only as a focused bet: copy a proven category such as agile charts, or replace a stale Connect utility. Even then only ≈ 1 % of new apps reach ≥ 100 installs. Ranks below web games and KDP.
+### 64. TikTok Shop affiliate with AI videos — LOW
+- AI is allowed only with disclosure. Shoppable videos and lives ban AI voices and still images (05-2026); shoppable videos need ≥ 3 s of dynamic footage. TikTok is detecting mass-produced AI spam, and brands such as SharkNinja ban AI affiliate videos and claw back commissions. This is the short-form tightening the user warned about.
+- #6 KDP risk add-on: reported **04-2026 enforcement sweep**. Undisclosed AI titles were pulled without warning, accounts were suspended for repeat violations, and books from 2023 were reviewed (author-services blogs; no primary Amazon confirmation). **Disclosed** AI content stays publishable, so the rule is: always tick the AI disclosure for text, cover and translation. It is not shown to readers.
+- **#1 Poki details (developers.poki.com, read 12-19):**
+  - **Scale:** ≈ 1B gameplays/mo and 100M MAU spread over only **600+ developers**, roughly 1.7M plays per developer per month on average. At ≈ $1–2.5 to the developer per 1k plays, the *average* Poki developer makes ≈ $1.7–4k/mo. This is heavily skewed and only a rough sanity check.
+  - **Split:** 100 % of revenue from direct traffic, 50/50 on Poki traffic. The default deal is web-exclusive for 5 years (Discord and Playables count as web; Steam and mobile are free). A non-exclusive one-time licence fee is the alternative.
+  - **Free testing pipeline, which gives the 1–2-week trend signal the user wants:**
+    1. Playtest: 10 recordings.
+    2. Player fit test: 500 real players, ≈ 5 h, up to 2 per day; healthy is ≥ 3 min average with ≥ 25 % of plays over 3 min.
+    3. Web fit test: ≈ 7 days on real category pages, measuring click-through, conversion to play and time on page.
+    4. Review: 1–2 weeks. The agreement and global release take ≈ 2–3 months.
+  - **Bar:** ≥ 65 % conversion to play and ≥ 5 min average playtime.
+  - **Plan:** use Poki's fit tests as the kill or keep filter for each AI-built prototype. Losers go non-exclusive to CrazyGames and Playgama.
+### 65. New 2026 creator programs sweep — nothing fits
+- Picsart pays by engagement on social campaign posts (social posting). X OCR excludes automated content (#3). YouTube raises YPP thresholds for new channels from 02-2027 (YouTube gets harder). Amaze is a commerce platform (not a fit).
+
+## RUNNING RANKING (updated 12-19 ≈ 1:50 PM; for the user's return)
+1. **AI-built HTML5 web-game portfolio** (Poki fit tests → Poki/CrazyGames/Playgama Bridge → YouTube Playables, MSN, Discord, Telegram, own Wrap site). MEDIUM.
+   - $0 cost. Poki's 500-player fit test gives a signal within days.
+   - Hit-driven at ≈ €1–5 per 1k plays, so $3.3k/mo needs ≈ 0.7–2.7M plays/mo.
+2. **KDP AI-assisted genre series** (romance/fantasy pen names; ebook + KU, plus free Kindle Translate into 5 languages, Virtual Voice / Spotify ElevenLabs audio). MEDIUM-LOW→MEDIUM.
+   - $0–30/book for covers.
+   - Disclosure is mandatory (04-2026 sweep). Cap 2 titles per format per week. Money compounds over 6–12 months.
+3. **AI-built B2B add-ons** (Atlassian Forge "Runs on Atlassian" at 0 % share; WordPress freemium; Workspace; monday; Wix). MEDIUM-LOW.
+   - Own data: the median new paid Atlassian app has **1 install**. Works only if aimed at a proven category or a stale Connect utility.
+   - Recurring and durable if it hits.
+4. Fiverr AI-fulfilled niche gigs (AI video, automation / "Claude Code" builds). MEDIUM-LOW. Needs user oversight per order and has a slow new-seller ramp.
+5. Framer templates (100 % share + referrals; ≈ $1–5k/mo for 5–10 good templates). Design-taste-bound; weak AI fit.
+6. Lower: FiveM scripts, AI podcasts, Etsy AI portraits, Workspace add-ons, Chai/Poe bots, Telegram games.
+- **CLOSED:** bug bounties, X rewards, AI music, Canva, Medium, Envato, TPT, Udemy (full AI), x402, short-form funds, YouTube faceless (LOW), stock (shrinking).
+- **Honest caveat:** no candidate has verified evidence of $3.3k/mo from AI automation alone at ≤ $100/wk. Every top stream is hit- or catalogue-driven and needs ≈ 3–12 months. $10k/mo from ≤ 3 streams is a stretch goal, not an expected outcome.
+- #1 revenue-per-play spread: vendor ARPDAU of $0.08–0.15 for casual (Playgama citing "Unity Gaming Report 2026"; probably mobile) would mean ≈ $80+ per 1k players. That conflicts with the developer-reported €1.2 per 1k plays (CrazyGames) and $5 per 1k. **Use €1–5 per 1k plays for planning.** Nitro's report (4.2B sessions, 806 domains, H1-2026) shows browser games earn 2.4x the network average per session (9.7 % of earnings from 4.1 % of sessions), so game traffic monetises better than ordinary web pages.
+### 66. AI persona creator on Fanvue — MONEY IS REAL, but FLAGGED (user's call)
+- **Platform:**
+  - Fanvue's run-rate is ≈ $200M (07-2026), doubling in 5 months. Sacra estimates AI-generated creators bring ≈ 15 % of revenue (≈ $30M/yr).
+  - Fanvue is one of the few big platforms still allowing fully synthetic creators; Fansly banned photorealistic AI in 06-2025.
+  - Fanvue takes 20 % (some sources: 15 % for the first 3 months). It claims AI-assisted messaging brings 6.3x earnings.
+- **Typical outcome:** over half of all creators earn < $15k/yr. "Top AI creators $20k+/mo" is an unsourced review claim.
+- **How it would run:** an image/video model keeps the persona consistent, and AI writes the paid DMs.
+- **Traffic:**
+  - Traffic has to come from social posting (Instagram, Reddit, X, TikTok). There's no in-platform discovery, so the social accounts are the real work.
+  - Those platforms police undisclosed AI and adult content, and accounts get banned.
+- **Concerns to put to the user:**
+  1. It's adult or adult-adjacent; the money is mostly in NSFW.
+  2. Fans being misled about chatting with a real person, an ethical and legal risk. AI labelling would be required.
+  3. Payment-processor and platform policy risk.
+  4. Social-account bans cut off traffic.
+  5. Reputational risk under the user's real name and KYC.
+- **Verdict:** not ranked. Present it as an option the user must explicitly opt into; don't recommend it by default.
+### 67. Snapchat / Pinterest / LinkedIn creator pay — CLOSED for AI
+- Snap: fully AI-generated videos are no longer recommended on Spotlight and are no longer paid by the Unified Monetization Program (2026). Pinterest Creator Rewards ended in 2022. LinkedIn is limiting the reach of AI content "lacking original perspective". This confirms the user's warning: short-form AI payouts are closed nearly everywhere.
