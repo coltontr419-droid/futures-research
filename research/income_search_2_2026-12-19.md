@@ -849,3 +849,14 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 ### 134. New AI-game platforms (Nimble Fox web store, The Sandbox Studio, Game Jolt) — LOW
 - Nimble Fox (early access since mid-10-2026): creators keep 70 %, one-time card payments, ≈ 100 games, small audience; mainly an AI Unity tool vendor. The Sandbox Studio: creators keep 100 % until 12-31-2026, then 70 % on in-game purchases and 50 % on cosmetics; crypto-linked audience. Game Jolt: named, no terms. Too small or crypto-linked. CLOSED.
 - Useful facts from Nimble Fox's 12-11-2026 comparison: **Poki reached 625M players in 2025** (company release, 03-2026); Poki accepts AI-assisted games if "a human has heavily edited and tested everything"; itch.io deleted "a couple terabytes" of AI spam in 11-2026 and has a "No AI" player filter; CrazyGames pays monthly from €100 with no exclusivity. Discord Activities is "now open to all developers" (inside Poki's exclusivity).
+
+### 135. VRChat Creator Economy / curated art shops — LOW
+- VRChat sellers apply by form (account standing plus a monetization plan) and need 3D avatar or world skills; curated art shops (Exhibtd: GB only; Covet: window closed) aren't relevant. CLOSED.
+
+## RUNNING RANKING v4 (12-19 ≈ 4:10 PM, after the niche round 2b #111–135) — supersedes v3
+1. **Poki-first AI web games** — MEDIUM (back pocket by user choice). Plus cheap add-ons: Arkadium (75 %), and **Play games for cars** (#126, a new category since 09-2026 with low supply).
+2. **Fanvue labelled AI persona** — MEDIUM-LOW, high variance; cheap 2–3-week test approved as a plan ("keep that plan").
+3. **KDP fiction series (#2) / trade exam-prep book plus app (#117/#129)** — both MEDIUM-LOW. Exam prep has real paying demand (an EPA 608 app ≈ $7k/mo estimated), but AI app factories already cover the long tail, so only best-in-niche quality wins. Its plus: a 3-week signal from store analytics.
+4. Atlassian Forge dashboard gadgets / Fiverr gigs — MEDIUM-LOW (unchanged).
+- WATCH: Samsung Themes window, Meta Horizon's new bonus programme, Reddit Developer Funds' next cycle, TikTok Minis terms, ChatGPT digital goods, aescripts (70 %, data thin).
+- Round 2b closed: Garmin IQ, Nexus DP, MSFS, TV apps, Roll20/Foundry, Superhive, TrainingPeaks (credentials), embroidery, Silhouette/Design Bundles, fonts, HubSpot themes, FlutterFlow, Autodesk (licence), XR stores, Playdate, toolbox talks, Nimble Fox/Sandbox, VRChat. Atomm is parked (needs a laser).
