@@ -621,3 +621,10 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - Zendesk / Salesforce AppExchange / HubSpot / Slack / Zoom marketplaces: smaller than Atlassian, where my data pull already showed the median new paid app has 1 install; sales-led and security reviews → LOW.
 - TradingView invite-only scripts: selling and access are handled off-platform (needs marketing and DMs); the house rules ban misleading performance claims → LOW, and it talks to people.
 - Sheet music (SMP Press 50 %, MuseScore): arrangements need musical judgement; AI arrangements are poor; a small market → LOW.
+
+### #1 update (verified 12-19 ≈ 2:10 PM from developers.poki.com pages)
+- **The submission form lists "AI/Claude/ChatGPT" as an engine option** next to Unity/Godot/Phaser/ThreeJS. AI-built games are an expected input, not a grey area. (The content and brand guidelines page wasn't read; the "empower, not shortcut" AI wording from earlier still applies.)
+- The submission form is public ("Submit your game"). It asks for: a playable browser build with no login, or a gameplay video; 3 screenshots; whether the game was already released elsewhere; studio, team size and engine. "Every game on Poki is hand-picked. We keep daily releases limited." Third-party guides that call it "invite-only" are out of date or wrong.
+- Player fit test: self-serve once **≥ 10 playtest recordings have been watched** and a thumbnail is set. It runs in ≈ 5 hours, at most 2 per day, free and repeatable. Pass = average > 3 min AND ≥ 25 % of 500 plays over 3 min. Successful games average 5+ min (10+ for management and simulation games). This gives a **same-day signal per iteration**, which is the fastest feedback loop of any idea in this search.
+- Terms re-confirmed: 100 % of revenue on direct traffic, 50/50 on Poki traffic, web exclusivity (Steam, app stores and consoles stay ours).
+- No Poki acceptance rate is published anywhere.
