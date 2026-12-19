@@ -450,3 +450,14 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - **#1 per-play check from a Poki example:** Blacktop Police Chase has 4.5M plays (released 02-2025, #3 car game on Poki). Its developer reports "close to six figures from two games". If the two games total ≈ 5–10M plays, that's roughly **$9–20 per 1k plays on Poki**, about 10x the CrazyGames anecdote (€1.2/1k). Poki's audience (US/EU-heavy, long sessions, rewarded ads) appears to monetise far better.
   - **Revised:** a Poki title with ≈ 300–400k plays/mo could plausibly make $3.3k/mo. The second game's plays are unknown, so this is a rough inference.
   - Correction after reading the article: the 4.5M figure is **US plays over 12 months only**. Global plays are likely 2–4x higher, so the per-play estimate drops to ≈ **$3–10 per 1k plays on Poki**, still above CrazyGames. No timeframe was given for the "six figures". Drive Mad (Fancade, #1 car game) earned > $1M in global revenue. Car games are 5.8 % of plays in that category report.
+- **#1 Poki top-developer pay (Poki, 2025):** "top developers" earn **$50k–$1M per year**, up 10x in 5 years. That's spread over 600+ studios, 1,000–1,500 curated games and 227 new games released in 2025, with 625M players in 2025.
+  - The bottom of the top tier is ≈ $4.2k/mo, so one Poki-accepted hit in the top tier would cover a third of the $10k goal.
+- #1 Poki technical: initial download < 8 MB (third-party guide). Poki "reaches out only to games that fit", publishes no acceptance rate, and has ≈ 1,500 games from 600+ developers (04-2026).
+### 79. Shopify Theme Store (curated, limited supply) — LOW-MEDIUM
+- A curated store of ≈ a few hundred themes; themes sell for ≈ $180–400 each. Revenue share is 15 % (from 2025; the older terms were 0 % under $1M/yr). Strict review: poorly tested themes are rejected, and repeat rejections can mean suspension.
+- Design and merchant-UX quality is the gate, the same taste-bound problem as Framer (#43). Acceptance is very hard, and full theme builds take months. AI-built Liquid code is fine, but the design still needs a person.
+- **#1 AI build evidence (2026):**
+  - Solo developers shipped Claude Code-built games to Steam Early Access (Catvivors; CODEX MORTIS as "100 % AI-developed").
+  - The browser game Grumbulus was built by 2 developers in 2 evenings with Claude; its demo drew 10.5k players at 71 min average session (self-reported).
+  - **Playgama has an MCP server, so an agent can publish directly from Claude Code.** That's a fully automatable pipeline for the overflow outlets.
+  - Commentators note there's no retention or revenue data yet showing AI-made games can sustain a business.
