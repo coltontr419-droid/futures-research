@@ -416,3 +416,23 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - **#1 genre targeting (CrazyGames US report: 1.74B sessions, 05-2025→05-2026):** hypercasual was the #1 genre for 79 % of hours and puzzle for 21 % (strongest in the mornings). The two together held the top 3 in 99.9 % of hours. Traffic is 22 % higher on weekdays (school and work breaks). Google/Newzoo: ages 41–55 prefer word, math and physics puzzles and card games; ages 13–20 prefer action and strategy.
   - **Plan:** hypercasual and puzzle prototypes. They are also the easiest for AI to build and polish, and the most crowded, so originality comes from a twist on the mechanic.
 - #1 add-on (Facebook Instant Games): still Meta's main game platform on Facebook and Messenger, monetised by IAP plus interstitial and rewarded ads. Banner ads are being phased out by 03-2027, and legacy Canvas games are cut off. An HTML5 build can be ported with the Instant Games SDK as one more outlet. No earnings data; discovery depends on social sharing.
+### 76. Bot-driven game-item arbitrage (CS2 skins: Steam ↔ CSFloat/Skinport/Buff) — LOW
+- Bots can scan and trade, but margins are ≈ 3–10 % per flip after fees. 7-day trade protection and holds slow capital turnover. Steam balance can't be cashed out, only third-party sites pay cash. Valve changes rules without warning (trade-protection updates).
+- $3.3k/mo needs ≈ $15–30k of inventory, far beyond $100/wk, and the space is crowded with pro bots.
+### 77. AI news sites for Google News/Discover — LOW (same SEO crackdown as #9, plus site-reputation-abuse rules)
+- #1 Playgama reputation: Trustpilot has 13–14 reviews. Support is called "extremely slow" and "ignored 9 out of 10 times"; G2 praises time saved. Payout threshold is $100. Split is 50 % on playgama.com and 70 %+ on partner sites. No independent payout reports were found. Treat Playgama as a distribution add-on and keep CrazyGames as the second direct portal.
+### 78. Affiliate via AI-search / GEO (being cited by ChatGPT, Perplexity, AI Overviews) — LOW
+- Google referrals to small publishers fell ≈ 60 % YoY (06-2025→06-2026, Chartbeat), and AI Overviews appear on 43 % of searches. LLM referrals are growing but small (one vendor example: 0 → 6 % of traffic in a year), though they convert better.
+- Citations go to established review and comparison sites. A new AI-written site won't get cited. Same verdict as #9.
+- #59 WordPress update: new plugin submissions reached **500+/week in 03-2026** and ≈ 3k reviews in 06-2026, against 12.7k for all of 2025. AI has flooded the directory, as with Atlassian, though the approval bar hasn't dropped. There's a Plugin Directory MCP server for AI tools. A new plugin faces the same "median ≈ 0 installs" problem. Stays LOW-MEDIUM.
+
+## META-FINDING (for the rundown)
+- In 2026, every channel where AI can build the product has been flooded:
+  - Atlassian: median new paid app = 1 install.
+  - WordPress: 500+ submissions/week.
+  - Playgama: 600 new developers/week.
+  - KDP: catalogue ×38 against revenue ×9.
+  - Fab, Etsy, TPT and stock media too.
+- Because AI has made building free for everyone, the edge left is in **curated or gated channels with limited supply** and in **taste and polish**.
+- **Poki is the clearest example: ≈ 1B plays/mo over only ≈ 600 curated developers.** So the #1 plan should be Poki-first: AI builds the game, the user plays it and sets the direction, and Poki's free fit tests filter.
+- The non-curated portals and the other marketplaces are overflow outlets.
