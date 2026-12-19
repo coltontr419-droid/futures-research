@@ -725,3 +725,19 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - **CORRECTION (#1 Arkadium):** the "30 % revenue share" noted earlier is wrong. Arkadium's launch coverage (04-2024 and 08-2024) says selected developers **keep 75 %** of revenue, with an exclusivity period; there's also a $1M publishing fund (APF1). Arkadium aimed for up to 30 new games a year; its 75 games reach ≈ 18M monthly players. No 2025–26 outcome data. This makes Arkadium a stronger outlet for adult word and puzzle games.
 
 ## STOP 12-19 ≈ 2:12 PM — user back. 110 screens in round 2. Final ranking = RUNNING RANKING v3 plus the Arkadium correction.
+
+## FANVUE DEEP DIVE (12-19, after the user returned; user: ethics not a concern, fictional person)
+- **Platform size:** Fanvue's own press releases: > $100M run rate (01-2026), **$200M run rate (07-2026)**, > 250k creators. Sacra (04-2025): fully-AI personas ≈ 15 % of gross sales. Fee: 20 % (some guides say 15 % for the first 30 days after ID checks).
+- **Distribution (estimates):** TheDeepFeed (own estimates, unsourced): median creator $150–300/mo; ≈ 60 % under $500, 25 % $500–2.5k, 10 % $2.5–10k, 5 % over $10k. My check: $200M ÷ 250k creators ≈ $67/mo mean, so the true median is probably near $0, and $3.3k/mo is roughly top-5 % or narrower. Named top AI personas: Emily Pellegrini ≈ $23k (one month, 01-2024, self-reported); Hailey Lopez $2.5–4k/mo; the top ones $10–20k+/mo (Sacra).
+- **Costs:** image/video tools $40–180/mo for one serious account; cloud GPU (RunPod 4090) $0.34–0.69/h, ≈ $15–40/mo for 150 clips; a serious setup costs $100–500/mo before the first subscriber. A PC with a decent GPU can generate locally. Time: a vendor estimate is **20–40 h/wk per active account**, mostly content and chat.
+- **Funnel:** Instagram/TikTok content → link in bio or DM → Fanvue; chats close the paid subscriptions. Conversion rates: none published.
+- **Rules:**
+  - Fanvue: AI accounts must be labelled; never claim to be a real person (in chats too); real ID checks on the owner; up to 15 AI accounts. AI-assisted chat is allowed (Fanvue's 04-2026 post recommends reviewing AI chats weekly), and the rules on fully automated chat are tightening. OnlyFans bans AI chatbots outright.
+  - Instagram (from ≈ 09-2026): synthetic personas must carry an **"AI-generated profile"** label; undisclosed personas lose Explore, Reels and feed recommendations. Labelled ones stay eligible.
+  - Reddit (03–04-2026): labels for bots and human-verification push; each community sets its own AI rules.
+  - X: only narrow labelling rules so far.
+  - → **Only the fully disclosed route is viable.** I won't help with ban or shadowban evasion, and my search tool also refuses that query.
+- **Law (Texas):** no TX law found that targets fictional adult AI content specifically. Hard limits: nothing that could look underage (TX SB 1621 covers computer-generated depictions of children) and no resemblance to any real person (TX HB 449, federal TAKE IT DOWN Act). Not legal advice.
+- **Failure:** TheDeepFeed: "most people who try this lose money"; "Every honest case study ends in a ban" (those were the undisclosed ones).
+- **Verdict:** MEDIUM-LOW, with very high variance. Higher ceiling than KDP, a much lower median than the hype. The bottleneck is building an audience on Instagram/Reddit under AI labels, not making realistic content. Fits the rules (AI-handled text) only if Fanvue's automated-chat limits allow it.
+- **Possible cheap test (2–3 weeks, ≈ $50–100):** one labelled persona; Instagram plus the Reddit communities that allow AI; Fanvue with a free tier. Track followers per week, link clicks and subscribers. Kill if there are fewer than ~10 paying subscribers by week 4.
