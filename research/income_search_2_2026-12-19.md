@@ -892,3 +892,6 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 ### 140. Picsart Earn (pay-per-performance for content made with Picsart and posted on your own socials) — LOW
 - Launched 04-07-2026; open to all with no audience minimum; campaign-based; **80k+ creators shared > $1M in under 2 months** (≈ $6 each on average) → a short-form posting and clipping model (#68 pattern) on our own social accounts. CLOSED. (Facebook Creator Fast Track pays up to $3k/mo but needs an existing TikTok or YouTube following → not us.)
+
+### 141. ZEPETO Studio avatar items (Naver Z) — LOW
+- 2.83M creators (2022), a 30 % platform fee, cash-out only from 5,000 Gems (≈ 465k KRW ≈ $340) via Payoneer; outlier creators at 15M KRW/mo (2022); no current data, no AI-texture policy, and an Asia-centred audience in decline. Template textures are AI-friendly, but there's no evidence of 2026 demand. CLOSED.
