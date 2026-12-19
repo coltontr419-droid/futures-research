@@ -132,3 +132,7 @@ Pass rate 23–38 %; ≈ 1 payout per funded account. Not yet: random-side place
 7. Clipping: $100–1.5k/month side income with manual posting; low.
 8. Closed: RSOC, SparkLoop, iOS apps, Allora, liquidation bots, Civitai, Recall, agent marketplaces, Apex/MFF/LucidDaily (≈ 0), DayTraders S2F (+$0.7–1.4k official), FundedNext/TopOne direct (≈ +$1k), forex/CFD props (§131, user declined).
 **Budget truth:** at $100/week every route is a lottery in month 1 (P(any payout by day 30) ≈ 20–35 %, median $0). $10k/month needs ≈ 5 Bulenox 100K + 2 Hyro 100K slots, funded from payouts — a multi-month ramp. P(≥ $10k/month by month 6) is ≈ 10 % from $100/week alone.
+- **HyroTrader size and plan checks** (random side, 8 seeds; $ per 30 days per slot):
+  - One-Step 50K ($449): BTC +$747 / +$1,073; ETH +$1,761 / +$1,369.
+  - Value rises with size: 10K ≈ +$130, 25K ≈ +$0.3–0.8k, 50K ≈ +$0.75–1.8k, 100K ≈ +$1.7–4.0k.
+  - **Two-Step is worse** (100K: BTC +$1,109 / +$5, ETH +$1,668 / +$826, with negative seeds; 25K ≈ 0) → use One-Step.
