@@ -499,3 +499,15 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - 30 % revenue share, with an exclusivity period of unstated length. Submission is a playable link through a form, with feedback within ≈ 2 weeks. No violence or adult content.
   - This is a good outlet for AI-built word and puzzle games, which are easy for AI to build well.
   - Coolmath also licenses non-exclusively (games@coolmath.com, terms unpublished).
+- **#1 variant: own-domain daily puzzle game (shareable results, display ads, 100 % revenue):**
+  - Actorle: a 3-day build reaching ≈ $4k/mo through a display-ad partner. Traffic came from a newsletter feature and virality.
+  - Waffle: built in 2 weekends; daily active users rose with each press mention, with no SEO.
+  - Krillion (07-2026): millions of daily players reported.
+  - Clues by Sam: 50k DAU.
+  - Twofer Goofer: only ≈ $7k/yr, with first money from licensing to Arkadium and Kongregate.
+  - It's a lottery on virality, but AI can build one in 1–3 days and keep it running unattended (a daily puzzle generator). There's no talking to people unless outreach to the press is counted.
+  - **Worth 2–3 cheap shots** within the games stream: one domain at ≈ $12/yr each, with an ad network once traffic arrives.
+- #1 own-domain ads: Google H5 Games Ads is by application on top of AdSense, with approval not guaranteed. Venatus (which owns AdinPlay) and Playwire have unpublished traffic minimums. AppLixir claims no minimum. **Practical route for own sites: Playgama Wrap or Poki's 100 %-direct-traffic deal until traffic justifies a direct ad network.**
+- **Admin notes for all streams:**
+  - Every platform needs a W-9 tax interview before the first payout. The 2026 1099-NEC threshold is $2,000 (up from $600). The 1099-K threshold is reportedly back to $20k/200 transactions (verify with the IRS). All income is taxable whether or not a form arrives.
+  - No Texas-specific restrictions were found for KDP or the game portals; Texas has no state income tax.
