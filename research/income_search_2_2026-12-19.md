@@ -786,3 +786,12 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 ### 121. Machine-embroidery design files — LOW
 - A mature, price-sensitive Etsy market (shops with 22k–43k sales since 2018–21; files ≈ $3.99); auto-digitizing costs ≈ $12/mo but produces jump-stitch and tension errors that buyers check for; sellers advertise "100 % manually digitized". AI's weakness is the product's main quality factor. CLOSED.
+
+### 122. Craft-cutter design stores (Silhouette Design Store, Design Bundles, Creative Fabrica) — LOW
+- Silhouette: no designer-programme or AI terms found. Design Bundles' partner stores are invitation-only, and its in-house Illustrate AI pays partners per download but keeps ownership of the artwork. Creative Fabrica runs its own AI generators (direct competition) under its 03-13-2026 Studio terms. Flooded, with the platforms making the AI content themselves. CLOSED.
+
+### 123. Fonts (MyFonts, Fontspring, own foundry) — LOW
+- Type experts on TypeDrawers say high-quality fonts are scarce for training and AI fonts are weak; MyFonts and Fontspring curate foundries; no AI-font policy or small-foundry sales data found. AI isn't good enough for the core product. CLOSED.
+
+### 124. HubSpot Template Marketplace (CMS themes) — LOW
+- 607 themes; the top ones are **free** (Focus 41.8k installs, Sprocket Rocket 39.3k, Thrifty 29.8k), and a paid filter showed no paid cards. The model is a free theme plus paid upsells (migration $999, consulting), which means talking to clients. Review within about a week; 3 tries to get approved; payments go to the provider via Stripe or PayPal; no AI rules. Selling paid themes alone looks weak. CLOSED.
