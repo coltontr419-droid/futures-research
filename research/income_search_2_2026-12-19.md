@@ -545,3 +545,13 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 ### 81. ElevenLabs Voice Library payouts — EXCLUDED by user rule (needs the user's real voice)
 - Voice creators have been paid $22M+ (10.4k creators by 05-2026), but payouts need a Professional Voice Clone of a human voice. The user said no voice, so it's excluded. Noted only in case the user reconsiders voice-only work; no face is needed.
 - #52 fact check: "free for ≤ 10 users" is a vendor *option* (the 1–10 user tier can be set to $0, with a Marketplace filter for it), not a rule. Many vendors use it, so many installs are free-tier instances. Billing follows the user count of the instance the app is installed on.
+- #28 Steam confirmed LOW:
+  - 52.8 % of new Steam games carried an AI disclosure in 11-2026 (24 % a year earlier).
+  - AI-disclosed games drove 60–90 % of release growth across a 53k-game study, and "almost none make money".
+  - The median paid 2026 game grossed ≈ $350–1,728, and 3 games took 43 % of revenue in early 2026.
+  - This is the same flood pattern again; curated Poki stays the exception.
+- #1 more context:
+  - itch.io deleted "a couple terabytes of AI slop" in 2026.
+  - Poki actively manages variety: it declines extra submissions in crowded genres and wants web-first games (not mobile ports) with a fresh angle on a trend.
+  - Out of scope: gambling, scary themes, chat systems.
+  - Poki publishes no genre-demand data, so use the CrazyGames hypercasual and puzzle share data.
