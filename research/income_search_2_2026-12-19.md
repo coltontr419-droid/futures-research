@@ -1094,3 +1094,6 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - The exclusive term is **5 years**, "indicative"; the real terms are in each agreement. A search snippet saying "7 years" came from an older page version.
   - Web scope: the open web, Discord and YouTube Playables. Excluded: Steam, mobile app stores, consoles.
   - **Snapchat, Reddit and TikTok are not mentioned.** The safe plan is still separate game sets, or Poki's written OK through their dev-relations Discord (#poki), which is text only.
+- (#136 niche angle) The docs say "all engagement from Lens+ subscribers is treated equally" whatever the country. All 44 eligible countries pay the same per engagement, and Snap's big markets include India (213M users), the US (104M), Pakistan, France (29.8M) and Saudi Arabia (24.7M; DataReportal via aggregators).
+  - No per-country subscriber split is public (Statista paywall). Total subscriptions are 30M+ across Snapchat+, Lens+, Platinum and storage plans.
+  - **Idea to test in month 1:** lenses localised for under-served big markets, using Arabic, French and Hindi text and themes (evergreen only, no religious or seasonal hooks). Lens supply in those languages is likely thinner than in English while the pay per engagement is the same. It's a cheap A/B: the same generative core with localised prompt, icon and preview.
