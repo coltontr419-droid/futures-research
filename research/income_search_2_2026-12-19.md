@@ -632,3 +632,13 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - **Web fit test:** ≈ 10,000 real players on category pages over 3–5 days; scored 0–5 per metric (CTR, time on page, conversion to play) against category benchmarks, where 3 = category average; a pass goes to final review automatically; retests allowed with new versions. It earns nothing while in test.
 - **Content rules:** all-ages only; no chat systems; "Direct copies and clones are never accepted"; "Templates and asset flips with little modification don't qualify"; AI: "empower, not shortcut", "No AI watermarks or prompt text visible", "No untested generated content ships", must show tools on request; may decline crowded genres. Common decline reason: excessive load size or poor performance.
 - **Plan impact:** order = Poki fit tests first; CrazyGames/Playgama only for games Poki declines (and then those games can never go back to Poki for rev share). Keep every game original (own mechanic twist), AI art hand-curated, with no visible AI artefacts.
+- (#1 evidence) The only "typical" figure found: a commercial publishing guide (bountyboard.gg, 2026) puts a realistic first web game at **≈ $500–3,000/mo**, depending on genre, update cadence and age. No developer postmortems with exact Poki first-month figures turned up (searched 12-19).
+
+### 97. TikTok Minis (mini-games inside TikTok) — WATCH, possible second outlet for #1
+- Official docs: in-app ads (incl. rewarded video) and in-app purchases; payout after platform fees via revenue statements and invoices; needs business and tax info on the Developer Portal; "launch mini-dramas and mini-games in approximately one month from registration" (technode). Live in the US plus ~9 other markets. TikTok sells paid user acquisition for it (Growth Max), which means the organic share for small developers may be thin.
+- Not published: the revenue split, and whether individual (non-company) developers are accepted. The 2025 pilot partners were studios (Voodoo, Nitro Games).
+- Key point: Poki's web exclusivity lists the open web, Discord and YouTube Playables. TikTok isn't on that list, so a TikTok Minis port of a Poki game *might* be allowed; the agreement must be checked first.
+- Action if #1 starts: after the first Poki release, read the TikTok Minis developer terms and ask Poki (by email, text only) whether TikTok Minis is inside the exclusivity.
+
+### 98. GX.games (Opera) / Samsung Instant Plays — LOW
+- GX.games: free publishing, developer sets the price; Opera pitches it as a marketing touchpoint, and no rev share was found. Samsung Instant Plays: no developer terms found. Both are within or near the "open web" that Poki exclusivity covers → skip.
