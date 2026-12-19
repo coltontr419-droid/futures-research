@@ -656,3 +656,9 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 ### 101. Facer watch faces — LOW
 - The whole Facer app makes ≈ $100k/mo (Adapty estimate), so the pool for creators is small; the partner program is by application; and **Facer Imagine (AI watch faces generated in-app) launched 12-15-2026**, meaning AI now competes directly with creators. CLOSED.
+
+### 102. Pocket FM / audio-series writing — LOW
+- Big creator pool (₹300 crore paid in 2025, target ₹1,000 crore in 2026; company-reported), but mostly Indian creators and Indian-rupee scale (the top 1 % earn > ₹50 lakh/yr ≈ $60k). For English writers: 6-month contracts, Indeed reviews (2.8★) call contractor pay "awful", and Forbes reports Pocket FM **cancelled 200 writer contracts and moved to AI plus user-generated content**. The platform generates its own AI series (30k+ live), so it competes with us. CLOSED.
+
+### 103. Choice of Games / Hosted Games interactive fiction — CLOSED
+- "We Don't Use AI": they don't accept AI-produced prose, art or code across all three labels. Banned.
