@@ -927,3 +927,26 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - Since 01-2026 the Watch Face Format has been the only format allowed. Legacy faces lost their in-app purchases. Distribution is through Play, or Watch Face Push as an alternative.
 - No revenue figures exist. In Samsung developer forum threads, people say almost no one profits since the move to Play ("released 9 watch faces and never made it into the 'new' section"). The established designer brands (Matteo Dini, Infinity Watchfaces) hold the top of the store. Facer only says "some partners make a living".
 - Thousands of designers, a listing-driven store and no promotion: the same shape as KDP but with a smaller market. Not worth a stream.
+
+### 99 (update 12-19 ≈ 4:30 PM): Reddit Developer Funds came back. Upgrade from WATCH to **MEDIUM, conditional on an H1-2027 cycle**
+- My earlier note ("no successor") was wrong. Help Center articles exist for **H1 2026 Terms** (install-based) and **H2 2026 Terms** (08-01 → 12-31-2026; support.reddithelp.com article 50860336905108). Both returned 403 when fetched. The figures below are relayed by a third party (byog.red), which says they are Reddit's published examples.
+- **H2 2026, engagement-based:**
+  - A one-time **$4,000** payment at 5,000 Daily Qualified Engagers (7-day rolling average). After that you must apply.
+  - **Monthly** pay depends on the prior month's average daily qualified engagers:
+    - 6k → $111
+    - 10k → $556
+    - 25k → $2,222
+    - **50k → $5,000**
+    - 100k → $6,053
+    - 250k → $9,211
+    - 500k → $14,474
+    - 1M → $25,000
+  - At most 3 apps per developer. Bot or inauthentic engagement doesn't count. Apps that reached tier 3+ in the earlier program can't get the one-time payment.
+- **H1 2026, install-based:** $500 at 50 qualified installs, +$1,000 at 250, +$2,000 at 1,000, so $3.5k per app in total. The most-installed apps were moderator tools (Bot Bouncer 10k installs, Comment Mop 6k).
+- **Evidence that the audience numbers are reachable:** MatchPal hit 75k unique qualified engagers on its best day and 1M+ impressions a day (r/Devvit post); Honk had 300k+ subscribers; a 2026 games hackathon drew 700+ entries, so competition is growing.
+- **Fit with the rules:**
+  - Devvit Web means TypeScript or HTML5 inside a Reddit post (Phaser works), which is fully buildable with Claude Code.
+  - You post the game in your own subreddit or in communities that install it. That is posting, not one-to-one talking.
+  - Daily puzzle loops are exactly what the DQE metric rewards.
+- **Poki exclusivity** covers the open web, Discord and YouTube Playables. Reddit is not on the list, but ask Poki in writing before porting a Poki title. Otherwise build separate Reddit-native games.
+- **Main risk:** H2 ends 12-31-2026, and **no H1-2027 terms found yet**. The record is one long cycle, then H1, then H2, renewed every half-year so far, so a renewal is likely but not confirmed. Verdict: build only once H1-2027 terms are posted. If they are, this becomes the third leg of the "web games" stream (Poki, Snap Web Lens, Reddit), all fed from one game pipeline.
