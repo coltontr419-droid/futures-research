@@ -541,3 +541,7 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 **Stream 3:** decide after the 2-week read; the Atlassian chart gadget or Fiverr.
 - #6 launch visibility: BookBub's "New in Kindle Unlimited" email feature is a paid launch placement, i.e. a paid ad. That's excluded unless the user approves a one-off within the $100/wk budget. With no promotion, a debut book from a new pen name may get close to zero reads, and organic visibility mostly comes from series read-through and also-boughts after books 3–5.
+- #6 audio add-on (ElevenReader Publishing): from 02-19-2026 it pays **$0.20 per hour of verified listening, capped at $2.50 per book** (or per listener per book; docs differ), plus 60 % of direct sales after store fees. It's non-exclusive. A 10 h audiobook earns at most $2.50 per listener. Small, but $0 to add once audio exists.
+### 81. ElevenLabs Voice Library payouts — EXCLUDED by user rule (needs the user's real voice)
+- Voice creators have been paid $22M+ (10.4k creators by 05-2026), but payouts need a Professional Voice Clone of a human voice. The user said no voice, so it's excluded. Noted only in case the user reconsiders voice-only work; no face is needed.
+- #52 fact check: "free for ≤ 10 users" is a vendor *option* (the 1–10 user tier can be set to $0, with a Marketplace filter for it), not a rule. Many vendors use it, so many installs are free-tier instances. Billing follows the user count of the instance the app is installed on.
