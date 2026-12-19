@@ -688,3 +688,29 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 ### 107. Fiverr Go (sell a "Personal AI Creation Model" trained on your work) — LOW for a newcomer
 - Only vetted freelancers with a proven Fiverr track record can join; it costs $25/mo; the "Personal AI Assistant" ($29/mo) answers client messages, which fits the AI-handled-text rule. No earnings or adoption figures found (only 2025 launch coverage). Useful later for #3B (Fiverr gigs) if a seller account builds a record: the AI assistant handles messages and the model handles first drafts. Not a standalone stream. CLOSED as its own item; folded into #3B.
+
+### 108. Kakao emoticons (Korea) — CLOSED
+- Kakao restricts listings of generative-AI emoticons (policy since 2023, still in force per a 04-2026 post: AI-generated images cannot be used as-is, they must be substantially hand-redrawn). The audience is Korea-only, the review process isn't disclosed, and eligibility for foreign creators is unclear. Banned for our purposes.
+
+### 109. Facebook Instant Games — overflow only (still alive in 2026)
+- Meta moved all Instant Games to a "Network Enabled Zero Permissions" platform (migration deadline 08-31-2026; games that didn't migrate lost in-app purchases on 09-01 and disappeared on 09-30). It is being maintained, not grown; no 2026 ad-revenue data. Not on Poki's exclusivity list (open web, Discord, YouTube Playables), so a port may be allowed (check the agreement). Low priority.
+
+## RUNNING RANKING v3 (12-19 ≈ 2:10 PM) — supersedes v2
+1. **Poki-first AI-built web games** — MEDIUM, stronger after today's checks.
+   - Poki's own submission form lists "AI/Claude/ChatGPT" as an engine.
+   - The free player fit test (500 players, ≈ 5 h, 2 per day) gives a same-day signal. Then a web fit test (≈ 10k players, 3–5 days), then final review.
+   - 50/50 on Poki traffic, 100 % on direct traffic, 5-year web exclusivity. Releasing on other portals first lowers the deal to a flat licence fee.
+   - Sub-channels in the same stream:
+     - Arkadium for adult word and puzzle games (30 %).
+     - Own-domain daily puzzle shots.
+     - Possible non-web ports to check against the exclusivity: TikTok Minis, FB Instant, Reddit Devvit if its fund returns.
+   - Typical first game ≈ $500–3k/mo (one guide); hits make six figures.
+2. **KDP cozy-fantasy / cozy-mystery series** — MEDIUM-LOW.
+   - KENP hit an all-time high of $0.00536 per page in Sep-2026.
+   - 31 % of fresh Top-25 entries carry substantial AI content (arXiv).
+   - Quality series, not mass catalogues.
+3. **Third slot is still weak:** Atlassian Forge dashboard/report gadgets (#52 data) **or** Fiverr AI gigs (with Fiverr Go later).
+   - WATCH items that could replace it if they open: Samsung Galaxy Themes recruitment window (80 %), Meta Horizon's "new metrics-driven" bonus programme, Reddit Developer Funds' next cycle, TikTok Minis terms.
+- Flagged for the user's decision: the Fanvue AI persona.
+- Expectation unchanged: month-12 median ≈ $3–5k/mo total. $10k needs a Poki hit.
+- Screens since v2 (#84–109) found nothing new that beats #1–#3. Closed: bounties, RapidAPI, n8n, other HTML5 portals, Webflow/Figma, tool sites, agent stores, Overwolf (hardware), public-domain translations, Pocket FM, Choice of Games, Minecraft Marketplace, Kakao, Facer.
