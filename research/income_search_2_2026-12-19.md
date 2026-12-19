@@ -770,3 +770,11 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - Watch-outs: copyrighted standards (AMA CPT codes, NFPA/NEC full text) must not be reproduced; exam vendors' trademarked names are OK only descriptively; AI disclosure applies.
 - Unknown: how crowded each exam's search results are. Next step if chosen: a 1-hour check of Amazon search results for 20 exams (number of results, review counts, BSR of the top 5) to find exams with fewer than ~10 serious competitors.
 - Also: **Kindle Translate** (free, KU-eligible) now covers ES/DE/FR/IT/PT, and "less than 5 % of titles on Amazon.com are available in other languages" (Slator). Exam prep is mostly US-specific, but the cozy-fiction books (#2) can be translated at no cost.
+- (#117 note) Amazon search pages return HTTP 503 to automated fetches, so the competition check for exam-prep titles must be done in the user's browser (≈ 30 min: 20 exam keywords → number of results, top-5 review counts and publication years).
+
+### 118. aescripts + aeplugins (After Effects scripts and extensions) — MEDIUM-LOW, data thin
+- A curated niche marketplace with built-in buyers (motion designers pay for time-saving tools); its own catalogue already sells AI-enabled tools (AE Actions needs a local Claude Code/Codex CLI). AI writes ExtendScript/UXP well. Testing needs After Effects (≈ $23/mo) on the user's PC, inside the budget.
+- Unknown: the developer commission (one itch.io comment calls the licensing and commissions "heavy-handed"), the AI-authorship policy, and sales per product. Next step if pursued: read the aescripts developer agreement and look at review and launch counts for the newest 50 products.
+
+### 119. Autodesk App Store (AutoCAD/Revit plug-ins) — LOW (licence cost)
+- ≈ 4,000 apps (2022), Revit ≈ 1,200 and AutoCAD ≈ 960; professional buyers with budgets; payment via PayPal/BlueSnap; split unconfirmed. Blocker: developing and testing needs a Revit or AutoCAD licence (≈ $2–3k/yr; only a 30-day trial) → over budget. CLOSED unless the user has a licence.
