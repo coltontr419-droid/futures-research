@@ -98,3 +98,12 @@ Scratch engine `fwd2phase.py` (A122 bar logic generalised to eval → funded; va
 | 25K ($269) | +117/+422/+418 | +430/+850/−22 (mean ≈ +$370) | mean ≈ 0 |
 | 100K ($674) | +1,461/+2,532/+2,398 | +2,594/+4,192/+828 (mean ≈ **+$2.3k**) | mean ≈ +$1.2k |
 Pass rate 23–38 %; ≈ 1 payout per funded account. Not yet: random-side placebo, other coins, forward test. Diversifies vs MNQ (BTC, 24/7).
+- **Robustness (random side, 8 seeds, 8 % floor):**
+  - BTC 100K, K=2: +$1,987 (2022-23) and +$2,584 (2024-26) per 30 d. Every seed positive; min +$475.
+  - BTC 100K, K=1.5: +$2,025 and +$1,657.
+  - BTC 25K: +$275 to +$449.
+  - **ETH 100K, K=2: +$4,014 (2024) and +$3,286 (2025-26).** Every seed positive; K=1.5 gives ≈ +$3.4k.
+  - ETH 25K: +$576 to +$783.
+- **Day 30 on $100/week:** a 15–35 % chance of any payout, median $0, mean ≈ $270–340.
+- **6-month reinvest ramp:** median −$410/month; mean +$1.2–3.7k/month from month 2; P(≥ $10k in a month) ≈ 5–12 %.
+- Crypto Fund Trader (US via Match-Trader; bots OK) is a multi-asset CFD-style firm (6 % max, a 50 % split at level 1, a trailing drawdown on some programs). It is close to the forex props the user set aside in §131, so it was not simulated.
