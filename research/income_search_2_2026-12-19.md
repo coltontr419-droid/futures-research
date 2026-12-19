@@ -398,3 +398,21 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - Practical rules (engineer's blog, 06-2026): portrait mode is required; hook within seconds; no text tutorials; every extra MB loses a few % of players. Use Phaser, PixiJS or PlayCanvas, not Unity.
   - **Implication for the plan:** Poki needs real human creative direction and polish, using the user's 5 h/wk for playtesting and art direction, so it's not hands-off. CrazyGames and Playgama are the lower-bar outlets for less polished AI games.
 - #1 CrazyGames AI rules: no AI-specific rule. Rejections are for inappropriate content, broken requirements, failing PEGI-12, or content aimed at kids. Full Launch is decided by CrazyGames "solely" on editorial, quality and performance grounds, and repeat non-compliant submitters get restricted, so don't spam low-quality AI games. itch.io reportedly doesn't support AI-generated games.
+- #6 KDP evidence: almost no credible AI-series income reports, and "$5k/mo with AI" books are themselves the hustle. Japanese anecdotes: 5 AI books ≈ ¥30–50k/mo (≈ $200–330); 15 books ≈ ¥2.7k/mo (≈ $18). Surveys: median indie author earns ≈ $2k/yr, and 44 % of indies earn < $100/mo. One AI pseudonym is claimed to have grossed $1.7M (unverified).
+  - **Verdict:** KDP stays #2 but its confidence drops to MEDIUM-LOW. Outcomes are extremely skewed, and the arXiv data shows revenue per book falling.
+### 74. AI red-teaming competitions (Gray Swan Arena; plus Anthropic/HackAPrompt bounties) — LOW-MEDIUM, sporadic
+- Gray Swan has paid out > $1M in total to > 15k participants; top performers get invited to its paid red-team community. The 2026 IPI challenge pool was $300k (Anthropic, Meta, GDM, Reflection), run in waves through 11-02-2026. Some pools are split pro-rata per successful break; the top individual in one challenge won $10.9k.
+- Rules reportedly require a human to drive the attacks, and automated tooling may be barred. This needs real skill and the user's hands-on time, and competitions are irregular.
+- Verdict: a side lottery with a real skill angle, not a monthly stream. Watch for the next wave.
+### 75. Quick batch (known structure, no new data) — LOW
+- AI translations of public-domain foreign novels on KDP: allowed if marked as a translation, but demand is tiny.
+- Bilingual graded readers on KDP: a niche of #6, likely saturated.
+- Minecraft Marketplace: partners only.
+- VRChat/Booth avatars: need 3D craft.
+- Wallpaper Engine workshop: unpaid.
+- itch.io assets: AI disclosure required, small sales.
+- Micro-SaaS via SEO: SEO is broken (#9).
+- Acquiring micro-sites: $400/mo of capital buys ≈ $15/mo of income.
+- **#1 genre targeting (CrazyGames US report: 1.74B sessions, 05-2025→05-2026):** hypercasual was the #1 genre for 79 % of hours and puzzle for 21 % (strongest in the mornings). The two together held the top 3 in 99.9 % of hours. Traffic is 22 % higher on weekdays (school and work breaks). Google/Newzoo: ages 41–55 prefer word, math and physics puzzles and card games; ages 13–20 prefer action and strategy.
+  - **Plan:** hypercasual and puzzle prototypes. They are also the easiest for AI to build and polish, and the most crowded, so originality comes from a twist on the mechanic.
+- #1 add-on (Facebook Instant Games): still Meta's main game platform on Facebook and Messenger, monetised by IAP plus interstitial and rewarded ads. Banner ads are being phased out by 03-2027, and legacy Canvas games are cut off. An HTML5 build can be ported with the Instant Games SDK as one more outlet. No earnings data; discovery depends on social sharing.
