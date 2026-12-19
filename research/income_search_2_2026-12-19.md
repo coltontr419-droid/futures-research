@@ -974,3 +974,7 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - Deals mean contracts and ongoing back-and-forth with a publishing manager (text and Discord, but still a relationship).
   - The work is in Unity/mobile, which is heavier for AI than HTML5.
 - **Synergy:** Poki's exclusivity leaves app stores to the developer. So a #1 game that **already proved itself on Poki** (playtime above 3 minutes and good CTR) can be sent as a video to these publishers' free CPI tests. That uses their money to find a mobile upside. Only worth it for proven titles; don't treat it as a stream of its own.
+
+### 147. Boom Learning (interactive task cards for K-12) — LOW
+- Boom acts as a retailer, not a marketplace, and lists through TpT. AI text is allowed if it is fact-checked and disclosed. **AI images are allowed only from Adobe Firefly, Shutterstock AI or Getty AI**, with disclosure. No ads. Boom "proactively edits and depublishes" decks.
+- No earnings data. The buyers are the same teachers as TpT, which is already crowded and was screened earlier. Not worth a stream.
