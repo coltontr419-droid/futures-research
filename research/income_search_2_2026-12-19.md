@@ -249,3 +249,32 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - Etsy's Creativity Standards name "a custom AI portrait of a buyer's pet" as a permitted item, with disclosure. Listings built entirely by bots are banned (10-2026); a person must prompt and choose. From 12-16-2026 the new Terms let Etsy train AI on seller content.
 - Each order means a buyer photo and messages (AI text OK, but quality checks need a human, ≈ 5–10 min per order). The niche is crowded with $5–20 portraits. Without Etsy Ads, early visibility is slow. No earnings data. $3.3k/mo ≈ 250–400 orders/mo, which breaks the user's 14 h/wk.
 - #6 KDP add-on: a rough benchmark is ≈ 1,000 full KU reads/mo across the catalogue ≈ $1.3–1.5k/mo from KU alone. Romance KU authors get 40–70 % of income from page reads. A catalogue of 10+ books in one genre earns far more than 1–3 books. Coral Hart has published 370+ AI books since 02-2025 under 10+ pen names (AFP); her income is not public.
+### 61. Teachers Pay Teachers AI worksheets — CLOSED
+- TPT is banning AI-generated resources (Chalkbeat, 10-2026) after "AI slop" coverage (08-2026). TES also targets AI spam.
+### 62. Data products (Snowflake Marketplace / Datarade / AWS DX) — LOW
+- Snowflake partners booked $100M+ in H1-2026 (+277 % YoY), but buyers are enterprises with procurement and sales calls (talking to people). Datarade takes 30 %. The data is usually scraped, which is Apify-like (excluded) and carries legal risk.
+
+### 63. x402 / paid MCP tools for AI agents — CLOSED for now
+- 165M transactions and ≈ $50M cumulative volume (≈ half is test traffic). Of 37k agent-payable services, only 246 have ≥ 20 paying agents (10-2026). The average ticket is $0.30. No developer earnings were found, consistent with the dev.to $0 experiment.
+- #6 KDP add-on (Kindle Translate): as of 06-30-2026 it covers EN↔ES/DE/FR/IT/PT, is free and can be enrolled in KU. Amazon says "thousands of authors" and "millions of pages read", with ratings 4+. It is still for "select authors". A translated title multiplies each series book across 5 more KU markets at $0. No sales data.
+- #1 add-on (Discord Activities): open to all developers; in-app purchase SKUs (US/UK/EU desktop); the fee is reportedly 15 % on the first $1M. Activities are multiplayer social games inside voice channels, an extra outlet for an HTML5 build. No revenue data. Monetisation is IAP-only (no ads), so it needs a game people pay for.
+- #1 add-on (Yandex Games): 50M+ MAU, developer revenue +75 % YoY (2025). Payouts in rubles to a US developer carry sanctions and banking risk. Skip unless Playgama already routes it.
+- **#52 Atlassian add-on (verified 2026 details):**
+  - "Runs on Atlassian" Forge apps keep **100 %** up to $1M lifetime. They need no Connect modules, Forge UI, OAuth, and no calls outside Atlassian. A paid app needs no company: a sole trader passed partner verification with a personal tax ID. The user is in the US, so a W-9 is enough. A security questionnaire is required, and review takes 10–15 business days.
+  - **Structural opening:** Connect descriptor updates stopped in 03-2026 and **Connect end-of-support begins Q4-2026**. Connect apps that vendors don't port to Forge will strand their customers, and Forge-native replacements can take those installs. Worth building a list of abandoned Connect apps with many installs; the marketplace listing pages show install counts and last-updated dates.
+- #54 add-on (Wix App Market): 80/20 split (a cut-off docs line hints at 100 % in the first year), $200 payout minimum, free hosting with the Wix CLI. Small-business buyers. Belongs in the same B2B cluster.
+- **#52 Connect sunset (verified):**
+  - **Connect end of support moved to 01-31-2027.**
+  - No new Connect apps have been accepted since 09-2025, and Connect apps could not get updates after 03-2026.
+  - After the end date, Atlassian fixes only critical security issues and deprecates Connect features "with little notice". Apps keep running for now but can break as the platform changes.
+  - Third-party forge-apps.com tracks migration status (green Forge / yellow in progress / red still Connect); unverified. Its red, high-install apps are the target list.
+  - **Timing fits:** a Forge replacement built in 01-2027 meets customers looking for alternatives in Q1-2027. This is the only time-boxed structural edge found in round 2.
+- **#52 REALITY CHECK (own data pull, 12-19 1:40 PM):** public Marketplace API (`/rest/2/addons?hosting=cloud`), 8,618 cloud apps. Scratch copy: /tmp/claude-1000/s/813509904894/scratchpad/atl/all.json.
+  - **Payment model:** 6,004 paid-via-Atlassian, 2,258 free, 356 vendor-billed.
+  - **All paid apps:** median **3 installs**; p75 39; p90 289; p99 3,406. 1,040 paid apps have ≥ 100 installs.
+  - **Newer listings (≈ 2,511 paid apps with new-format IDs, many likely 2025–26 and probably AI-built):** median **1 install**, p90 **6**, p99 91. Only 26 have ≥ 100 installs and 12 have ≥ 300.
+  - **Top new apps:** a set of agile chart gadgets at ≈ 1,300 installs each (Monte Carlo, CFD, Throughput, Created-vs-Resolved), plus planning poker / retro (≈ 500) and a PDF/Markdown exporter (527). **The shelf is now flooded, and a new paid app's typical result is ≈ 0.**
+  - **Connect stragglers:** 827 apps are still on Connect; 43 of them have ≥ 500 installs. The stale ones are mostly free integrations from big SaaS vendors (Miro, Zeplin, Clockify, Google Chat) that we can't replace.
+  - **Small standalone Connect utilities that could be copied:** Render Markdown (3,798 installs, last update 2021, free), CQL Search (954, paid), Manage Users (932, paid), Issue Time in Status (814), GitHub Gists (753), Swagger UI for Confluence (646, paid), Q&A (640, paid), Workflow Rules (555), Description History (479).
+  - Apps are typically **free for ≤ 10 users**, so many installs pay $0.
+  - **Verdict:** #52 drops to **MEDIUM-LOW**. It works only as a focused bet: copy a proven category such as agile charts, or replace a stale Connect utility. Even then only ≈ 1 % of new apps reach ≥ 100 installs. Ranks below web games and KDP.
