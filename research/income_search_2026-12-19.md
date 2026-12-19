@@ -107,3 +107,28 @@ Pass rate 23–38 %; ≈ 1 payout per funded account. Not yet: random-side place
 - **Day 30 on $100/week:** a 15–35 % chance of any payout, median $0, mean ≈ $270–340.
 - **6-month reinvest ramp:** median −$410/month; mean +$1.2–3.7k/month from month 2; P(≥ $10k in a month) ≈ 5–12 %.
 - Crypto Fund Trader (US via Match-Trader; bots OK) is a multi-asset CFD-style firm (6 % max, a 50 % split at level 1, a trailing drawdown on some programs). It is close to the forex props the user set aside in §131, so it was not simulated.
+- **HyroTrader due diligence:**
+  - TheTrustedProp lists no payout-denial reports; its trust score is 38/100 (not verified).
+  - Trustpilot ≈ 4.9, with reviews praising fast payouts.
+  - PropScorer (an affiliate-heavy source) cites early-2026 complaints: IP bans, a denied withdrawal, and the max loss cut from 10 % to 6 % without notice.
+  - Rules have changed three times in 2026. **Main risk = rule changes and discretionary denials.** No live stage at all.
+
+## RANKED SUMMARY (12-19, ~1 PM CT)
+1. **Bulenox Fast Track (MNQ 08:30 CT bracket; 100K preferred)**
+   - Only plan confirmed out of sample: 50K +$3.7k and 100K +$5.8k over 57 sessions.
+   - $293 / $389 per account (code EDG, 40 %); at most 5 Master accounts; manual brackets (bots need written approval).
+   - Full build-out ≈ $3.9–6.6k/month.
+2. **HyroTrader One-Step 100K (BTC/ETH perps, zero-edge daily OCO)**
+   - Sim only, but robust: random side, 2 coins, 2 eras.
+   - +$1.7–4.0k per 30 days per slot; refundable $674 deposit (code −10 %); full API/AI-agent automation allowed; US OK via the Hyro platform.
+   - Caps: $200k funded / $400k in challenges.
+   - Rule-change risk. Diversifies vs MNQ.
+3. **DayTraders S2L Core ($174)**
+   - Sim +$6.5–9.5k per 84 sessions for 1 live slot; forward window ≈ −$0.7k with the chosen trade.
+   - Bots/copiers allowed.
+4. **TradeDay Quick Pay 50K ($49 eval)**: sim +$1.7–2.3k per 84; forward ≈ −$0.7k to +$0.6k. Cheapest lottery ticket.
+5. **Bulenox Momentum 50K ($93)**: sim +$4.7–6.6k per 84; forward −$0.3 to −$1.1k; shares the 5-Master cap with Fast Track.
+6. Tradeify Lightning (+$1.2–2.8k sim; bots can't run across firms), LucidDirect (+$0.5–1.4k).
+7. Clipping: $100–1.5k/month side income with manual posting; low.
+8. Closed: RSOC, SparkLoop, iOS apps, Allora, liquidation bots, Civitai, Recall, agent marketplaces, Apex/MFF/LucidDaily (≈ 0), DayTraders S2F (+$0.7–1.4k official), FundedNext/TopOne direct (≈ +$1k), forex/CFD props (§131, user declined).
+**Budget truth:** at $100/week every route is a lottery in month 1 (P(any payout by day 30) ≈ 20–35 %, median $0). $10k/month needs ≈ 5 Bulenox 100K + 2 Hyro 100K slots, funded from payouts — a multi-month ramp. P(≥ $10k/month by month 6) is ≈ 10 % from $100/week alone.
