@@ -1071,3 +1071,8 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 5. **KDP series / exam prep, MEDIUM-LOW.**
 - Add-ons, not streams: TikTok Effect House (AI effects not eligible), Discord Activities (IAP only, inside Poki's exclusivity), Google Play games for cars, Overwolf (unparked by the PC, but slow).
 - Honest expectation is unchanged: $0–3k/month by month 6 is the likely range. $10k/month needs one or more hits, from Snap lenses and games, from Poki, or from Reddit if the fund continues. All three draw on one shared HTML5 game skill plus prompt and preview skills, which is efficient.
+
+### 153. World App mini apps (Developer Rewards in WLD) — LOW, WATCH
+- The 2025 pilot paid $300k in WLD over 3 months, based on World ID–verified users engaging, with up to $25k a week for top apps. There was also a $1M one-off for apps with at least 10k verified users. A 2026 article repeats the "up to $25k/week" figure, but the current terms are unconfirmed (docs.world.org/mini-apps was not read).
+- The ecosystem is small: about 500k unique weekly WLD users in mini apps. Payment is a volatile token, and there are reputational and regulatory issues around iris scanning. Mini apps are web views, so our HTML5 pipeline fits, but **check Poki's "open web" clause** before porting.
+- Rate as a watch item. It becomes interesting only if a funded 2026–27 rewards cycle with published terms appears.
