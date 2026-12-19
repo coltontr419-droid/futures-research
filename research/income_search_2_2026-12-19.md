@@ -1037,3 +1037,12 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - First payout arrives on the 5th of the following month, with $100 minimum to withdraw. So a lens submitted in late December pays about 02-05 for January engagement.
 - **Budget:** $0–9/month plus electricity, far inside $100/week. User time is about 1–2 hours a week for review and approval of what gets published (taste check), plus account steps.
 - **Poki pipeline (back pocket):** the same Phaser toolchain. Start once the user says go. It is separate from Snap games.
+- **Starter-kit correction (12-19, from docs.lensstudio.com/build-with-ai/genai-suite/ai-clips):**
+  - "Any Lens Studio developer can create and publish AI Clips." They are Exclusive by default, and the server-side AI types (AI Clips, AI Edits, AI Video Transform, Morphing Dreams and others) count for payouts.
+  - But **AI Clips are built in the Lens Studio desktop GUI**, using the GenAI Suite plugin: prompt → seed → Generate previews → "Train the model" (**at most 1 model per 4 hours**) → Import → publish. The Easy Lens CLI docs don't list GenAI Suite types; the CLI covers face effects, 3D objects, backgrounds, stickers, text and beauty.
+  - Snap rewrites prompts to strip offensive content and IP, and runs a safety filter on the generated video.
+  - So the work splits three ways:
+    - **(a) CLI-automated by me:** Easy Lens camera lenses and Web Lens games.
+    - **(b) Semi-manual:** AI Clips. I write the prompt, seed notes, icon and preview; the user (or I, if a desktop-control tool becomes available) clicks through Lens Studio on the PC in about 10 minutes per lens. That allows up to about 6 a day because of the 4-hour training limit.
+  - Week 1 becomes: 3 AI Clips through Lens Studio on the PC, 3–5 Easy Lens camera lenses through the CLI, and 2 Web Lens games. User time goes up by about 30–60 minutes a week. Still well inside 14 hours.
+  - Note: "Using AI Clips doesn't automatically enroll you in Lens+ Payouts." You must toggle enrollment at submission (the blog's "automatically monetizable" claim is marketing).
