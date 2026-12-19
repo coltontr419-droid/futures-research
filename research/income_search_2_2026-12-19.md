@@ -569,3 +569,32 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - **Total month 12:** ≈ $1–10k, likely **$2.5–5k**. **$10k needs a Poki hit, which is plausible but not the base case.**
 ### 83. Gumroad Discover / Payhip / Lemon Squeezy — LOW
 - Gumroad has "zero organic discovery" (Indie Hackers seller): Discover reportedly shows products only after the first sale, then charges 30 % on Discover sales. The minimum payout rose to $100 (03-2026). Payhip and Lemon Squeezy are checkout tools with no marketplace traffic.
+
+### 84. AI agent hunting open-source bounties (Algora, GitHub bounties) — LOW
+- How: an agent finds GitHub issues with $ bounties (Algora pays out, handles 1099s), writes the PR, and answers review comments in text.
+- Evidence (12-19, self-reported dev.to posts that conflict): one author says 240 PRs → 72 merged → $500–800 total; another spent $20 of Claude tokens and got 0 PRs merged; fresh Algora bounties draw 8–158 competing PRs within hours; "bounty-farm" repos never merge. Commentators call the public bounty market "broken in 2026".
+- Verdict: a lottery against hundreds of other agents. Ceiling ≈ hundreds of $/mo. CLOSED.
+
+### 85. RapidAPI (now "Rapid", owned by Nokia) paid APIs — LOW
+- Fee went from 20 % to 25 % without notice (Trustpilot, 03-2026); providers complain of late or missing payouts; MCP support added in 2026. No evidence that new providers get discovered. Same failure pattern as the Apify Store (slow developer marketplace, excluded by the rules). CLOSED.
+
+### 86. n8n Creator Hub paid templates — LOW
+- Need 3 free templates approved before you can sell (some get declined). Community threads: "zero sales on the paid one"; buyers want setup help (talking to people) rather than files. The "$2–5k/mo top creators" claim has no source. CLOSED.
+
+### 87. GameDistribution / GamePix (other HTML5 game outlets) — LOW as main channel, OK as overflow
+- GameDistribution: 33 % of net revenue to the developer under its terms, €100 payout minimum; one developer's dashboard showed €0.19 month-to-date. GamePix was bought by Xsolla on 10-29-2026 and no developer split is published. A 2026 guide: web-game earnings are "wildly top-heavy, median close to zero". Playgama: developers earned > $1M in total in the first 9 months of 2026 (pocketgamer.biz), in line with #1's ≈ $50k/wk across all developers.
+- Use: only for games that Poki declines and that don't fall under the 5-year Poki exclusivity. Doesn't change #1.
+
+### 88. Microsoft Store / Xbox web or PWA games — CLOSED
+- No HTML5 or web-game program found; Xbox revenue fell 7 % in FY26; the store incentives are for full PC games. Nothing to use.
+
+### 89. Webflow template marketplace — MEDIUM-LOW (same bucket as Framer #44)
+- Creators keep 95 % of paid template sales (Webflow blog) and may also sell anywhere else. The review is curated (strict design-quality bar). Webflow publishes no sales figures; for Framer the "$1–5k/mo with 5–10 templates" claim has no source.
+- Same weakness as Framer: depends on taste, and AI can't yet meet the review bar without a designer's eye. A trend could show in 2–4 weeks (review time). Keep as a WATCH or a stretch item if the user likes design work.
+
+### 90. Figma Community paid plugins — LOW
+- Minimum price $2; subscriptions come with a 7-day trial; selling requires approval, and the forums are full of "how do I even apply" posts that get no answer. No earnings data. A small surface, and AI plugin clones are everywhere. CLOSED.
+
+### 91. Free online tool sites (calculators, converters) + display ads — LOW-MEDIUM, too slow
+- For: tools hold up against AI Overviews better than articles (Ahrefs). One converter page gets ≈ 31k US visits/mo (Clockify's military-time converter); RPM $2–10 (vendor estimates).
+- Against: the space is already flooded with AI-built tool sites (the results themselves are full of *.pages.dev calculator clones). A new domain needs 6–12 months to rank, which fails the "trend in 1–2 weeks" rule. At ≈ $150/mo per winning page, $3.3k/mo needs 20+ winning pages. Same reason as #-SEO earlier: CLOSED for this search.
