@@ -749,3 +749,11 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 
 ### 112. Nexus Mods Donation Points — LOW
 - 1 DP = $0.001; Nexus's own pool was ≈ $5–10k/mo across all authors (2023), and the allocation formula has been hidden since 08-2024; authors report falling earnings. Too small. CLOSED.
+
+### 113. Atomm (xTool's maker community: laser projects and design generators) — MEDIUM-LOW, needs a laser
+- xTool's $1M Creator Program: weekly settlement, $20 minimum withdrawal; top creators claim > $3k/mo from project earnings and > $2k/mo from social posts (Atomm's own headline maxima); $30 per approved video plus $0.01 per qualified view.
+- **Rules:** project rewards need 1–3 *real photos of the finished, tested item*; AI-only images, mockups or SVGs earn nothing; AI design help is fine if marked "Partially AI-generated". → Needs a physical laser (xTool F1/M1 ≈ $300–600, over the weekly budget) plus making time.
+- Niche and relatively uncrowded, with demand built in (xTool owners looking for files). But it needs hardware and hands-on work. PARKED unless the user owns or wants a laser.
+
+### 114. MSFS 2024 marketplace payware (airports and scenery) — LOW
+- ≈ 295 approved third parties (02-2025), 90+ new products a week; buyers resist ≈ $15 airports; strong default scenery cuts add-on sales; "airport scenery is not very profitable outside major hubs and holiday destinations" (AVSIM). New: the StrataWX team opened its own store where developers keep 85 % (10-2026). Real skill is needed (3D modelling); AI help is limited. CLOSED.
