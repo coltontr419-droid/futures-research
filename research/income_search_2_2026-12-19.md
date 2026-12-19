@@ -922,3 +922,8 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
   - Payout: RPM per 1k unique publishes, starting after 5,000 publishes within the first 30 days. Caps are $14k per effect and $50k per creator per month. Paid on the 15th; US eligible.
   - **"AI-generated effects are not currently eligible."** That excludes the generative lens formats that pay best on Snap. Hand-built effects made with AI help would probably still qualify, but Effect House is a desktop GUI with no CLI, so the work is mostly manual.
   - Verdict: **LOW-MEDIUM add-on**. Only worth porting non-generative effects that have already proven themselves on Snap, once the badge is earned. It does not count as a stream of its own.
+
+### 143. Wear OS / Galaxy watch faces (Watch Face Format is XML, so AI can write it) — LOW
+- Since 01-2026 the Watch Face Format has been the only format allowed. Legacy faces lost their in-app purchases. Distribution is through Play, or Watch Face Push as an alternative.
+- No revenue figures exist. In Samsung developer forum threads, people say almost no one profits since the move to Play ("released 9 watch faces and never made it into the 'new' section"). The established designer brands (Matteo Dini, Infinity Watchfaces) hold the top of the store. Facer only says "some partners make a living".
+- Thousands of designers, a listing-driven store and no promotion: the same shape as KDP but with a smaller market. Not worth a stream.
