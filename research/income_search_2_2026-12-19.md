@@ -1632,3 +1632,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 242. Clip Studio ASSETS (brushes, 3D, tones for Clip Studio Paint) — CLOSED
 - Creator earnings come as Clippy tickets convertible only to GOLD, tokens or licences, **not cash** (GOLD terms). **AI-image-generated materials are banned** (moderation policy 03-2024), and many materials were mass-hidden in 09-2026 under the policy (Celsys apologised). Closed. (Procreate is openly anti-AI too.)
+
+### 243. Adobe Creative Cloud Marketplace (paid Photoshop/Premiere UXP plugins) — LOW
+- A 10 % flat fee, non-exclusive, Adobe is merchant of record for EU VAT, FastSpring payments, and reviewed submissions. But developers report that "Exchange doesn't drive much traffic" (forum, 10-2025), so sales come from your own marketing and YouTube tutorials. Same as Figma plugins (#90) and Superhive (#110): a pro-tool plugin shelf without organic discovery. LOW.
