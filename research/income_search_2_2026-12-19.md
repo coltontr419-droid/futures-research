@@ -1407,3 +1407,18 @@ Screened as separate avenues, not add-ons: #174–182 plus re-checks of #18 Five
 (d) concentration (Skillz: 2 devs = 74%);
 (e) no audience (Epic mobile, VIVERSE, Vega).
 The top of the ranking is unchanged (v7 + #172).
+
+### 183. IMVU creator shop (3D avatar items) — LOW
+- Cashing out requires PayPal, tax verification and a 14-day pend. Forum posts say a Platinum/Diamond VIP subscription is now needed to cash out. Total royalties were $14.7M gross in 2021 across 104 countries; the CEO says most creators never convert credits to cash. No 2026 data. Needs 3D derivation craft; small, ageing audience.
+
+### 184. Setapp (Mac app subscription bundle) — LOW
+- Membership pays a 70 % base share by usage (≈ $4.24 per $9.99 user in Setapp's example); single-app distribution pays 75–85 %. Income starts 2–2.5 months after users arrive. Entry is curated and needs a Mac app; the laptop is ARM Linux and the PC is Windows. Fails both the trend-speed and hardware tests.
+
+### 185. Second Life Marketplace (mesh clothing / items) — LOW-MEDIUM alone, no stack fit
+- $1.1B paid to creators lifetime; creators keep 90 % (Linden's own claim). 2023: 21,152 creators had any income and 6,446 made > $1k in the year, so the top band is thin. Self-reported AI content peaked near 1 % of listings (SL Web UG, 05-2026), so there is no flood, but rigged mesh for body kits (Maitreya etc.) needs real Blender craft that AI mesh tools don't yet do well. A trend could show in 2–3 weeks, but $3.3k/mo means top-brand level, events and a following → LOW-MEDIUM.
+
+### 186. Amazon Influencer Program (onsite product videos) — LOW
+- Faceless product videos are allowed (3 videos for approval, 2–7 days). But onsite rates are low (≈ 0.5–1 % in some categories), the 04-14-2026 Operating Agreement update reportedly removed "halo" commissions, and video placement on listings has been pushed lower. It also needs physical products filmed for real; AI-generated product footage would be a misleading review. Fails "no physical / AI-automated".
+
+### 187. iMessage sticker-pack apps — LOW
+- Paid packs at $0.99–5.99 still list, but there is no revenue data after 2016 (≈ 1,250 packs then). Discovery inside Messages is poor, and it needs a Mac to build and ship. Same profile as LINE (#34) and Kakao (#108).
