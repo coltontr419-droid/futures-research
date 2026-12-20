@@ -1823,3 +1823,6 @@ The top of the ranking is unchanged (v7 + #172).
 - **Minit Games** (Hamburg; $2M pre-seed 03-2026): a feed of bite-sized HTML5 games, "any HTML5-compatible engine or AI tools". There's a Creator SDK on npm (`@minit-games/sdk` v1.10.0, 08-2026) and a Creator Console that takes HTML5 ZIPs. It's **pre-revenue, in closed beta waves with a creator waitlist, and has no published revenue share.** WATCH: if it opens with pay, it's a free outlet for the same builds as #1 Web Lens games, #3 Poki and #283 Astrocade (check Poki exclusivity first).
 - **Meta Pocket** (06-29-2026; built on the acquired Gizmo, a TikTok-style feed of vibe-coded mini-apps with 635k installs) has no creator pay found. **Sekai** ($30M, ex-ByteDance founder; interactive mini-app feed) has no creator terms found. PaletAI and Build Minis are small iOS apps with no pay.
 - Takeaway: Astrocade (#283) is still the only AI-game feed paying cash per play.
+
+### 286. Vibe-coding platform marketplaces (Base44, Lovable, Bolt, Replit) — CLOSED
+- None has a creator marketplace with a revenue share as of 12-2026. They make money from subscriptions and usage. Lovable is heading toward forkable public projects (no pay). Replit's "Cycles"/bounties layer is client jobs (people-facing; see #84). Closed.
