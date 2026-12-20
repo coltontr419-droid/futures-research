@@ -1641,3 +1641,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 245. Meta AI Studio custom AIs — CLOSED (no payouts)
 - Creators can build chatbots that run across Instagram, Messenger, WhatsApp and the web, but there's no payout mechanism. Meta's money programmes stay tied to Reels and followers ("Creator fast track" pays $1–3k/mo, but only to accounts with 100k+ followers elsewhere), and the 2026 Creator Studio app is analytics only. Same as Character.AI (no cash-out).
+
+### 246. Upwork Project Catalog (fixed-price productized services) — LOW (Fiverr twin, #16)
+- Fixed-scope listings that clients buy without proposals ($250 logo, $900 SEO audit examples). Catalog moderation reportedly flags AI-generated imagery and stock-looking thumbnails (UpHunt 2026, unverified). Same new-seller ramp, per-order oversight and shrinking-market issues as Fiverr (#16: Fiverr revenue −10 % in Q2-2026). DesignCrowd and 99designs ban or restrict AI entries (#-earlier). Not a distinct edge over #16.
