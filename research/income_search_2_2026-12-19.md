@@ -1667,3 +1667,8 @@ The top of the ranking is unchanged (v7 + #172).
 - The Krunker (FRVR) creator programme pays 50k in-game KR a month to content creators; there's no cash cash-out. Nothing found for Bloxd. Closed.
 
 (Search paused 12-20 early at the user's request. Next session: re-check the Reddit H1-2027 fund in early January, and the Spectacles January edition (needs the user's OK).)
+
+## ROUND 4 (12-20, 2-hour block; same rules)
+
+### 252. Atom (ex-Squadhelp) naming contests and name marketplace — LOW
+- Contest prizes are ≈ $100–1,000 per tier; one analysis of 59 recent winners found an **average of $202 per contest**, and each contest draws hundreds to thousands of entries from a large creative pool. Atom itself now sells a free AI generator (100 ranked names in 30 s), so clients can do the AI part themselves, and AI-made entries are the commodity baseline. The marketplace side (premium names with domains) is the domain-flipping profile (#39). Lottery odds at small prizes. LOW.
