@@ -1422,3 +1422,13 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 187. iMessage sticker-pack apps — LOW
 - Paid packs at $0.99–5.99 still list, but there is no revenue data after 2016 (≈ 1,250 packs then). Discovery inside Messages is poor, and it needs a Mac to build and ship. Same profile as LINE (#34) and Kakao (#108).
+
+### 188. note.com (Japan) paid articles and memberships — LOW for us
+- Strong top tier: the top 1,000 creators averaged ≈ ¥15.15M (≈ $100k) in 12-2024 → 11-2025 (note's own analysis of ≈ 300k paid items, reported 01-2026). Since 11-18-2026 note also passes on payments from a large AI company for AI answers that cite free article text (Apr–Jul 2026 posts; total amount undisclosed; under ¥10k is paid as an Amazon gift card).
+- Against: sales run on a Japanese-language personal brand (an X following, expertise, trust), not on discovery. Mass AI articles in Japanese are an open hustle genre, and the user can't judge quality in Japanese. Payout to non-Japanese bank accounts is unverified. No 1–2-week trend.
+
+### 189. DLsite / FANZA AI-generated floors (Japan doujin) — CLOSED
+- DLsite paused AI works in 2022–23, then reopened them in 2024 on a separate "AI-generated floor"; FANZA split works into 3 AI labels in 2025, and reports say AI doujin sales on DLsite dropped sharply once they were segregated. The money is mostly adult CG, which is out of scope. Closed.
+
+### 190. Fresh creator-fund scan (launches 11–12-2026) — nothing new
+- Only Decentraland's $30k beta (11-15 → 12-31-2026, 3 × $10k cycles in USDC; needs owned LAND/NAME/World; already noted in #167). Too small; Meta Horizon's $50M fund was already screened (#105). Re-scan at the start of January along with the Reddit 2027 fund watch.
