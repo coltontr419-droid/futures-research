@@ -1520,3 +1520,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 214. AI astrology / tarot consumer apps — LOW
 - The category is big (vendor claim > $6B, +20 %/yr), but winners (Nebula, Co-Star types) run on paid UA. Real solo data: a sold Android AI tarot app had $402 ARR and 60 customers (asked $3k); AppGoblin shows small tarot apps with 54–309 MAU. Same as #129's RevenueCat median (< $50/mo after 12 months). App Store organic installs alone don't reach $3.3k without ads. Also needs a Mac for iOS.
+
+### 215. Renting the user's PC GPU (Vast.ai, Salad, Clore) — LOW, tiny side income
+- RTX 4090 market rate ≈ $0.14–0.35/hr on Vast (07-2026); Salad renters pay $0.16–0.44/hr, and host payouts are lower. Realistic host nets: ≈ $30–100/mo for one card left on most of the time (blog estimates range up to $400–900 at high utilisation). The user's PC can't run 24/7, and it's also the Snap and game workstation. Two orders of magnitude short of $3.3k. Only a pocket-money option if the PC is idle and on anyway.
