@@ -1484,3 +1484,8 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 206. Smart-glasses apps (Meta Ray-Ban Display SDK, Android XR) — LOW, WATCH 2027
 - Meta's developer preview (05-2026) has native iOS/Android and web app routes to the in-lens display, with curated submissions shown in the Meta AI app's Explore tab. No paid apps, ad inventory or revenue share has been announced; the grants are US-only "tech for good". The screen model was ≈ 1 % of 2025 smart-glasses shipments, so the install base is tiny. Android XR: no store or monetization terms found. A first-mover position with no money yet → WATCH for a store or monetization launch.
+
+### 207. Running our own game server with a perk store (Minecraft / Rust / FiveM via Tebex or PayNow) — LOW
+- Most of the Tebex money (GTA V UGC $115M in 2026, plus Minecraft) is servers' own perk and rank stores, so this is distinct from selling scripts (#18).
+- Vendor-blog economics: a small server (20–50 peak) earns ≈ $50–200/mo against $10–30 hosting; mid-size (100–300 peak) ≈ $400–2k/mo at 5–10 % conversion; large servers $5–50k+/mo. Rust sales spike in the 24–48 h after each wipe. "Most small and medium servers don't turn a profit."
+- Against: $3.3k/mo means a top-few-percent server (≈ 500+ peak), and the climb runs through pay-to-rank server lists (in effect, ads). It also means constant community moderation (cheaters, disputes, staff), which is people work even with an AI helper, plus the Minecraft EULA limits on paid advantages. Fails the people and trend rules.
