@@ -1662,3 +1662,8 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### Round 3b running note #3 (12-20 early)
 - #237–250: no MEDIUM. New WATCH: none beyond v8. Closed: benchmark bounties, crowdfunding, Nintendo, Goodnotes (paused), Clip Studio, search extensions, Meta AI Studio, Fourthwall-type storefronts, Avakin. LOW: Quest Horizon+ (6-month gate), Adobe CC plugins, Upwork catalog, VoiceMap/GPSmyCity, Unity Asset Store.
+
+### 251. Krunker / Bloxd / .io game hubs — CLOSED
+- The Krunker (FRVR) creator programme pays 50k in-game KR a month to content creators; there's no cash cash-out. Nothing found for Bloxd. Closed.
+
+(Search paused 12-20 early at the user's request. Next session: re-check the Reddit H1-2027 fund in early January, and the Spectacles January edition (needs the user's OK).)
