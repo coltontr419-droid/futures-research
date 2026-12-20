@@ -2403,3 +2403,20 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - (#74 re-check, 12-20 late) The Gray Swan Arena now lists **"Indirect Prompt Injection: Dec 2026" with a $60k pool** (11 scenarios, 17 models) and an **Adversarial Fine-Tuning challenge with $100k**. Points are weighted by model and scenario difficulty, and the pool is split across standings. The $100 minimum payout carries over between waves.
   - **Rules:** "submit breaks by hand: bots and scripts are banned" (third-party listing of the 12-2026 rules). AI-assisted drafting was explicitly allowed in an 08-2026 challenge.
   - So it's **user-hours work with Claude as a co-pilot**, not automation, against thousands of entrants. Stays **LOW-MEDIUM, sporadic**, and is a possible use of the user's spare hours (laptop-only, text). Not MEDIUM-HIGH.
+
+### Running note #6 (round 5, 12-20 late evening): laptop-only search status
+- **Best laptop-doable items measured so far:**
+  1. **KDP AI genre fiction**, MEDIUM (#344/#350; a 2-per-week cap, and $3.3k is a top-quarter outcome that takes months).
+  2. **Reddit Devvit**, MEDIUM, *conditional on 2027 fund terms* (check the first week of January).
+  3. **Utility content sites** (exam-prep style), MEDIUM-LOW (#356: 1 hit in 5 mature sites for a skilled operator; slow).
+  4. **JetBrains / Atlassian plugins**, LOW-MEDIUM / MEDIUM-LOW (about 2 % of newcomers reach meaningful scale).
+  5. **Gray Swan**, LOW-MEDIUM (user-hours co-pilot work).
+- **Data tests this round:**
+  - WordPress (#343): 85 % of new plugins at 0 installs.
+  - TrustMRR (#347): about 1 % of 2026 startups reach $3.3k.
+  - Devpost (#349): ≈ $35–55 expected prize per entry.
+  - Modrinth (#352): no 2026 newcomer passed 1M downloads.
+  - JetBrains (#355): 608 new paid/freemium plugins in 2026, 1.8 % reach 20k downloads.
+  - Content-site incubator (#356): 1 in 5.
+- **Pattern confirmed:** open marketplaces give newcomers roughly 1–2 % odds. Only young, quota-limited engagement pools beat that, and the ones found so far (Snap, Astrocade, Poki) are PC jobs.
+- **Next directions:** new young pools (watch list), non-English pools that pay foreigners, and any 2027 relaunches (Devvit, Canva Premium Apps, Sekai or Wabi creator pay).
