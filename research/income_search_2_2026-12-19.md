@@ -2208,3 +2208,4 @@ Each concept lists: title, hook (cover and title line), core loop, guaranteed fi
   - **Audience size is still unpublished.** That gap is why VIVERSE stays an add-on, not a stream.
   - Our use: when we ship HTML5 builds (Snap Web Lens games, Astrocade-style games that aren't on Astrocade, Poki rejects), publish them to VIVERSE as well. Non-exclusive.
   - VIVERSE also refuses AI training on creator content (finalboss.io), which is minor.
+- (watch re-check, 12-20 late) **Godot Asset Store:** live since 05-2026, free assets only. Paid assets will reach "a select group of creators" first, with no date and no commission rate published. The old Godot Marketplace closed on 10-30-2026. Unchanged, WATCH.
