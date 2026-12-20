@@ -1441,3 +1441,12 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 193. Paid agent-skill marketplaces (Agensi, Agent37, SkillHQ, etc.) for SKILL.md / Claude Code skills — LOW, WATCH
 - Fees run ≈ 20 % + $0.50 (Agensi). Vendor blogs report top skills at ≈ $500–3k/mo, with the top 5–10 per category taking 60–80 % of revenue. The sellers are mostly vendor blogs themselves; there's no audited data, and the "Anthropic takes 15 %" claim is unverified. Very young, a tiny buyer pool, and free skills flood every category. WATCH only.
+
+### 194. Adobe Express add-ons — LOW-MEDIUM, B2B add-on cluster only (#3)
+- Adobe takes 0 % (checkout is ours, off-platform); add-ons can be free, freemium, trial or paid. About 270–300 add-ons total, so competition is thin, and the Adobe Fund for Design sponsors selected use cases. But there's no install or revenue data, buyers must leave Express to pay, and this is the same shape as the Wix/Workspace items. Not a distinct $3.3k stream.
+
+### 195. ChatGPT Apps (Apps SDK), re-check of #42 — still WATCH
+- The directory is live and submissions are open, but in-app digital goods and subscriptions are still not allowed; only external links for physical goods, with Agentic Commerce "later". No developer revenue data. Re-check in Q1 2027.
+
+### 196. Threads bonus program — CLOSED
+- It was invite-only, and Meta quietly ended it (Engadget: payments stopped around late April). Nothing to join.
