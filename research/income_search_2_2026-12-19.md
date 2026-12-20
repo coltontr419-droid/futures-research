@@ -1929,3 +1929,9 @@ The top of the ranking is unchanged (v7 + #172).
 - The lesson holds. The only pools paying AI-built work at scale are **young engagement pools tied to an agent toolchain**: Snap (CLI) and Astrocade (MCP). Others with the toolchain but **no pay yet**, worth watching: Claude Explore, Meta Pocket, Sekai, ChatGPT Apps.
 - Astrocade test plan v3 now has concrete build rules from the Academy: TTF 5–15 s, playable within 10 s on 3 Mbps, minimal 0–10 s drop-off.
 - **Ranking v9 unchanged.**
+- **#306 Everskies** (pixel dress-up game; creators sell items for Stars).
+  - Pay: a 60 % commission on Star sales, at **$1.20 per 1,000 Stars**. The minimum payout is 25k Stars (≈ $30), via PayPal or bank through Tipalti twice a month. 18+.
+  - Items: 221×340 px pixel art with 1-px outlines, in 2 body variants and 6 skin tones. Submissions need sets of 8+ items.
+  - Review: **creator voting** (up to 14 work days), then a team veto. "All items have to be created by you" (no tracing or stamps); there is no explicit AI rule, but the community votes decide.
+  - Per-item revenue is tiny and the work is pixel-craft. Kogama has no creator-pay info. **LOW.**
+- **Note (#185/#229 craft-bound LOW-MEDIUMs):** we re-asked whether AI 3D generators (Meshy, Tripo, Hunyuan3D) plus a Blender MCP on the user's Windows PC could automate them. **Second Life** uploads go through the viewer GUI (no upload API), and clothing must be rigged and fitted to commercial bodies. **Sims 4 Marketplace** is a curated Maker Program with an anti-AI community and requires fitting to EA meshes. Props and decor are the only part AI can make, and they are the cheapest, most saturated items. **Both stay LOW-MEDIUM.**
