@@ -1282,3 +1282,8 @@ Same rules as round 2. Snap is now run by the PC session; the leads below are ne
 - **For the PC session: Lens Studio 5.15+ ships a built-in MCP server (localhost:50050/mcp, one per open Lens Studio window).** Snap documents setting it up with Claude Code, Cursor and VS Code. A "Lens Studio" plugin is also listed in the Claude plugin marketplace (claude.com/marketplace/plugins/lens-studio). That lets the agent drive full Lens Studio on the PC, beyond what the Easy Lens CLI templates allow: custom 3D, scripting, World Lenses and AI Clips. It is the quality upgrade for lenses the CLI can't make.
 - **Reddit Devvit has an official MCP** (`npx -y @devvit/mcp`, about 422 weekly downloads, so little uptake). Ready if the 2027 fund appears.
 - **No agent tooling found** for TikTok Effect House (and AI effects aren't eligible anyway), Instagram (Meta Spark is dead), Highrise Studio or Horizon Worlds.
+
+### 158 (update): Highrise → LOW. The Pocket Worlds homepage lists **1.8M+ monthly active players** (and 200k+ monthly active creators). HR+ subscribers are a fraction of that. The last disclosed creator payout figure is "nearly $0.5M" in 2023. Too small next to Snap.
+
+### 171. Yandex Games / Playhop (HTML5 portal, 50M+ MAU in 2025, developer revenue +75% y/y) — LOW (compliance)
+- Ads plus IAP under a unified licence. About 60% of the audience is in Russia/CIS. Payouts would come from a Russian company to a US person while Russia sanctions and banking restrictions apply. No clear terms for US developers were found. A compliance and payment-risk channel with little upside for an English-language catalogue. LOW, not pursued.
