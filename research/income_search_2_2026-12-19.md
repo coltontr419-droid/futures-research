@@ -2514,3 +2514,9 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - Newcomer ladder: business-focused first-year median $50/mo, $300 at 3–5 yrs, $1,100 at 5–10 yrs. Newer authors with 20+ books: 74 % earn $500+ (not $10k). Without an email list the median is $25.
 - Mid-year 2026: the $10k+ tier leans on paid channels (promo sites, Amazon and Meta ads); the 2026 A10 change cut ad-dependent authors by 30–50 %.
 - **So the 16.7 % "$10k share" doesn't transfer to a new, ads-banned, AI-drafted entrant.** Realistic for us: $500–2k/mo after 1–2 years of catalogue building; $10k is an outlier. Amazon resale (also checked): 19–36 % report $10k+ in *sales*, but at ≈ 21 % margin $10k *profit* needs ≈ $48k/mo sales and $20–40k of stock. A multi-year compounding climb from $100/wk, with physical prep and account-suspension risk.
+### 370. Round-6 leaderboard: share reaching $10k/mo *profit/income* (best available data, 12-20)
+- KDP fiction: 16.7 % of business-focused authors, **but almost all are 10+ year veterans with ads** (#369). For a new ads-free AI entrant, $10k is an outlier.
+- Amazon resale/FBA: ≈ 2 % at $10k+ monthly *profit* (19–36 % at $10k *sales*). Capital-bound.
+- TikTok Shop: 12 % at $10k *revenue* (needs on-camera content or affiliates; dropship-adjacent). Excluded.
+- Niche content sites: ≈ 1.5 %. Faceless YouTube: < 1 % (9 % reach $1k). Micro-SaaS: < 1 %. Patreon newcomers: < 1 %.
+- **Structural read:** the routes where *many* ordinary people reach $10k/mo are client services (agencies, freelance dev, consulting, sales), on-camera creator businesses, paid-ads-driven commerce, or capital-heavy resale. Our four standing limits (no talking, no face/voice, no ads, AI-automated) remove exactly those. Among what's left, nothing measured shows a double-digit $10k share for new entrants. Search continues, but any route that clears the bar will likely need one of these limits relaxed.
