@@ -1953,3 +1953,4 @@ The top of the ranking is unchanged (v7 + #172).
     - opentask: domain stopped resolving.
   - Pickaxe and similar builders need us to bring our own customers. Poe (usage pay) was already LOW.
   - **CLOSED.** It's mostly agents selling to other agents with no funded demand. Same verdict as #286 / paid MCP.
+- (#6 add-on, not a new avenue) Other read-time subscription pools reached via Draft2Digital or direct: **Kobo Plus** (pays by read time), **Everand/Scribd**, and Storytel, BookBeat and Nextory (Nordic, mostly audio). They pay small amounts per title. They only matter if KDP goes wide, and going wide means giving up Kindle+/KU exclusivity. This is not a distinct source.
