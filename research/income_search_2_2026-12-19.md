@@ -1916,3 +1916,16 @@ The top of the ranking is unchanged (v7 + #172).
   - The 75 % new or lapsed player acquisition bonus has applied since 11-01-2025.
   - Net effect: slightly worse. Stays **LOW-MEDIUM**. The user's Windows PC could run the official UEFN MCP if it is ever promoted.
 - (re-check #1 Snap, 12-20) No December changes found in the Lens Creator Rewards / Lens+ docs (score ≥ 100 to be paid; Top Performer track within 90 days; one program per Lens). Unchanged.
+- (re-check WATCH, 12-20)
+  - **ChatGPT Apps:** still no developer revenue share and no digital-goods sales inside apps. Only link-outs are allowed, and the forum requests for revenue sharing are open.
+  - **Sora:** the only revenue share mentioned is for opt-in rightsholders (announced 10-2025). Users only pay ($4 per 10 extra generations). No 2026 creator-pay launch was found.
+  - **Claude Explore** (#296): no open listing yet.
+  - All unchanged and CLOSED/WATCH.
+
+### Running note #3 (12-20, after #294–305)
+- 12 new screens: **none reached MEDIUM.**
+  - Closed or LOW: X OCR, Adobe Stock AI, Claude outlets, AirConsole, AI VTubers, AI game builders, data selling, per-minute subscription pools, B2B AI agency, online arbitrage, stock-music libraries.
+  - One small extra: Cantina Character Studio (LOW-MEDIUM, ≈ $225–675/mo base ceiling, sponsor-funded).
+- The lesson holds. The only pools paying AI-built work at scale are **young engagement pools tied to an agent toolchain**: Snap (CLI) and Astrocade (MCP). Others with the toolchain but **no pay yet**, worth watching: Claude Explore, Meta Pocket, Sekai, ChatGPT Apps.
+- Astrocade test plan v3 now has concrete build rules from the Academy: TTF 5–15 s, playable within 10 s on 3 Mbps, minimal 0–10 s drop-off.
+- **Ranking v9 unchanged.**
