@@ -1432,3 +1432,12 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 190. Fresh creator-fund scan (launches 11–12-2026) — nothing new
 - Only Decentraland's $30k beta (11-15 → 12-31-2026, 3 × $10k cycles in USDC; needs owned LAND/NAME/World; already noted in #167). Too small; Meta Horizon's $50M fund was already screened (#105). Re-scan at the start of January along with the Reddit 2027 fund watch.
+
+### 191. PromptBase (prompt marketplace) — LOW
+- Sellers keep 80 %, $30 payout minimum. About 310k listings; blogs disagree wildly on earnings ($200–600/mo for top sellers on 2024 data vs. "$5–20k" hype claims). The prompt market is widely said to have peaked in 2024. Commodity product.
+
+### 192. Skillshare classes — CLOSED
+- The Class Guidelines ban AI avatars and computer-generated voices, and royalties need 50+ followers plus the July-2026 eligibility rules (minutes-watched pool, no published rate). A no-face, no-voice setup can't produce compliant classes.
+
+### 193. Paid agent-skill marketplaces (Agensi, Agent37, SkillHQ, etc.) for SKILL.md / Claude Code skills — LOW, WATCH
+- Fees run ≈ 20 % + $0.50 (Agensi). Vendor blogs report top skills at ≈ $500–3k/mo, with the top 5–10 per category taking 60–80 % of revenue. The sellers are mostly vendor blogs themselves; there's no audited data, and the "Anthropic takes 15 %" claim is unverified. Very young, a tiny buyer pool, and free skills flood every category. WATCH only.
