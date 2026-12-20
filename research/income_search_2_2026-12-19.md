@@ -2054,3 +2054,8 @@ The top of the ranking is unchanged (v7 + #172).
   - AI Dungeon: no creator pay.
   - Shares are tiny or gated, players pay per generation, and every app has its own AI generator, so the platform itself is the AI factory. **LOW.**
 - (re-check CrazyGames, 12-20) No official 2026 policy change found. 60M+ monthly users (10-2026, secondary). Basic launch (no SDK or money) then Full launch (SDK, 60 % ads / 70 % IAP, €100 minimum; third-party guide). No official AI policy statement. Unchanged as an outlet within #3.
+- (#1 terms check) **Snap Lens+ Payout Program Terms, effective 09-01-2026.** A Qualifying Lens must be enrolled at submission and be "an engaging Lens **aggregated across all Snapchat+ subscribers**, calculated in accordance with our proprietary formula, which **may include account performance** and user engagement."
+  - The wording now counts engagement across *all Snapchat+ subscribers*, not only Lens+/Platinum, and Snap+ is the largest part of the 30M+ paid base. If that reading is right, the paying audience for Exclusive lenses is wider than we assumed.
+  - "Account performance" suggests a creator's track record affects pay, which argues for **one consistent account with steady output** (no alt accounts).
+  - Rules: no music unless fully owned; Generative Lens Tools Terms are incorporated (AI lenses are explicitly within scope); Snap may change terms with reasonable notice.
+  - Net: **slightly positive for #1.**
