@@ -1523,3 +1523,7 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 215. Renting the user's PC GPU (Vast.ai, Salad, Clore) — LOW, tiny side income
 - RTX 4090 market rate ≈ $0.14–0.35/hr on Vast (07-2026); Salad renters pay $0.16–0.44/hr, and host payouts are lower. Realistic host nets: ≈ $30–100/mo for one card left on most of the time (blog estimates range up to $400–900 at high utilisation). The user's PC can't run 24/7, and it's also the Snap and game workstation. Two orders of magnitude short of $3.3k. Only a pocket-money option if the PC is idle and on anyway.
+
+### 216. AI-optimised daily fantasy sports (DraftKings / FanDuel / Pick6) — CLOSED
+- Texas: DFS runs in a legal grey area (no authorising law; the 2016 AG opinion called it likely illegal gambling; regulation bills failed). It's a sportsbook-adjacent wager, so the sportsbook exclusion applies.
+- Economics: ≈ 70 % of players break even or lose (Eilers); McKinsey's "curse of too much skill" shows the top ≈ 1 % of pro grinders, already running optimisers, take most of the profit; 10 %+ rake. It needs bankroll, not a product. Closed.
