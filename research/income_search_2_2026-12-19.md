@@ -1332,3 +1332,17 @@ Source: the official T&C PDF (read in full), plus the Lenslist challenge page an
   - The trend shows at the first announcement, about 3–7 weeks after submitting.
   - Cash arrives within 90 days after that, slower than "$ by day 30". The user accepted that results can take longer than 30 days.
 - **Action (needs the user's OK; nothing created):** let the PC session try one Open Source Specs lens in January (submissions close at month end, judging early February, winners around 02-15/20).
+
+### 173. Recurring platform contests that use our game/lens skills — add-on list (prizes, not streams)
+- **Reddit Devvit hackathons**, roughly every 2–3 months on Devpost, all with $35–45k pools:
+  - Daily Games, Jan–Feb 2026: $40k.
+  - Mod Tools and Migrated Apps, Apr–May 2026: $45k.
+  - Games with a Hook (with Phaser), June–July 2026: $40k + $5k.
+  - Game of the Day 2026: $35k.
+  - Winners can also qualify for the Developer Funds. Same HTML5 game pipeline as #1. Watch r/Devvit and Devpost for the next one.
+- **Spectacles Lens Fund** (spectacles.com/lens-fund): a grant via a pitch video plus a proposal deck. No games, no one-off activations. The amount is not published. A pitch is people-facing, so LOW. The **monthly Community Challenge (#172) is the better route.**
+- **Meta AI Glasses Impact Grants (2026)** need a proposal and are for social-good projects. Not a fit.
+- Searched for other platforms with monthly AR/XR, mini-app or web-game prize series and found none. MoonPay/PayBox monthly chapters are crypto plugins, and IBM Bob was for students. **The Spectacles challenge is unusual: a $66k pool every month for a niche dev community.**
+
+### v7 amendment (12-19 late evening)
+- Add **#172 Spectacles Community Challenge (MEDIUM, contest add-on to #1)** right under #1. It shares the Lens Studio + MCP skill on the PC. First possible entry: the January 2027 edition.
