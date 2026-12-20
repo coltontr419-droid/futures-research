@@ -2387,3 +2387,8 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
   - **6 sites from 08–10-2026:** 0.3k–12k MPV, no or little revenue.
   - The incubating sites together earned **≈ $613/mo** (7-day average × 30; AdSense + Adsterra), steady at $645–707 through 10-2026.
 - **Reading:** a skilled solo AI operator got **1 hit in 5 sites older than 6 months**. The other sites are worth tens of $/mo, and a new site "takes about 3 months before traffic starts". It's a real but slow, hit-driven portfolio play that fails the 1–2 week trend test. **Programmatic content sites: MEDIUM-LOW** (up from LOW for utility/structured-data sites only; generic AI content stays LOW).
+
+### 357. Quick batch 7 — all LOW
+- **Claude Marketplace** (enterprise 03-2026; public 09-23-2026 with 2,000+ connectors and plugins): a B2B channel for partners selling into companies with Anthropic spend commitments. No individual revenue share for plugins or skills was found. LOW (same as #193/#270).
+- **Decentralised-social video apps** (Skylight, Loops, Upscrolled; Bluesky and Nostr zaps): no creator fund or pay programme found. LOW.
+- **Facebook Creator Fast Track** (03-2026): up to $3k/mo for creators who already have TikTok or YouTube audiences, and it needs a following we don't have. LOW.
