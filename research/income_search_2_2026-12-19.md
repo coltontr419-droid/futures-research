@@ -2065,3 +2065,26 @@ The top of the ranking is unchanged (v7 + #172).
   - PUBG WOW: a "$100M Wonder Creators Network" fund headline plus a $10M fund with a **20–30 % revenue share, no cap** (Inven, press release; which program it covers is unclear). Next Star ($6M/yr) is for *video* creators, paid by view score and capped at $22k. Creator-code payouts (5 %) have reportedly been months late. A 4.2 in-game "AI Assistant" helps make maps, but maps are built in the **in-game WOW editor (GUI)**. Partner studios (e.g. Do Big Studios' "Brainrot Royale") take the top spots.
   - Free Fire Craftland: same model (in-game editor, Garena incentive programs). Not researched further for the same reason.
   - No agent toolchain, sporadic payment reports, and discovery dominated by partnered studios. **LOW.**
+
+### RETURN REPORT DRAFT (kept current; for when the user says they're back)
+- **Round 4 so far:** screens #252–324 plus about 40 re-checks.
+- **One new MEDIUM: Astrocade via the official MCP (#283).**
+  - Pay: $0.10 per 1k significant plays (≥ 30 s) × the current 4× bonus = **$0.40/1k**, once a creator has 100k significant plays in the last 30 days. US payouts monthly by Stripe.
+  - Scale: 15M+ MAU, 350M plays/month.
+  - Ranking: manual review, then a small test scored on **play duration + CTR**, then the feed, then Featured. Games that flop in their first 1–2 days are delisted.
+  - Toolchain: Claude Code connects directly (pull, edit, push, publish).
+  - Ask: OK to create an Astrocade account and sign the MCP in.
+- **Plan if approved:** week 1 = 5 original portrait games built to the Academy rules: time-to-fun 5–15 s, playable within 10 s on a 3 Mbps connection, no menus or text tutorials, a guaranteed first win. Mix: 2 survival/wave, 1 auto-battler, 1 tycoon/idle, 1 one-thumb arcade. Each gets a strong cover and title.
+  - Then iterate on the best 1–2 using the Play-Duration graph.
+  - Kill or rethink if nothing passes ≈ 20k significant plays in 2 weeks.
+  - Keep a separate catalogue from Poki.
+- **#1 Snap is stronger:**
+  - Q3 data: 30M+ paid subscribers and Other Revenue up 84 %; the Lens+ pool was $1.8M/mo in October.
+  - The 09-01 payout terms count engagement across **all Snapchat+ subscribers** and may weigh account performance, so use one steady account.
+- **Nothing else reached MEDIUM.**
+  - Platforms that paid for small digital goods now ban AI (Insight Timer, Pond5/Envato, Noun Project) or run their own generators.
+  - Social feeds de-rank AI realism (Instagram from 12-02; YouTube's 2027 bars double).
+  - AI-game feeds flood fast (TapTap 80 % AI, Sekai 200k mini-apps per day), so Astrocade's window is time-limited.
+- **Ranking v10:** Snap → Astrocade → Poki (back pocket) → Reddit Devvit (January check) → Fortnite/Fanvue/KDP.
+- **Small extras:** Cantina Character Studio (AI characters, ≈ $225–675/mo base); Horizon Worlds (Claude writes the TypeScript, the user lays out the world).
+- **Watch:** Claude Explore plaza, ChatGPT Apps pay, Horizon Worlds MCP request, Reddit 2027 fund, Spectacles January, Samsung Themes window, Godot paid assets.
