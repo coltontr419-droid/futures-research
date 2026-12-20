@@ -1474,3 +1474,10 @@ The top of the ranking is unchanged (v7 + #172).
 ### 203. Kids' video: Kidoodle.TV licensing and YouTube Kids AI cartoons — LOW
 - Kidoodle.TV (A Parent Media Co.) licenses finished catalogues from studios (Sesame, Animotion, Splash, Janson); ad share by plays, with Playwire as the US ad partner. Deals are negotiated with distributors (people-facing), and there's no open portal for independents.
 - AI kids' cartoons on YouTube: the "AI kids cartoon gold rush" faces a COPPA tax (Made-for-Kids cuts revenue ≈ 80 %, TechTimes 07-2026), and YouTube's 07-2026 "inauthentic content" clarification demonetises mass-produced, repetitive work. YouTube faceless was closed earlier for the same reason.
+
+### 204. Collective2 (lease a trading strategy to subscribers) — LOW, conditional on an edge
+- Managers set fees of $20–200+/mo; C2 pays ≈ 50 % of subscriber fees on standard listings (70–87 % on white-label). The marketplace has organic discovery (leaderboards, monthly "top strategies" press releases). The only earnings examples are an undated "$15k+/mo" top developer and C2's own 2019 list; approval and subscribers aren't guaranteed. Tradovate/NinjaTrader integration exists.
+- The block: it needs a live or tracked record of months of real outperformance. Our futures research (strict edge rule) never confirmed a durable edge, and subscribers churn on drawdowns. No 1–2-week trend. Re-open only if a futures edge ever confirms.
+
+### 205. Darwinex Zero / DarwinIA — CLOSED (prop-firm category)
+- Monthly notional allocations (SILVER €30k, GOLD €50k) with a 15 % performance fee on high-water-mark returns, for a subscription. Review sites list it under prop-trading firms, and it works like one (notional capital, a rating formula). That falls under the user's ban on prop firms; US eligibility is also unconfirmed.
