@@ -1652,3 +1652,7 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 248. Fourthwall / Stan / Sellfy creator storefronts — CLOSED (no discovery)
 - 5 % (or 0 % on Pro) on digital products, but **zero marketplace discovery**: every sale needs traffic we drive ourselves. Gumroad Discover (30 % fee) was already screened (#83: no organic discovery in practice). Storefronts are tools, not income sources; they only matter once an audience exists (e.g. Fanvue funnels).
+
+### 249. Unity Asset Store (tools, scripts, assets; 70 % share) — LOW
+- AI content is allowed **with listing disclosure** (no resemblance to others, "significant value"); solely AI-made images can't be the showcase images (policy reviewed 04-10-2026); Submission Guidelines §1.6 Generative AI (05-20-2026) also rejects MCP/AI tools that slow the Editor. Buyers are asking for an AI filter.
+- The opening: **editor tools and scripts** (code, not art) are where AI coding fits and where buyers don't penalise "AI". But the store is mature with entrenched publishers (Odin, DOTween-type incumbents), discovery comes from bestseller lists and sales events, and there's no 2026 sales data. It's a long-ramp, catalogue-building shelf, the same profile as Fab (#-earlier). LOW.
