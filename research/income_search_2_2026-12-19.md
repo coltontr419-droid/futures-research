@@ -1995,3 +1995,4 @@ The top of the ranking is unchanged (v7 + #172).
   - Diagnosis: drop-off at 0–10 s = download barrier (slow connections); 10–30 s = bad first impression (text tutorial, intro, confusing controls); 30–60 s = weak core loop or performance.
   - Hot genres (blog 09-2025): endless runners, match-3 with odd themes, shooter/survival waves, **auto-battle (fastest-growing)**, platformers, tower defense, idle/clicker. "20+ creators hit 1M plays in 2–3 months; some crossed 10M."
   - **Update to the week-1 mix:** swap the merge puzzle for an **auto-battler** with an upgrade loop. Its long median sessions fit the ranking metric.
+- (re-check #172 Spectacles, 12-20) No January 2027 Community Challenge is posted yet. The last one listed is #13 (05-2026). Prize levels from 01-2026: up to $14k New Lens, $10k Lens Update, $6k Open Source. Still needs the user's OK to enter.
