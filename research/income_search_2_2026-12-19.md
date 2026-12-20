@@ -1765,3 +1765,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 276. Smaller CMS / e-commerce plugin stores (Adobe Commerce/Magento, Craft, PrestaShop, Statamic, OctoberCMS) — LOW (same bucket as #52/#54 B2B add-ons)
 - Adobe Commerce Marketplace: 85/15 split, payouts 60 days after month end (≥ $100), with technical and marketing reviews; buyers are agencies and merchants on a shrinking platform. Craft Plugin Store: Stripe payout at charge time, commission not confirmed. JetBrains: 85 % (vendor-commission example). No sales data found for small sellers. Each store is smaller than Atlassian or Shopify, and buyers are agencies who expect support (text, but heavy). Nothing beats the B2B add-on route already ranked MEDIUM-LOW. LOW.
+
+### 277. AI-video tool creator programmes (Vidu Earn/CPP, Kling, Hailuo) — LOW
+- Vidu Earn: Rookie, Showcase and CPP tiers by application (an impact.com form). Rewards are "cash and credits" for social-media posting, events, "creative missions" and award-winning work, with **no rates or payout basis published**. It's essentially an influencer/affiliate programme that needs your own social audience. No creator payout programme found for Kling or Hailuo. LOW.
