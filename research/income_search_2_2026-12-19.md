@@ -1826,3 +1826,4 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 286. Vibe-coding platform marketplaces (Base44, Lovable, Bolt, Replit) — CLOSED
 - None has a creator marketplace with a revenue share as of 12-2026. They make money from subscriptions and usage. Lovable is heading toward forkable public projects (no pay). Replit's "Cycles"/bounties layer is client jobs (people-facing; see #84). Closed.
+- (#138 re-check, 12-20) YouTube Playables: revenue sharing is still "piloting … with a select number of Playable creators". Developer access is still an early-access form, and it expanded to ≈ 50 markets (EU and Nordics) in 2026. A publisher (Mediacube, 07-2026) says portfolio revenue rose ≈ 10x May → June 2026, with only portfolio-level daily totals at a 48-hour delay. Still reachable only through publishers or distributors (Playgama etc.), so no change.
