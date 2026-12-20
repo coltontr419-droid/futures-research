@@ -1777,3 +1777,7 @@ The top of the ranking is unchanged (v7 + #172).
 - Flathub: paid apps and payments (via Stripe) **still not launched** (KDE blog, 11-2025: "not ready yet"). Nothing to earn.
 - LOW. A Store listing could serve as a free extra outlet for any desktop tool built for another route.
 - **#279 add-on: Microsoft Store Themes department (12-11-2025):** ≈ 400 curated one-click themes (35 new at launch), mostly free, handpicked by Microsoft. New publishers join through a **"Theme Publisher Interest Form"** (gated, like Samsung Themes #100). No paid-theme pricing or creator split found. Themes are wallpaper packs, the most AI-flooded asset type. LOW; at most WATCH if paid themes with a published split appear.
+- (#172 watch, 12-20) No January-2027 Spectacles Community Challenge announcement found yet. The pattern is monthly with an end-of-month deadline; 2026 prizes were up to $14k New Lens / $10k Lens Update / $6k Open Source. Still needs the user's OK before entering.
+
+### 280. Internet radio stations (Live365 AdShare) — CLOSED
+- 50 % of net ad receipts at ≈ $3 net eCPM (help-centre example: 10k impressions = $15). At least 4 min of ads per hour. Paid 90–180 days after the month, **usually as credits toward your Live365 bill**. Listening hours over the plan cost money (≈ $0.07/h, third-party figure). The audience has to come from outside. The economics can't reach $3.3k. Closed.
