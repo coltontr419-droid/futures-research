@@ -2264,3 +2264,7 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
   - **Google Drive & Docs** (2,680): established Forge rivals (ikuTeam, about 1.5k each) already exist; the AI-micro-vendor copies (Apps+) have 18–84.
 - **Read:** customers aren't leaving working Connect apps before they break, and when they do switch they pick established vendors with reviews (hundreds of reviews and thousands of installs). A swarm of AI-built copies already exists in almost every gap and sits at about 0 installs. That's the same pattern as #52's "median new paid app = 1 install".
 - Verdict: no window advantage for a newcomer. #52 stays MEDIUM-LOW (slow, review-driven B2B). A useful negative result: **copying an orphaned app isn't enough; reviews and vendor trust decide.**
+
+### 342. Interactive-story UGC (Dorian, "women-first" no-code story games) — LOW
+- 50/50 revenue split on fans' premium-currency spend, plus revenue-share templates. Scale is small: "top creators around $15k annualized"; 1,000 of 8,000 creators have earned anything (2020–25 sources). No AI-art policy found. Too small. LOW.
+- (sweep) No digital-goods marketplace launched in 11–12-2026 with a creator pool (only brand-UGC marketplaces like Nexa, which are people-facing).
