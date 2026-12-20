@@ -1741,3 +1741,10 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 271. Substack paid newsletters (AI-written niche letters) — CLOSED
 - In 07-2026 Substack shipped a **Pangram AI-detection feature** that lets paying subscribers scan posts for AI authorship (posts, notes, replies and comments from late 07-2026 on; claimed false-positive rate ≈ 1 in 10k). Writers call it a "witch hunt", but it makes an AI-written paid letter visible to the very buyers it needs. Audience is shrinking (US unique visitors 15.2M → 13.4M, Jan–May 2026, Comscore via eMarketer), and growth is slow and audience-led. Closed.
+
+### 272. AI-restored / colourised public-domain films and books — LOW
+- YouTube: under the reused-content policy, reuploading other footage needs original added value. The 2026 guidance targets "repetitive, mass-produced" channels, and AI upscaling alone doesn't clearly count as original. The early movers (Shiryaev-style 4K/colour channels, 2020) own the niche. Copyright claims hit even "public-domain" films (the Lumière restorations were taken down after claims), and PD status varies by country. YPP thresholds rise in 02-2027. FAST and streaming licensing of restored catalogues is real but goes through distributors (people-facing deals).
+- Public-domain books: KDP blocks undifferentiated public-domain titles and freely available content; differentiated (annotated or translated) PD sits inside the already-flooded KDP route (#6). LOW.
+
+### Round 4 running note #1 (12-20 ≈ 11:30 AM)
+- #252–272: no new MEDIUM. Best new distinct item is **#260 cloud-marketplace images**, which measured LOW: 4–18 packagers per long-tail app, and they look like automated factories. New watch items: #268 Godot paid assets (2027), #269 Alexa+ Store if it opens to developers, #270 a Windows agent store if Microsoft confirms one. Re-checked and unchanged: Reddit 2027 fund (still H2-2026 only), ChatGPT Apps digital goods, GTA VI, inZOI. Ranking v8 stands.
