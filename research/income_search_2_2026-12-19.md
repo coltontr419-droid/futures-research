@@ -1255,3 +1255,25 @@ Same rules as round 2. Snap is now run by the PC session; the leads below are ne
 - Against: 3D islands are much heavier than lenses (gameplay design plus assembly from the Fortnite asset library), compete with professional studios, and discovery is algorithmic, with no data found on how new islands get surfaced. The PC can't run 24/7, though builds only need it during sessions.
 - Fit: the user already designs Roblox games, so that skill transfers. Analytics show plays within days, so the 1–2 week trend test is possible.
 - **Plan if chosen:** one simple island in a format that suits Verse (tycoon or deathrun-style progression), built by Claude Code through MCP in about 6–8 human hours, then read its retention and plays at day 7/14. Only after Snap's first month, so the 14 h/week isn't split too early.
+
+## RUNNING RANKING v7 (12-19 evening, after round 3 #156–169 and the #29 re-screen) — supersedes v6
+1. **Snap + web games, MEDIUM-HIGH, unchanged.** Running from the PC session.
+   - Off-Snapchat syndication of Web Lens games looks allowed (no exclusivity clause in the docs read so far).
+   - New rule found: Exclusive lenses with no subscriber actions in their first 30 days revert to free.
+2. **Poki, the back pocket, MEDIUM.** Keep a separate game set; the 5-year web exclusive still applies.
+3. **Reddit Devvit, MEDIUM, only if the 2027 fund appears.**
+   - The March 2027 Data API shutdown adds a possible mod-tool-port angle.
+   - Re-check in early January.
+4. **Fortnite UEFN via Unreal MCP, LOW-MEDIUM (new).** Claude Code can build islands now. Only after Snap's first month.
+5. **Fanvue labeled AI persona, MEDIUM-LOW, high variance.** Unchanged.
+6. **KDP series / exam prep, MEDIUM-LOW.** Unchanged.
+- **Add-ons:**
+  - Melon Sandbox mods (#156): a real marketplace with 70/30 terms, but only about 5–10% of submissions are accepted and the AI policy is unknown.
+  - Non-exclusive game licensing (Prodigy, Coolmath) and syndication outlets (VIVERSE, GameDistribution, Playgama, Discord) for every non-Poki HTML5 game (#163/#168).
+  - Highrise Worlds (#158): Lens+-style subscriber-time pay, rate unknown.
+- **Closed this round:**
+  - s&box: AI content is demoted and the pool is small.
+  - CapCut templates, OEM theme stores, Lemon8, micro-dramas, Hytale and BuiltByBit, Elgato.
+  - Sora, Krea, Higgsfield, vibe-coding platforms, sheet music, CurseForge Sims 4, Stumble Guys Workshop (sunset), Decentraland.
+  - ML prize competitions, AI companion apps, AnkiHub.
+- **Pattern so far:** the money sits where (a) a platform pays out of an engagement pool or a marketplace with built-in buyers, and (b) an agent toolchain arrived recently (Snap CLI 11-2026, UEFN MCP 08-2026). Candidates to watch for the same pattern: Devvit 2027, Highrise, and any platform that ships an official MCP or CLI next.
