@@ -2244,3 +2244,6 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
   - **AppSource Office add-ins:** no store billing (sell through your own Stripe), and Microsoft removes an add-in if its server goes down. The only indie data point is an AI Excel helper at **$133 MRR** (TrustMRR).
   - **Xero, QuickBooks, Clio, Procore:** certification and partner tiers.
 - Same verdict as #53/#54/#194: the median new app earns nothing, and a 1–2 week trend isn't possible. LOW.
+
+### 340. OpenClaw ClawHub skill marketplace (paid agent skills) — LOW
+- ClawHub is the public skill registry for the open-source OpenClaw agent. Third-party guides say **about 95% of skills are free**; the best paid skills earn "$100–1,000/month" (unsourced); prices are $5–200. The fee terms conflict across sources, and 341 malicious skills were reported ("ClawHavoc"), which hurts trust in paid installs. Same verdict as #193 (paid skill marketplaces): LOW.
