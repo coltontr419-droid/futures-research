@@ -2231,3 +2231,8 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 
 ### 337. YouWare (vibe-coded app community) Creator Incentive — LOW
 - 50% of the credits other users spend in your apps **after** API and hosting costs. Their own example: 10k credits spent → 1k-credit share = **$10**. PayPal, $50 minimum, daily dashboard. Joining is "Founding Creators at this stage" (invited). Thin margin per use and invitation-only. LOW.
+
+### 338. Vesuvius Challenge monthly Progress Prizes (open-source tools for reading the Herculaneum scrolls) — LOW-MEDIUM, lumpy
+- Monthly pool of about **$31–41k across about 13 teams and individuals** (winners page: Aug $31k, Sep $40.5k, Oct $40.75k 2026). A guaranteed $20k "best of month" plus tiered awards of $250–10k. $2.2M paid since 2023. Submit by Google form at month end (text only).
+- Rewarded work: ink detection and surface methods evaluated on real data, virtual-unwrapping tools, VC3D bug fixes with before/after evidence, docs and tutorials. **They "favor submissions that actually get used"** (community signals) and discourage standalone analytics tools.
+- Laptop fit is weak: the real data is huge OME-Zarr volumes, the serious methods need GPUs, VC3D is a C++/Qt desktop app, and we'd be competing with experienced ML teams. Claude Code could do small tooling fixes ($250–1k tier), but that's a few hundred dollars a month at best. LOW-MEDIUM lottery, not a stream.
