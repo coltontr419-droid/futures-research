@@ -1598,3 +1598,13 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 236. Microsoft AppSource paid Power BI visuals / Office add-ins — LOW (B2B cluster)
 - Paid Power BI visuals are supported through AppSource Partner Center plans with a licensing API (freemium in-app gates). Vendors (Zebra BI, xViz, Inforiver) sell expensive enterprise licences backed by sales teams. No solo revenue data; forum posts describe "income that funds development". Enterprise procurement and admin approval of visuals is the bottleneck, the same as Atlassian (#52) and Salesforce (#621 note). Belongs in the B2B add-on cluster #3, not a distinct stream.
+
+### RUNNING RANKING v8 (12-19 late, after #183–236)
+1. **Snap Lens+ / Web Lens games** (PC session running it) + #172 Spectacles monthly challenge. MEDIUM-HIGH. Unchanged.
+2. **Poki / HTML5 web-game portfolio.** MEDIUM. Unchanged.
+3. **Reddit Devvit**, only if H1-2027 fund terms appear (none yet, 12-19). WATCH, early January.
+4. **Fortnite UEFN** (LOW-MEDIUM).
+5. Fanvue (MEDIUM-LOW, high variance) · KDP (MEDIUM-LOW).
+- **New distinct LOW-MEDIUMs from round 3b:** Sims 4 Marketplace (#229, 3D-craft-bound, anti-AI community); Second Life Marketplace (#185, 3D craft). Both need human 3D work, so they don't fit "AI-automated".
+- **New WATCH items:** GTA VI Creator Platform (#232), inZOI paid UGC (#231), smart-glasses stores (#206), ChatGPT Apps monetisation (#195), paid MCP (#63), Reddit 2027 fund.
+- **Lesson from round 3b (#217, #218, Fortune 08-2026):** AI-made *goods* (3D, art, templates, patterns, prompts) are flooded and buyers reject them. Money that still pays AI-built work is engagement or subscriber pools on young platforms with real users, which is exactly #1.
