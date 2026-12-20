@@ -2033,3 +2033,7 @@ The top of the ranking is unchanged (v7 + #172).
 - (note) **Facebook Creator Fast Track** (03-2026) gives guaranteed pay (up to ≈ $3k/mo) only to *established* TikTok or YouTube creators moving to Reels, so it needs an existing audience. Not applicable. No public per-creator Horizon bonus figures were found (US/UK/CA eligible).
 - (re-check #27 YouTube Playables, 12-20) Revenue sharing is still a **pilot with select creators** (official docs). Submission is by form in early access. Expanded to 50 markets (EU, Nordics) in 2026, but YouTube hasn't confirmed developer revenue share for catalogue titles. Playgama distributes into Playables. Stays WATCH, reachable only via Playgama.
 - (re-check #269 Alexa+, 12-20) The **Alexa+ Store and add-ons now exist**: customers browse and enable add-ons, "Natural Discovery" surfaces them, and add-ons go through certification. "Alexa+ for Builders" (bring your own MCP server) is limited to *select partners* working with Amazon. **No developer revenue share or payouts are documented.** Brand and commerce integrations only. Stays CLOSED / WATCH.
+- (re-check WATCH, 12-20)
+  - **Godot Asset Store:** still **free assets only**. Paid assets come after the 4.7/4.8 quality goals, rolling out to a select group first. No fee terms yet.
+  - **Sekai:** still **no creator monetization**. The CEO is "not currently focused on monetization". It has 15M+ mini-apps and ≈ 200k new per day, which is extreme flooding even before pay exists.
+  - Both unchanged: WATCH-LOW.
