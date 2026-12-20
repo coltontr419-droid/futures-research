@@ -1497,3 +1497,9 @@ The top of the ranking is unchanged (v7 + #172).
 ### 209. WeChat / Douyin mini-games (China) — CLOSED for a US individual
 - Huge market (install-free games are ≈ 1/6 of China's game market in 2026). Incentives: 40 % of monthly GMV back as incentive (capped at ¥4M per title), and no platform share on a new game's first ¥10M (2026 policy).
 - Blocked: publishing needs a mainland business entity, an ICP filing, a software copyright registration, and a state game licence (ISBN/版号) for IAP; ad-only games still need filings. Not open to a foreign solo developer without a Chinese partner (people-facing). Other per-play programmes in the scan (UEFN, Reddit, Telegram Stars) are already covered.
+
+### 210. Pattern and art POD marketplaces (Spoonflower, Zazzle, Society6, Displate, Minted) — LOW
+- Spoonflower now caps uploads at 25 designs a week per artist, may delist unpopular designs, and artists report a rise in AI patterns. Zazzle's AI policy discourages AI-generated work (forum reports; tagging under discussion). Society6 is silent on AI. Reports on Displate conflict. Minted runs a curated GenAI policy with contest gating. Etsy (10-2026) bans fully bot-made listings and AI craft patterns.
+- Same flood profile as Redbubble/Merch (noted in v2): no curation edge for AI, royalties ≈ 10–20 % per sale, and per-store income in the tens of dollars without traffic.
+
+- (Watch, 12-19 late) No Reddit Developer Funds H1-2027 terms are published yet; only the H1/H2 2026 pages exist (up to $167k per app). The separate one-time **$1,000 migration bounty** is for existing Data-API apps moving to Devvit before the 03-2027 cutoff, so it doesn't apply to us. Re-check in early January.
