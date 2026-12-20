@@ -2228,3 +2228,6 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 
 ### 336. GitHub Marketplace paid apps — LOW
 - GitHub bills buyers and pays out monthly once revenue is at least $500 (developer keeps 75–95%; 2021 fee cut). **Paid plans need a verified-publisher org and at least 100 installs** (GitHub Apps) first. No 2026 earnings data. AI code-review and CI apps are the most crowded category in software. LOW.
+
+### 337. YouWare (vibe-coded app community) Creator Incentive — LOW
+- 50% of the credits other users spend in your apps **after** API and hosting costs. Their own example: 10k credits spent → 1k-credit share = **$10**. PayPal, $50 minimum, daily dashboard. Joining is "Founding Creators at this stage" (invited). Thin margin per use and invitation-only. LOW.
