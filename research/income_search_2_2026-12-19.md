@@ -1748,3 +1748,11 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### Round 4 running note #1 (12-20 ≈ 11:30 AM)
 - #252–272: no new MEDIUM. Best new distinct item is **#260 cloud-marketplace images**, which measured LOW: 4–18 packagers per long-tail app, and they look like automated factories. New watch items: #268 Godot paid assets (2027), #269 Alexa+ Store if it opens to developers, #270 a Windows agent store if Microsoft confirms one. Re-checked and unchanged: Reddit 2027 fund (still H2-2026 only), ChatGPT Apps digital goods, GTA VI, inZOI. Ranking v8 stands.
+
+### 273. Quora Spaces / HubPages / Hive-Steemit blogging pools — CLOSED
+- Quora: Space Subscriptions and ad revenue sharing were **discontinued in 11-2024** (Contrary Research). Only SEO-blog claims say otherwise.
+- HubPages (now part of the Arena/Maven network): earnings depend on Google search and Discover traffic, so the SEO collapse applies (#9). No 2026 data found.
+- Hive/Steemit: crypto curation pools where community anti-abuse groups downvote AI-written posts. The token pays little and is a reward-programme type. Closed.
+
+### 274. Stream overlay / alert packs (Streamlabs library, OWN3D, Nerd or Die, Etsy) — CLOSED
+- Streamlabs: no self-serve listing (partnerships via email to BD, a people-facing step). Its library is bundled into the Ultra subscription and says overlays are "designed and developed by professional, human designers" (no AI art). OWN3D-type marketplaces reportedly keep 30–50 % (vendor claim). The Etsy and Fiverr overlay shelves are crowded. Closed.
