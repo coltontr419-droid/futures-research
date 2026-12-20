@@ -1546,3 +1546,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 221. Yahoo Creators (articles/videos syndicated on Yahoo News) — LOW
 - A 50/50 ad share plus 80/20 affiliate; no exclusivity or quota. But it's an application for "established writers" with an existing audience or brand (the launch cohort was invited influencers), there's no AI-content clause found, and news-style articles are where Yahoo's partner editors police quality. A gated programme for people with a following; an AI pen-name account is unlikely to be accepted. Worth a 5-minute application only if the user wants a lottery ticket. LOW.
+
+### 222. Kittl premium templates (usage royalty pool) — LOW
+- A monthly royalty pool split by template usage, paid through Tipalti; it launched as a beta with limited, invited creators, and it's unclear whether it's open now. Pool size isn't published ("sellers made over $25k" is marketing copy). It's the template-flood shape again (Canva closed, Envato closed), and the affiliate side (30–50 %) needs our own audience. No Gamma or presentation-template marketplace with creator pay was found. (Picsart Earn was already screened as #140.)
