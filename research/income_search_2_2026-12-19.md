@@ -1943,3 +1943,4 @@ The top of the ranking is unchanged (v7 + #172).
   - 1 one-thumb arcade (dodge or stack);
   - 1 physics or merge puzzle.
   All original themes, portrait, built to the v3 rules. Kill rule unchanged: nothing over ≈ 20k significant plays in 2 weeks means rethink.
+- (re-check #100 Samsung Galaxy Themes, 12-20) **No 2026 recruitment window found.** The last global window was 07-2023; the 04-2024 window was for Korean business sellers only. A staff forum reply says the schedule isn't set and to watch Galaxy Themes Studio. Still WATCH; it only matters if a window opens.
