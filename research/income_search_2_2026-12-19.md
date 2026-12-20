@@ -1590,3 +1590,5 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 234. Sample packs (Splice, WAVS) — CLOSED for AI
 - Splice is built on **human-made** samples (3M+); its 04-2026 AI tools (Variations, Craft, Magic Fit) remix those and pay the original creators, so AI-made source packs would undercut the very thing Splice sells. Providers are curated labels and producers. WAVS reportedly bans AI-generated music. Music-adjacent, so it follows the AI-music closure (#11). Sound-effects libraries: no 2026 AI policy data found; stock-audio economics are the same as #211.
+
+- (#63 re-check, 12-19 late) Paid MCP / agent-tool marketplaces in 12-2026: MCPize (80–85 % share), SettleGrid (95 % free tier), Agent Bazaar (10 % fee), Vinkius (0 %), x402 USDC per call; Apify is excluded by rule. One vendor says **< 5 % of ≈ 10k MCP servers earn anything, and all agent-to-tool payments worldwide are < $50k/day**. #63 stays CLOSED; re-check mid-2027.
