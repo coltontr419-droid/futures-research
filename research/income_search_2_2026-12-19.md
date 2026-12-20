@@ -2370,3 +2370,14 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 
   - Top newcomers: a Swift IDE (449k), Jenkinsfile (169k paid), Azd (75k paid), "Agents Deck (Claude/Codex)" (48k).
 - Downloads are not buyers. At 1–3 % conversion and $3–10/mo per seat, a 20k-download plugin makes roughly $1–3k/mo. **About 2 % of 2026 newcomers reach that**, and the shelf is now filling fast with AI-made plugins. LOW-MEDIUM; not MEDIUM-HIGH.
+
+### 356. Existence proofs from AI Hustle Tracker (228 graded cases, checked 12-2026) — re-reads of #9 and #4, no upgrade
+- **Open Exam Prep** (grade B, self-reported): a solo AI-built **free exam-prep site**. It launched in 12-2025; by 10-2026 it had **23k exam pages and 2.7M practice questions**, about **1.3–1.8M page views a month**, and sits in the founder's dashboard "≥ $10k/mo" tier. Revenue is Ezoic display ads plus affiliate links (books and courses).
+  - This shows programmatic SEO is *not* dead for **high-utility structured content** (#9 said "only unique-data sites survive"; this fits that exception).
+  - The founder is an ex-Tubi ML director and an Enrolled Agent/CFP, so the skill bar is high. The niche is now taken by this site, and the base rate for copies is unknown.
+  - SEO fails the 1–2 week trend. Search Console impressions show early, but the money takes months.
+  - **MEDIUM-LOW** as a laptop route (static site plus Claude-generated, source-checked questions). A possible niche angle: exams the site doesn't cover. It shares the exam-prep idea with #117 KDP.
+- **Adavia Davis faceless YouTube network** (grade A; Fortune reviewed his AdSense records, 12-2025): about $700k/yr gross from 5 channels, led by "Boring History" (6-hour sleep documentaries). The pipeline uses Claude scripts and ElevenLabs narration at about $60 a video, with about 2 h/day of oversight.
+  - This shows long-form AI sleep content still monetised after the 07-2025 inauthentic-content clarification (re-checked active 10-2026).
+  - Against: the Fortune piece set off a flood of copies of this exact niche. YPP needs 1k subscribers and 4k watch hours first, and YouTube's 2026 "AI slop" stance puts automated channels at demonetisation risk.
+  - #4 moves **LOW → LOW-MEDIUM** on this proof. Not MEDIUM-HIGH, because base rates are unknown and the niche is crowded.
