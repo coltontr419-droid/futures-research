@@ -2346,3 +2346,9 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 
   **Zero projects passed 1M lifetime downloads**; the top newcomer had 871k. Several high counts are Spanish translation packs pulled in through modpacks, not organic demand.
 - Pay comes from ad revenue (about 75 % to creators), split by page-view and download "points". No public $/1k rate exists, and the pool is small. Even the best newcomer of the cohort earns about $10²/month, not $3.3k. LOW.
+
+### 353. Quick batch 6 — browser-only prompt-to-app platforms (laptop lens)
+- **Wabi** (Replika founder; $55M at a $1.25B valuation, 10-2026): still **no creator monetization announced**, and access is limited or invite-only. Revenue sharing was only "explored" in 2024. WATCH-LOW.
+- **Fairground** (AI art platform): about **$100k paid to creators in all of 2025** (Tubefilter 12-2025). Far too small. LOW.
+- **Glif, Fable Showrunner:** no creator-pay terms found. LOW.
+- **Reddit Devvit re-check:** no 2027 fund terms found; the r/Devvit mirrors are dead. One mirror snippet confirms the earlier pattern: the fund was "extended … while Reddit works on the next version" before each new cycle. Continuation looks likely but is unconfirmed. Devvit is laptop-runnable (Node CLI, web views), so **if H1-2027 terms appear, Devvit becomes the best laptop candidate**. Re-check in the first week of January.
