@@ -1710,3 +1710,10 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 263. AI-video feeds with creator pay (Meta Vibes, Sora app) — CLOSED
 - Vibes (09-2025; standalone app; EU rollout) has no creator revenue share, only planned freemium subscriptions for creation. Sora's announced rights-holder revenue share never shipped, and one report says the Sora app was discontinued on 04-26-2026, with the API off on 09-24-2026 (single source). Meta's Creator Fast Track (up to $3k over 3 months) is for regular Reels creators who already have an audience elsewhere. Closed.
+
+### 264. Japanese fan-subscription / doujin platforms (pixiv FANBOX, Fantia, Ci-en) — CLOSED
+- All three (plus DLsite, #already screened) banned or restricted AI-generated work in 05-2023 as a "temporary" measure. No sign of it being lifted by 12-2026. pixiv requires an "AI-generated" label on its main site. Closed for AI-made content.
+- **#229 Sims 4 Marketplace, verified (12-20):** several sources (PCGamesN, Tubefilter, EA forum post) confirm the creator share is **≈ 30 % of Moola sales** (EA keeps 70 %). Applications opened 03-05-2026 and need region, age and technical eligibility **plus two sample assets judged by The Sims team**. Packs hold 3–50 assets (FAQ). PC/Mac launched 03-17-2026, with consoles "in the upcoming months". Still LOW-MEDIUM: gated by a craft-quality review in an anti-AI community.
+
+### 265. Adult / companion chatbot platforms (SpicyChat, CrushOn, Joyland) — CLOSED
+- No creator payout programme found for any of them, in addition to the earlier Talkie/PolyBuzz/Linky check (#168 area). One small story-chat site (0z.chat, 11-2026) offers a 10–30 % revenue share on character stories; it's tiny and unverified. Closed.
