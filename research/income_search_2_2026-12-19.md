@@ -1503,3 +1503,10 @@ The top of the ranking is unchanged (v7 + #172).
 - Same flood profile as Redbubble/Merch (noted in v2): no curation edge for AI, royalties ≈ 10–20 % per sale, and per-store income in the tens of dollars without traffic.
 
 - (Watch, 12-19 late) No Reddit Developer Funds H1-2027 terms are published yet; only the H1/H2 2026 pages exist (up to $167k per app). The separate one-time **$1,000 migration bounty** is for existing Data-API apps moving to Devvit before the 03-2027 cutoff, so it doesn't apply to us. Re-check in early January.
+
+### 211. Design-asset subscription marketplaces (IconScout/LottieFiles, MotionElements, UI8) — LOW
+- IconScout pays up to 70 % of subscription download earnings (40 % on API use), and AI images may be uploaded alongside vectors. MotionElements requires a separate AI contributor account. There's no earnings data, and nothing found on UI8. Same economics as stock (closed earlier): subscription-pool royalties of cents per download, flooded by AI uploads, with no curation edge.
+
+### Round 3b running note #2 (12-19 late)
+- #183–211 screened: none reached MEDIUM. Closed or LOW: IMVU, Setapp, Second Life (LOW-MEDIUM alone), Amazon Influencer, iMessage, note.com, DLsite, fund scan, PromptBase, Skillshare, skill marketplaces, Adobe Express (cluster), ChatGPT Apps (WATCH), Threads, UGC brand work, AI-training footage, MSN, WhatsApp channels, Hotmart, OSS grants, kids' video, Collective2 (conditional on an edge), Darwinex (prop), smart glasses (WATCH), own game servers, CS2 skins (lottery), WeChat, POD patterns, design assets.
+- The ranking (v7 + #172) is unchanged. The same pattern keeps showing: open self-serve platforms with AI-friendly rules are flooded; protected pools need gated entry, a real-world asset, people, or months of build-up.
