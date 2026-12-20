@@ -2300,3 +2300,8 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
   - Owners list on TrustMRR by choice, which favours products with revenue, so the true base rate is lower.
 - The young winners on its leaderboards (AI photo apps at $70k, Whop prediction tools, a KDP book studio at $22k, faceless-reel generators at $20k) grow through paid UGC/ads, an existing audience, or affiliate armies. Those channels are excluded or slow for us.
 - Confirms #9/#414 "micro-SaaS via SEO is broken". LOW.
+
+### 348. Public-record lead lists for real-estate investors (probate, pre-foreclosure, code violations), self-serve subscription — LOW
+- Prices: ProbateFeed charges **$49/county/mo** for "filed yesterday" probate leads matched to property. Others: USLeadList at $1.30–1.80 per lead (Harris County ≈ $1–1.4k/mo), $99–299/county (older), and one $599/county quote.
+- The niche is **already full of AI-run vendors doing exactly this**: pocketleads.ai, acquiredeeds, estatelark, ProbateFeed, listcentral and usleadlist, all with SEO comparison pages. Price is compressing toward $49 per county.
+- County court sites differ in access and terms; many need paid portal accounts or in-person requests. Buyers expect accuracy and support, and the use (mailing grieving families) carries reputational risk. Distribution would be SEO plus cold email, both crowded. LOW.
