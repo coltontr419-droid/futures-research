@@ -1681,3 +1681,7 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 255. Vocal Media (pay per read + writing challenges) — CLOSED
 - ≈ $0.001–0.006 per read (Vocal+ membership needed for the full rate); challenges with prizes of $500–20k are judged by editors and need Vocal+. Vocal's positioning is "bet everything on being human" (Briefglance analysis) and it is cutting back on AI slop. Most writers make < $50/mo in their first year. Closed for AI.
+
+### 256. Topcoder challenges (dev, design, data science, AI tracks) — LOW (measured)
+- No member AI-use rule was found; Topcoder now runs "AI Vetting" reviews on select challenges. A pull from the public API (12-20, `api.topcoder.com/v6/challenges?status=COMPLETED`, 600 most recent) shows **public placement prizes collapsing: 2023 ≈ $8–62k/mo, 2025 ≈ $12–68k/mo, 2026 mostly $0.6–14k/mo (02-2026 an outlier at $51k)**, with ≈ 1–13 challenges a month. Median 34 registrants and 5 submissions per challenge. Even winning *everything* public in a typical 2026 month would pay ≈ $2–7k, and Wipro/enterprise work sits in private groups. Too small and shrinking. LOW.
+- Marathon Match tournament 2026: a $9.5k pool. Innovation challenges: $2.5k idea pools.
