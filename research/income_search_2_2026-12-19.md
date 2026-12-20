@@ -2357,3 +2357,16 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - **Decentraland Creator Fund:** Beta Season 11-15 → 12-31-2026, **$30k season pool** for indie games (SDK7 is TypeScript, so laptop-friendly), with payments in Q1 2027. Far too small. LOW.
 - growyour.music Creator Fund (electronic artists' grants from 01-01-2027), New Music USA ($3.5k grants) and Arts Council England: these are grant applications, not AI-automatable pools. LOW.
 - Fanvue, Whop, Canva Creators, CapCut templates, GPT Store, NewsBreak, Yahoo Creators and MSN were re-read from the notes as browser-only options. Each is already CLOSED or LOW for reasons that still hold.
+
+### 355. #58 JetBrains Marketplace paid/freemium plugins re-test with live API data (laptop-doable: Kotlin/Java, builds in CI) — stays LOW-MEDIUM
+- `plugins.jetbrains.com/api/searchPlugins` (pricingModels PAID/FREEMIUM, page size 24): **703 paid + 545 freemium** plugins. First-release dates come from `/api/plugins/{id}/updates` (820 dated; politely rate-limited).
+- **An AI-era flood:** of the dated paid/freemium plugins, **608 first shipped in 2026**, against 123 in 2025, 73 in 2024 and 16 in 2023.
+- **Newcomer outcomes (lifetime downloads, not sales):**
+
+  | First release | n | Median | p90 | ≥ 5k | ≥ 20k |
+  |---|---|---|---|---|---|
+  | 2026 | 608 | 170 | 1.8k | 25 | **11 (1.8 %)** |
+  | Since 2025-01 | 731 | 227 | 3.2k | 54 | 18 |
+
+  - Top newcomers: a Swift IDE (449k), Jenkinsfile (169k paid), Azd (75k paid), "Agents Deck (Claude/Codex)" (48k).
+- Downloads are not buyers. At 1–3 % conversion and $3–10/mo per seat, a 20k-download plugin makes roughly $1–3k/mo. **About 2 % of 2026 newcomers reach that**, and the shelf is now filling fast with AI-made plugins. LOW-MEDIUM; not MEDIUM-HIGH.
