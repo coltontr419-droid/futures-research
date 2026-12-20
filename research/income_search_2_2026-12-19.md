@@ -1394,3 +1394,16 @@ Source: the official T&C PDF (read in full), plus the Lenslist challenge page an
 - Policies: Apple guideline 1.11 allows AI audio with prominent disclosure. Spotify has no AI-disclosure rule but bans impersonation (May 2026) and added Verified badges, which favour humans. Quartz (May 2026): "podslop" is flooding both directories, so supply is exploding.
 - Money gates: the **Podbean Ads Marketplace needs ≥ 1,000 downloads per show in the last 30 days** (US only, 70% of net, audio only). Acast's dashboard Marketplace has no published split or CPM for small shows.
 - Inception Point's network averages about 69 listens per episode across 5k shows and makes money through its own ad sales. A newcomer spread over many small shows would sit under the per-show threshold. The model only works at network scale with its own ad sales, which means talking to people. LOW.
+
+### 182. Amazon Vega OS (new Fire TV OS, GA 2026-10) apps and games — LOW, WATCH
+- Vega OS 2.0, its SDK and tools went GA in October 2026 and run on every Vega-based Fire TV. More than 300M Fire TV devices have been sold, though Amazon gives no count of Vega devices or apps. Apps are built with React Native 0.83, which is AI-friendly, and AI porting tools exist. IAP runs through OpenIAP. The Monetization Metrics API is in open beta.
+- **No revenue share, incentive fund, discovery or earnings data has been published.** It is a new store, so supply may be thin, but monetization is IAP or ads in the living room (historically weak for small Fire TV apps, see #115). LOW until Amazon publishes a creator or developer incentive or there is store-ranking data. Re-check in Q2 2027.
+
+### Round 3b running note (12-19 late)
+Screened as separate avenues, not add-ons: #174–182 plus re-checks of #18 FiveM and #30 podcasts. **None reached MEDIUM.** The pattern is consistent. Separate avenues fail on one of:
+(a) gated or curated entry (Cfx Marketplace, mod.io, covers, Perplexity);
+(b) slow trend (SEO-based: pay-per-call, AI licensing);
+(c) people-facing steps (RL contractors, vendor affiliate recruiting);
+(d) concentration (Skillz: 2 devs = 74%);
+(e) no audience (Epic mobile, VIVERSE, Vega).
+The top of the ranking is unchanged (v7 + #172).
