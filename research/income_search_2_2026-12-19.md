@@ -2090,3 +2090,14 @@ The top of the ranking is unchanged (v7 + #172).
 - **Watch:** Claude Explore plaza, ChatGPT Apps pay, Horizon Worlds MCP request, Reddit 2027 fund, Spectacles January, Samsung Themes window, Godot paid assets.
 - **#325 PUBG: Battlegrounds "Playgrounds"** (Krafton's PC world-creation engine, with CurseForge). Only a **one-off $95k UGC contest** so far (closed 09-02, winners 09-14-2026). **No creator revenue share or engagement payout announced.** WATCH-LOW: a young PC UGC platform that could add a pool later. Distribution goes through CurseForge (Overwolf), which already pays mod creators.
 - **#326 AAA shooter UGC (Battlefield 6 Portal; Call of Duty / ARC Raiders found nothing).** The BF6 Creator Program gives in-game rewards, swag and Twitch-drop windows, **no cash payouts**. Portal is "not yet a full-fledged UGC platform" for creators to monetize (GamesBeat). **CLOSED.**
+
+### 327. Discord Premium Apps (paid bots: subscriptions and one-time SKUs) — LOW
+- Discord lets verified apps owned by a developer team sell user or server subscriptions and one-time purchases through its own checkout, paid out by Stripe. The Growth Tier lowers the fee on the next $1M of sales; the standard app fee is reported at about 30%, versus 10% for server subscriptions. The US is supported.
+- No engagement pool exists, so pay depends on selling to users. The bot market is mature (MEE6, Dyno and others) and new bots grow mainly through bot-list sites and word of mouth. Paid bots have to beat free ones, so 1–2 weeks is not enough to show a trend.
+- Users expect support on a Discord server (AI text replies are allowed, but moderation takes human time).
+- Discord Activities were already covered at #149. Verdict LOW.
+
+### Re-checks 12-20 (round 4, continued)
+- **Fanvue:** no policy news since the 05-11-2026 NCII takedown policy. The 02-2026 AUP still requires identity verification and labelling of AI accounts, and fully automated fan chat has been tightened. AI creators are reportedly about 15% of revenue. No change to the earlier screen.
+- **Fortnite UEFN:** a ranking article says in-island transactions pay 74% through 12-31-2026, then 50% from 02-01-2027 (consistent with the earlier re-check), on top of the 40% engagement pool. No change.
+- **Bug bounties and audit contests:** already closed at line ~161 (no AI agent has won a 2026 audit contest; HackerOne cut payouts). No re-screen.
