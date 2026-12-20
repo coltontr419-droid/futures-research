@@ -1635,3 +1635,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 243. Adobe Creative Cloud Marketplace (paid Photoshop/Premiere UXP plugins) — LOW
 - A 10 % flat fee, non-exclusive, Adobe is merchant of record for EU VAT, FastSpring payments, and reviewed submissions. But developers report that "Exchange doesn't drive much traffic" (forum, 10-2025), so sales come from your own marketing and YouTube tutorials. Same as Figma plugins (#90) and Superhive (#110): a pro-tool plugin shelf without organic discovery. LOW.
+
+### 244. Search-monetised new-tab / search extensions (Bing or Yahoo search feeds via System1/Perion-type partners) — CLOSED
+- The CWS rules are tightening: from 08-01-2026 the single-purpose data rule (collect only what's strictly necessary, disclosed); the 2025 affiliate-ads policy (affiliate links only on user action with a real benefit); search-settings hijacks are a classic removal reason. Search-feed partners want paid user acquisition, and the whole category is the adware grey zone the store polices hardest. Ban risk is high; it fails the "nothing that gets you banned" spirit of the user's rules. Closed.
