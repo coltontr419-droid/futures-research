@@ -1976,3 +1976,12 @@ The top of the ranking is unchanged (v7 + #172).
   - Pay: per-download royalties (e.g. $2.00 for an HD design with video; an older blog says 35 % of downloads and 10 % of prints). Premium subscriber revenue is split by usage: image 1×, stock-video 1.5×, own video 2×. Minimum $50 via PayPal, monthly.
   - Templates are made in PosterMyWall's own GUI editor (preset sizes, no custom fonts), so there is no agent toolchain. No AI policy was found and no earnings data.
   - Same family as Canva (#21, which bans AI) and Kittl (#222), a flooded template market. **LOW.**
+
+### RANKING v10 (12-20, after #294–314). Same order as v9, with more evidence
+1. **Snap Lens+ / Web Lens games + #172 Spectacles.** Stronger: Q3-2026 shows 30M+ paid subscribers and Other Revenue up 84 % YoY (#1 pool health note). No term changes.
+2. **Astrocade via MCP (#283), MEDIUM.** Rate unchanged (4× bonus). Test plan v3 has concrete build rules plus a week-1 genre mix. Needs the user's OK for an account and the MCP sign-in.
+3. **Poki / HTML5 portfolio (back pocket).** Playgama MCP + Sandbox is still the best extra outlet. Gamealia launch-partner 70 % runs to 06-30-2027 but no games are live; Y8 portal has 5.5k games (crowded).
+4. **Reddit Devvit.** No 2027 fund news yet; re-check early January.
+5. **Fortnite UEFN** (LOW-MEDIUM, slightly worse for 2027: the in-island share drops to 50 % on 02-01-2027 and new custom-outfit islands lose engagement pay). **Fanvue, KDP** unchanged.
+- **Small extra:** Cantina Character Studio (#299). Each AI character needs its own new TikTok/IG account; the base ceiling is ≈ $225–675/mo.
+- **WATCH list now:** Claude Explore (#296), Meta Pocket, Sekai, ChatGPT Apps monetization, Samsung Themes window, Cuttle 2027 window (needs a laser), Spectacles January, Reddit 2027, GTA VI, inZOI, Alexa+, YouTube Playables, TikTok Minis.
