@@ -2059,3 +2059,4 @@ The top of the ranking is unchanged (v7 + #172).
   - "Account performance" suggests a creator's track record affects pay, which argues for **one consistent account with steady output** (no alt accounts).
   - Rules: no music unless fully owned; Generative Lens Tools Terms are incorporated (AI lenses are explicitly within scope); Snap may change terms with reasonable notice.
   - Net: **slightly positive for #1.**
+- (#156 Melon Sandbox AI-rule check, 12-20) **No official AI policy found** in search. Mod communities nearby are turning against AI: **Modrinth added generative-AI disclosure and restriction rules on 08-13-2026** and says AI icons perform worse; MCreator's Mod of the Week skips AI-heavy mods; Vintage Story forums push AI-mod bans. The Melon EULA still needs reading in a browser (JS-rendered). Stays a LOW-MEDIUM **add-on candidate** only. Moderation acceptance is ≈ 5–10 % and the young-player audience is strict about art quality.
