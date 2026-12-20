@@ -2269,3 +2269,8 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - 50/50 revenue split on fans' premium-currency spend, plus revenue-share templates. Scale is small: "top creators around $15k annualized"; 1,000 of 8,000 creators have earned anything (2020–25 sources). No AI-art policy found. Too small. LOW.
 - (sweep) No digital-goods marketplace launched in 11–12-2026 with a creator pool (only brand-UGC marketplaces like Nexa, which are people-facing).
 - (#341 add: newcomer ceiling on Atlassian, measured) Of the 265 Forge apps from small vendors (≤ 3 apps) with ≥ 100 installs, **only 27 were first released after 07-2025**. The paid ones top out at **727 installs** (a license optimizer, 11 months), then 470 (inline to-do checklist, 13 months), 325, 234, 213. The others are free integrations from big brands (Cursor, GitHub Copilot, Devin, Warp). So a strong newcomer reaches a few hundred installs in about a year, many of them on free or ≤ 10-user tiers. That confirms MEDIUM-LOW; it can't be MEDIUM-HIGH.
+
+### 343. WordPress.org plugins (#59 re-test with live data) — LOW, measured AI flood
+- The public plugins API (`browse=new`) shows **17,500 new plugins added 07-11 → 12-20-2026, about 115 a day** (it was 500 a week in 03-2026).
+- Active installs today: **85% have 0; 13% under 100; 256 (1.5%) at 100–999; 27 (0.15%) at 1k+.** Almost every 1k+ plugin belongs to an established vendor or brand (WordPress.org's own MCP adapter, Softaculous, WP All Import, RunCloud, WPDevelop, Automattic, Neil Patel). Several winners are **MCP/AI connectors**, a trend the big vendors captured first.
+- A freemium plugin needs about 10k+ actives to make $3k/mo at 1–3% conversion. A newcomer's odds are about 0.15% per plugin for even 1k actives. LOW.
