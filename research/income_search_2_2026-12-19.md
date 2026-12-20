@@ -1897,3 +1897,13 @@ The top of the ranking is unchanged (v7 + #172).
   - **Deliverability:** Gmail rejects bulk senders above a 0.1 % spam-complaint rate, so cold volume needs warmed domains and inboxes (≈ $50–100/mo).
   - **Against:** B2B buyers usually want a call before paying, and client management and churn handling are ongoing human contact. An AI posing as a human in sales is an honesty problem, and disclosing it lowers close rates. Value per client is $100–500/mo, so $3.3k needs 7–30 retained clients. Fits "no talking to people" badly, and the market is crowded with SaaS doing the same jobs cheaply.
   - **LOW.**
+- (re-check #285/#293) **Meta Pocket** (gizmos, launched 07-2026): there is still **no creator payout program**, and no Nov–Dec 2026 coverage at all. It remains a separate experiment, not tied to Instagram. Unchanged: CLOSED, WATCH.
+- (#283 test-plan v3, from Astrocade Academy lessons 1–8 and the Earn page) Build rules for each MCP game:
+  - **Time to Fun 5–15 s, counted from the start of the download.**
+  - **Playable within 10 s on a 3,000 kbps / 150 ms throttle.** Use a simple loading screen and lazy-load everything that isn't essential.
+  - No title screens or menus and no animated logo or intro. Tutorials should be visual and contextual, never text walls.
+  - Open with a "guaranteed win", then a sawtooth difficulty curve with cooldown levels. Add juice (shake, particles, trails) only after the core mechanic tests well.
+  - Design mix: 70 % proven formula / 20 % structural improvement / 10 % original. Keep it original in IP: no clones of named games.
+  - KPI: Creator Hub "Play Duration" graph. **Few plays in 0–10 s, and as much as possible above 30 s (the significant-play line).** The case-study game had a 1:16 median and many 2–5 min sessions.
+  - The Academy's suggested human playtests (Discord channel) involve talking to people, so we skip them and use the analytics graph instead.
+  - The MCP page lists no tool names, limits or MCP-specific review rules (the guidelines URLs return 404). Check these after connecting, with the user's OK.
