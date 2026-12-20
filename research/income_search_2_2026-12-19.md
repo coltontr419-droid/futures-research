@@ -1771,3 +1771,8 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 278. Federal prize challenges (challenge.gov: DARPA, HHS/ACL, DHS) — LOW
 - Open examples: DARPA Documentation & Decision Support Sprint ($1M total, 09-15-2026 → 03-01-2027), ACL Caregiver AI Prize ($2.5M, 2026–2029, phased), ONC EHIgnite (Phase 2 limited to Phase-1 winners). These are judged multi-phase competitions, often with pitches or demos and team or US-entity rules set per listing. They're lumpy, one-off lotteries against funded teams, not a monthly stream. LOW.
+
+### 279. Desktop app stores (Microsoft Store, Flathub) — LOW
+- Microsoft Store: 250M+ monthly users; **free individual registration since 05-2025**; non-game apps may use their own commerce and keep 100 %. Since 06-2025 apps are discoverable from the Windows Search bar, with intent-aware search ranking and AI Hub badges. The 2026 Store Awards (12-16-2026) say "more than half" of winners are solo, open-source or small teams (e.g. Typing 365, LosslessCut). But Microsoft publishes **no developer revenue data**, its in-app ad SDK was retired years ago, and paid Windows utilities compete with free open-source tools. Same AI-app-factory flood risk as mobile stores (#app stores). No evidence a new AI-built utility earns real money there.
+- Flathub: paid apps and payments (via Stripe) **still not launched** (KDE blog, 11-2025: "not ready yet"). Nothing to earn.
+- LOW. A Store listing could serve as a free extra outlet for any desktop tool built for another route.
