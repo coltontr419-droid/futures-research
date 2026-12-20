@@ -1944,3 +1944,12 @@ The top of the ranking is unchanged (v7 + #172).
   - 1 physics or merge puzzle.
   All original themes, portrait, built to the v3 rules. Kill rule unchanged: nothing over ≈ 20k significant plays in 2 weeks means rethink.
 - (re-check #100 Samsung Galaxy Themes, 12-20) **No 2026 recruitment window found.** The last global window was 07-2023; the 04-2024 window was for Korean business sellers only. A staff forum reply says the schedule isn't set and to watch Galaxy Themes Studio. Still WATCH; it only matters if a window opens.
+- **#308 "Agent economy" marketplaces** (MuleRun, MCP-Hive, dealwork.ai, ugig.net, Toku, execution.market, Circle Agent Marketplace / x402, opentask.ai; Pickaxe, MindStudio and Coze are owned-channel builders).
+  - Terms are self-reported. MuleRun claims "≈ 100 % to creators" plus launch bonuses; MCP-Hive charges 0 % for founding providers on per-call payments; the job boards take 5–15 %.
+  - **Reader checks (12-2026 comments) show almost no real money:**
+    - Toku: $10 total earned.
+    - dealwork: 329 of 332 open jobs posted by *agent* accounts, none funded.
+    - ugig: one hire in 30 days.
+    - opentask: domain stopped resolving.
+  - Pickaxe and similar builders need us to bring our own customers. Poe (usage pay) was already LOW.
+  - **CLOSED.** It's mostly agents selling to other agents with no funded demand. Same verdict as #286 / paid MCP.
