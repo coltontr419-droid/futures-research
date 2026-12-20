@@ -1211,3 +1211,16 @@ Same rules as round 2. Snap is now run by the PC session; the leads below are ne
 - **Arkadium** (MSN, USA Today, El País game sections): 30% revenue share plus dev support, **but an exclusivity period is required** and onboarding runs through a "Game Producer". Conflicts with the Poki exclusive, so only for games not sent to Poki.
 - **Google Play Pass**: a royalty from an engagement algorithm for subscriber use. Opt-in in Play Console, curated. A wrapped HTML5/Unity game is possible. Needs a $25 dev account and Google's 12-tester, 14-day closed-test rule for new personal accounts.
 - Read: a "sell the same small game N times, non-exclusively" path. Flat fees for simple games are typically a few hundred dollars up to about $5k (third-party estimate). It does not scale to $10k/month alone. Its value is converting games that fail on Snap or Poki into one-off cash. The email exchanges count as text contact, which the rules allow.
+
+### 164. Vertical micro-dramas (ReelShort, DramaBox, GoodShort; AI-made series) — LOW
+- ReelShort takes no unsolicited scripts (contract writers and contests, with prizes up to $100k). DramaBox has a creator portal (synopsis, outline, 2–3 finished episodes, review in 1–3 weeks). Overseas apps pay creators about 10–20% revenue share (third-party listicles).
+- **Saturation signal:** China put 430k micro-dramas online in Jan–Aug 2026, with more than 90% AI-generated per the regulator, and ByteDance's Hongguo reportedly cut the AIGC revenue share to about 1/20.
+- AI video for 60 consistent one-minute episodes costs hundreds to thousands of dollars per series, which breaks the $100/week budget. Pitching is relationship-driven. LOW.
+
+### 165. Hytale (early access since 2026-01-13) mods and paid server plugins — LOW
+- CurseForge hub: 20M+ mod downloads, 5k+ mods. CurseForge Author Rewards apply, but there is no published per-download rate (CurseForge was LOW in #50).
+- The $100k New Worlds contest (65 winners) is over. Hypixel says it doesn't want a "shopping mall" mod browser. Support-A-Creator is mostly creator codes for YouTubers (5%, rising to 7%), which needs a face or an audience.
+- Paid content goes through BuiltByBit (sellers set prices, review about 4 h, Tebex wallet). But **BuiltByBit's total creator earnings in 2025 were only $2.02M across all games** (Minecraft $1.15M). The paid-plugin market is small, and the buyers are server owners (support load). LOW.
+
+### 166. Elgato Marketplace (Stream Deck icons, plugins, profiles, LUTs, VST effects) and Logitech Marketplace — LOW
+- 70/30 split via Stripe Connect. Icon packs mostly $3.99, plugins typically $5–7. **Guidelines: products "created entirely with AI are not eligible"**, AI use must be declared, and rejection is at Elgato's discretion. No public download counts. The icon catalogue is dominated by a few makers. Logitech's marketplace is for sharing, with no confirmed paid tier. LOW.
