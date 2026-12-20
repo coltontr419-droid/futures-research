@@ -1580,3 +1580,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 231. inZOI Canvas / ModKit (Krafton life sim) — CLOSED for now, WATCH
 - Canvas is a free content-sharing hub (likes-and-followers tiers, a non-monetary "seed" exchange); no paid marketplace yet. The only money was the 2025 Creator Code (10 % → 5 % of referred purchases), which needs an audience. Krafton is still deciding whether to open a full Editor (09-2026 interview). Interesting because inZOI embraces generative AI in-game, unlike EA and Bethesda. WATCH for any paid UGC marketplace in 2027.
+
+### 232. GTA VI "Creator Platform" (future UGC economy) — WATCH (not open)
+- Rockstar is staffing a Creator Platform division (FiveM, RedM, Cfx Marketplace, "creator monetization tools") and has talked with top Roblox and Fortnite creators (Digiday). Reports expect community-hosted servers and a Roblox-like UGC economy in GTA VI, but nothing is confirmed: no tools, no split, possibly PC-only and later than the console launch. If it opens, it would be the largest new UGC pool since UEFN, and early entrants win. WATCH via Rockstar Newswire and Cfx; the user's Roblox experience transfers.
