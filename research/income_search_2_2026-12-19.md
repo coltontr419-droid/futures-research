@@ -1493,3 +1493,7 @@ The top of the ranking is unchanged (v7 + #172).
 ### 208. CS2 Steam Workshop skins (Valve acceptance) — LOW (high-value lottery)
 - 12-2025 update: creators can choose a flat licence fee of **$35k per weapon finish, $6k per sticker or charm**, or the older revenue share (≈ 25 % on direct sales, 2023 figure). Valve now posts themed "Call to Arms" briefs (spies, Arabian myth, etc.). CS2 earned Valve > $1B last year.
 - Odds: < 1 % of submissions are accepted; each case or Armory drop takes about 15–20 items from thousands of polished entries by veteran texture artists. No published AI policy, but community and Valve scrutiny is intense. It needs real CS2 texture craft (Workshop Workbench / Substance on the Windows PC). A few accepts a year would be big money, but the chance per entry is tiny and the outcome is binary. Fails trend-in-1–2-weeks; a weekend lottery at most.
+
+### 209. WeChat / Douyin mini-games (China) — CLOSED for a US individual
+- Huge market (install-free games are ≈ 1/6 of China's game market in 2026). Incentives: 40 % of monthly GMV back as incentive (capped at ¥4M per title), and no platform share on a new game's first ¥10M (2026 policy).
+- Blocked: publishing needs a mainland business entity, an ICP filing, a software copyright registration, and a state game licence (ISBN/版号) for IAP; ad-only games still need filings. Not open to a foreign solo developer without a Chinese partner (people-facing). Other per-play programmes in the scan (UEFN, Reddit, Telegram Stars) are already covered.
