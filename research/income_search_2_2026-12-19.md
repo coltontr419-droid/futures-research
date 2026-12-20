@@ -2236,3 +2236,11 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - Monthly pool of about **$31–41k across about 13 teams and individuals** (winners page: Aug $31k, Sep $40.5k, Oct $40.75k 2026). A guaranteed $20k "best of month" plus tiered awards of $250–10k. $2.2M paid since 2023. Submit by Google form at month end (text only).
 - Rewarded work: ink detection and surface methods evaluated on real data, virtual-unwrapping tools, VC3D bug fixes with before/after evidence, docs and tutorials. **They "favor submissions that actually get used"** (community signals) and discourage standalone analytics tools.
 - Laptop fit is weak: the real data is huge OME-Zarr volumes, the serious methods need GPUs, VC3D is a C++/Qt desktop app, and we'd be competing with experienced ML teams. Claude Code could do small tooling fixes ($250–1k tier), but that's a few hundred dollars a month at best. LOW-MEDIUM lottery, not a stream.
+
+### 339. More B2B app marketplaces not yet screened (Zoho Marketplace and ManageEngine, Bitrix24 Market, Microsoft AppSource Excel/Office add-ins, Freshworks, Pipedrive, Xero, QuickBooks, Clio) — LOW
+- Laptop fit is good (web and JS add-ins, Claude Code), but none shows the pool-plus-young-toolchain shape.
+  - **Zoho:** paid extensions have a 10-day trial; the revenue split isn't published (a forum question went unanswered). ManageEngine launched a partner marketplace for extensions and AI agents in 2026, partner-led.
+  - **Bitrix24:** publishing needs **partner status**. Paid subscriptions go through the Market; the split isn't public. Bitrix cut Market-app limits on its cheaper plans from 11-30-2026, so demand is shrinking.
+  - **AppSource Office add-ins:** no store billing (sell through your own Stripe), and Microsoft removes an add-in if its server goes down. The only indie data point is an AI Excel helper at **$133 MRR** (TrustMRR).
+  - **Xero, QuickBooks, Clio, Procore:** certification and partner tiers.
+- Same verdict as #53/#54/#194: the median new app earns nothing, and a 1–2 week trend isn't possible. LOW.
