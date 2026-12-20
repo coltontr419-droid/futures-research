@@ -1534,3 +1534,8 @@ The top of the ranking is unchanged (v7 + #172).
 ### 218. Art licensing to coloring and jigsaw apps / licensing agencies — LOW
 - No open royalty programme found for the big coloring or puzzle apps (Happy Color, Magic Jigsaw). Tanggle.io takes artist submissions for credit plus tips only. Agencies such as GoodWay pay advances and royalties via manufacturers, but they're people-facing deals. And purely AI images aren't copyrightable in the US, which undercuts any exclusive licence a buyer would pay for.
 - Cross-cutting signal (Fortune, 08-20-2026, "AI product fatigue"): buyers on online marketplaces are pulling back from AI-made goods. This matches the CGTrader $1-in-$90 data (#217) and confirms the rule: AI-made *goods* sell poorly; AI-built *experiences that earn per engagement* (lenses, games) are where pools still pay.
+
+### 219. Small engagement-paid UGC platforms: HypeHype, Hytopia, TRMNL — LOW (pools too small)
+- **HypeHype** (mobile UGC games): playtime pay ≈ $0.30–0.40 per hour played (pages conflict, capped at 3 h per player per game), a return-session multiplier since 10-2024, 100 % of net IAP during early access, one cash-out a month. But **only $130k paid to creators in total**, and the top game ("Easy Obby") makes ≈ $3k/mo (company claims). The whole pool is smaller than one good Snap month.
+- **Hytopia** (voxel UGC, post-Minecraft pivot): a $250k creator fund (up to $25k per studio, milestone-based), a 75/25 split and 5 % resale royalties; 143k users in 7 months. Grant-like and small.
+- **TRMNL** (e-ink display plugins): monthly creator fund, **$6,670 total in 11-2026** (70 % to plugin authors; ≥ 50 installs plus forks to qualify). Tiny but real, with a 1-month signal. Not a $3.3k stream.
