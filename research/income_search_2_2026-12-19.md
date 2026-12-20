@@ -1277,3 +1277,8 @@ Same rules as round 2. Snap is now run by the PC session; the leads below are ne
   - Sora, Krea, Higgsfield, vibe-coding platforms, sheet music, CurseForge Sims 4, Stumble Guys Workshop (sunset), Decentraland.
   - ML prize competitions, AI companion apps, AnkiHub.
 - **Pattern so far:** the money sits where (a) a platform pays out of an engagement pool or a marketplace with built-in buyers, and (b) an agent toolchain arrived recently (Snap CLI 11-2026, UEFN MCP 08-2026). Candidates to watch for the same pattern: Devvit 2027, Highrise, and any platform that ships an official MCP or CLI next.
+
+### 170. Agent-toolchain check (the "pattern" from v7) — notes, one item useful for #1
+- **For the PC session: Lens Studio 5.15+ ships a built-in MCP server (localhost:50050/mcp, one per open Lens Studio window).** Snap documents setting it up with Claude Code, Cursor and VS Code. A "Lens Studio" plugin is also listed in the Claude plugin marketplace (claude.com/marketplace/plugins/lens-studio). That lets the agent drive full Lens Studio on the PC, beyond what the Easy Lens CLI templates allow: custom 3D, scripting, World Lenses and AI Clips. It is the quality upgrade for lenses the CLI can't make.
+- **Reddit Devvit has an official MCP** (`npx -y @devvit/mcp`, about 422 weekly downloads, so little uptake). Ready if the 2027 fund appears.
+- **No agent tooling found** for TikTok Effect House (and AI effects aren't eligible anyway), Instagram (Meta Spark is dead), Highrise Studio or Horizon Worlds.
