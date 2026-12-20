@@ -1530,3 +1530,7 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 217. 3D model marketplaces (CGTrader, TurboSquid, Sketchfab) with AI-generated models — CLOSED
 - CGTrader's 2026 report (06-2025 → 05-2026): **1 in 6 uploaded models is AI-generated, but AI models earn $1 of every $90** in revenue; only 5 % of buyers who tried an AI model found it worked well. CGTrader now sells its own AI generator inside subscriptions, competing with sellers. TurboSquid bans AI-made models outright; Cubebrush banned them in 05-2025. Clear evidence that buyers reject AI 3D assets. Closed.
+
+### 218. Art licensing to coloring and jigsaw apps / licensing agencies — LOW
+- No open royalty programme found for the big coloring or puzzle apps (Happy Color, Magic Jigsaw). Tanggle.io takes artist submissions for credit plus tips only. Agencies such as GoodWay pay advances and royalties via manufacturers, but they're people-facing deals. And purely AI images aren't copyrightable in the US, which undercuts any exclusive licence a buyer would pay for.
+- Cross-cutting signal (Fortune, 08-20-2026, "AI product fatigue"): buyers on online marketplaces are pulling back from AI-made goods. This matches the CGTrader $1-in-$90 data (#217) and confirms the rule: AI-made *goods* sell poorly; AI-built *experiences that earn per engagement* (lenses, games) are where pools still pay.
