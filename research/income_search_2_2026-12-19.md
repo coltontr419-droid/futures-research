@@ -1850,3 +1850,7 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 290. Amazon Kids+ / Fire tablet apps — CLOSED
 - No developer engagement pool for Kids+ found (it's a family subscription; Amazon curates content partners). Appstore Small Business Accelerator: 80/20 under $1M. But the Amazon Appstore closed on non-Fire Android in 08-2025, so the audience is Fire devices only. Kids apps add COPPA work and curation. Closed.
+
+### 291. Spatial.io (Unity-based 3D worlds) — CLOSED
+- Spatial **ended its Free/Pro creator tiers and 3D-world hosting on 07-27-2026** and kept only enterprise customers. Creators were pointed to VIVERSE.
+- (#168 VIVERSE add-on) Besides the Partner Program (per-player pay), VIVERSE offers one-time purchases and channel subscriptions at **90/10 for the first year, then 80/20** (announced 12-2025, updated 02-2026; beta enrolment "closed, but reach out"). Ad share, IAP and tipping were promised for 2026. It's still a syndication outlet, not a stream.
