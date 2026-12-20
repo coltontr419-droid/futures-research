@@ -1617,3 +1617,11 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 238. Crowdfunding AI-made products (Kickstarter, Indiegogo) — CLOSED
 - Kickstarter requires "original, human-led creative work"; projects where AI output is most of the work are not allowed, AI use must be disclosed, and AI renders can't stand in for prototypes. Backer backlash is strong (an AI-art project was suspended; Terraforming Mars Automa was attacked over AI art). Campaigns also mean backer updates, fulfilment and often paid ads. Closed.
+
+### 239. Meta Quest: Horizon Store + Horizon+ subscription catalogs — LOW (hardware and 6–12-month gate)
+- The store is real: 100+ titles grossed $1M+ in 2025, and IAP overtook premium sales in Jan–Sep 2026. **Horizon+**: 1M+ subscribers and **≈ $20M paid to participating developers in 2025**; 80 % of participants earn more from it than from the store. The Indie Catalog shares subscription revenue by game performance.
+- Gate (guide 03-02-2026): a paid app **published 6+ months** (Indie) or 12+ months, **≥ 4 stars with 10+ reviews**, $50–15k/mo average base sales, 50+ MAU, an application with a possible intro call, and a 3-month commitment. So the subscriber pool only opens to a game that already sold for half a year.
+- Against: needs a Quest headset (≈ $300, about 3 weeks of budget) and Unity VR builds with real comfort/performance QA; VR is slower for AI to iterate on than web. No 1–2-week trend; the pool arrives after 6+ months. Polyarc's closure shows how hard the market is. LOW.
+
+### 240. Nintendo Switch / Switch 2 eShop — CLOSED for us
+- Dev-kit access is gated (≈ 5 % of indies had Switch 2 kits about 4 months after launch, per Cowcat), approval is cautious, and **new eShop rules from 01-06-2027 delist copycats, asset flips and low-effort games and can ban publishers**. Not open to an AI-built pipeline.
