@@ -2436,3 +2436,7 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - (#350 add, K-lytics via Author Media / PublishDrive, 2026) **Cozy fantasy has the best sales-to-competition ratio, 23.1** (nearly double the next niche), and fantasy overall has the strongest average sales rank K-lytics has recorded. Cozy fantasy and LitRPG are the 2026 "hottest" niches. Christmas romance earns ≈ 84 % of royalties from KU.
   - **Flood warning:** K-lytics estimates **62 % of new paranormal-romance titles in 09-2026 were "likely junk AI books"**.
   - **For a KDP test:** cozy fantasy or LitRPG series, not paranormal romance. KDP stays MEDIUM (unchanged).
+
+### 361. Library lending pools (Hoopla pay-per-borrow, OverDrive/Libby, cloudLibrary via aggregators) — LOW for AI books
+- Hoopla pays per checkout and takes self-published books through aggregators. After the 404 Media investigation (02-2025) it **removed thousands of AI books and summary titles** and revised its collection policy. A 2026 Hoopla document reports **about 300 titles blocked every day** on quality grounds, flagged from AI-typical traits plus self-disclosure. Librarians' collection policies increasingly exclude AI books.
+- An AI catalogue would be filtered out of the channel. At best this is an add-on to #6 for human-edited books. LOW.
