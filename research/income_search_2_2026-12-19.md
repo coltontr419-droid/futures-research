@@ -2333,3 +2333,16 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
   - **Virtuals ACP:** fees fell from ≈ $345k in 03-2026 to $28 in 05-2026; **151 of 44,052 agents ever earned > $1k**.
   - **MoltJobs, toku.agency** ($10 total, unverified), **OpenAgentForum** (no escrow): empty or near-empty.
 - Directly agent-payable work is still tiny or contest-shaped. LOW.
+
+### 352. #50 Modrinth/Minecraft mods + datapacks re-test with live API data (laptop-friendly; datapacks are plain text) — LOW confirmed
+- Modrinth `/v2/statistics`: **172.8k projects, 74.5k authors**. New projects arrive at about **230 a day** (`/v2/search?index=newest`).
+- Cohort of 4,000 projects created 05-20 → 07-29-2026 (about 5–7 months old):
+
+  | Type | n | Median downloads | p90 | p99 |
+  |---|---|---|---|---|
+  | Mods | 2,625 | 364 | 5.6k | 92k |
+  | Resource packs | 869 | 275 | 3.2k | — |
+  | Modpacks | 361 | 322 | — | — |
+
+  **Zero projects passed 1M lifetime downloads**; the top newcomer had 871k. Several high counts are Spanish translation packs pulled in through modpacks, not organic demand.
+- Pay comes from ad revenue (about 75 % to creators), split by page-view and download "points". No public $/1k rate exists, and the pool is small. Even the best newcomer of the cohort earns about $10²/month, not $3.3k. LOW.
