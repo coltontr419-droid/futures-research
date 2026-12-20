@@ -2202,3 +2202,8 @@ Each concept lists: title, hook (cover and title line), core loop, guaranteed fi
   - HTML5 playtime or subscription pools: none exist outside Snap, Astrocade, VIVERSE and Fortnite/Roblox.
   - Asian OEM and lock-screen game distribution (Gamezop, Glance, Xiaomi/OPPO/vivo): already covered.
   - Streaming (Kick, Twitch, Rumble): already covered.
+- (#168 VIVERSE update, 12-20) **There's an agent route: VIVERSE's own guide shows using MCP to turn PlayCanvas scenes into interactive VIVERSE Worlds**, with AI writing the scene code (tutorial; date not given). So VIVERSE now fits the "toolchain" half of the pattern too.
+  - Pay is unchanged: about **$2 per 1k unique players** (30-s sessions; repeat plays $0.001, at most 10 per player per month); $50 minimum; by application, 18+, listed countries. An in-Studio RPM dashboard was added in 04-2026.
+  - **Audience size is still unpublished.** That gap is why VIVERSE stays an add-on, not a stream.
+  - Our use: when we ship HTML5 builds (Snap Web Lens games, Astrocade-style games that aren't on Astrocade, Poki rejects), publish them to VIVERSE as well. Non-exclusive.
+  - VIVERSE also refuses AI training on creator content (finalboss.io), which is minor.
