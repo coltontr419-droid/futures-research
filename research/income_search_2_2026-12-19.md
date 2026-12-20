@@ -2305,3 +2305,8 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - Prices: ProbateFeed charges **$49/county/mo** for "filed yesterday" probate leads matched to property. Others: USLeadList at $1.30–1.80 per lead (Harris County ≈ $1–1.4k/mo), $99–299/county (older), and one $599/county quote.
 - The niche is **already full of AI-run vendors doing exactly this**: pocketleads.ai, acquiredeeds, estatelark, ProbateFeed, listcentral and usleadlist, all with SEO comparison pages. Price is compressing toward $49 per county.
 - County court sites differ in access and terms; many need paid portal accounts or in-person requests. Buyers expect accuracy and support, and the use (mailing grieving families) carries reputational risk. Distribution would be SEO plus cold email, both crowded. LOW.
+
+### 349. #14 Devpost re-test with live API data (laptop-doable, AI builds the entries) — stays LOW
+- Devpost `/api/hackathons?status[]=ended`, last ≈ 6 weeks (pages 1–8, 72 hackathons): **10 open, online, cash hackathons ≥ $3k**, with **$495.5k** in total pools (≈ $350k/month) and **≈ 114k registrations** (PayPal AI 35.8k, Nebius×NVIDIA 29.8k, Kiroween 23.4k, QNX 5.4k …).
+- The project galleries sit behind Cloudflare, so submission counts were not read. At the usual ≈ 8–12 % registrant-to-submission rate that's ≈ 9–14k entries, **≈ $35–55 expected prize per entry** on average. Each entry needs a working build, a public repo and a demo video, and judges increasingly see AI-built entries.
+- $3.3k/month would take a skill edge several times the average across 15+ judged entries a month, with lumpy timing. LOW confirmed with data.
