@@ -2310,3 +2310,13 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - Devpost `/api/hackathons?status[]=ended`, last ≈ 6 weeks (pages 1–8, 72 hackathons): **10 open, online, cash hackathons ≥ $3k**, with **$495.5k** in total pools (≈ $350k/month) and **≈ 114k registrations** (PayPal AI 35.8k, Nebius×NVIDIA 29.8k, Kiroween 23.4k, QNX 5.4k …).
 - The project galleries sit behind Cloudflare, so submission counts were not read. At the usual ≈ 8–12 % registrant-to-submission rate that's ≈ 9–14k entries, **≈ $35–55 expected prize per entry** on average. Each entry needs a working build, a public repo and a demo video, and judges increasingly see AI-built entries.
 - $3.3k/month would take a skill edge several times the average across 15+ judged entries a month, with lumpy timing. LOW confirmed with data.
+
+### 350. KDP base rates from the Written Word Media 2026 survey (1,908 authors; 754 business-focused) — #6/#24 stays MEDIUM
+- **Business-focused authors:** income is bimodal, clustering at about $70/mo and about $5k/mo. 50 % earn $500+, **> 25 % earn $4k+**, and 16.7 % earn $10k+.
+- **Catalogue size is the main driver** (about 4× more than genre). Newer authors (first 5 years) with **20+ books: 74 % earn $500+/mo**; with 10–19 books: about 50 %. Only about 1 in 10 newer authors reaches 20 books.
+- **The all-Kindle+ median fell from $1,000 to $500/mo** (2025 → 2026). Mixed exclusive and wide catalogues earn more, with medians of $1,000–1,300 and 25–30 books.
+- **Against us:**
+  - Without an email list the median is $25/mo; with one it is $1,000. Lists come from reader magnets and backmatter, which we can do (text only).
+  - **$100k+ authors spend a median of $4,000/mo on marketing** (mainly ads and promo sites), and paid ads are excluded for us.
+  - AI-heavy titles earn about half of what human titles earn per title (#344).
+- **Translated to our case:** under the 2-per-week cap, 20 ebooks takes about 10 weeks. The odds of $500+/mo are then decent, but $3.3k/mo is a top-quarter outcome that usually comes with ad spend and years of list building. A 1–2 week *trend* (first sales, KENP) is visible, but the $3.3k level is months out. **MEDIUM, not MEDIUM-HIGH.** Still the best fully-laptop item measured so far.
