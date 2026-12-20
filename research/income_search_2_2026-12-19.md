@@ -1543,3 +1543,6 @@ The top of the ranking is unchanged (v7 + #172).
 ### 220. Rumble (ad share + Premium watch-time pool) — LOW
 - From 11-01-2026 Rumble pays **up to 90 % of eligible video ad revenue** (bar: 10 videos uploaded through Rumble Studio in 30 days), plus a Partner pool split by Premium-subscriber watch time (terms 10-29-2026; uncapped is not guaranteed; $50 cash-out). No AI-content rule found.
 - Against: small, skewed audience (company revenue ≈ $95M/yr; discovery is dominated by political and live commentary), low CPMs, and no pool size published. Faceless AI videos have no discovery edge there, and the same "inauthentic content" risk applies as on YouTube. Dailymotion: no 2026 data found.
+
+### 221. Yahoo Creators (articles/videos syndicated on Yahoo News) — LOW
+- A 50/50 ad share plus 80/20 affiliate; no exclusivity or quota. But it's an application for "established writers" with an existing audience or brand (the launch cohort was invited influencers), there's no AI-content clause found, and news-style articles are where Yahoo's partner editors police quality. A gated programme for people with a following; an AI pen-name account is unlikely to be accepted. Worth a 5-minute application only if the user wants a lottery ticket. LOW.
