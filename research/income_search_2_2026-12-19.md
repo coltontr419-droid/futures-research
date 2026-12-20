@@ -1644,3 +1644,7 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 246. Upwork Project Catalog (fixed-price productized services) — LOW (Fiverr twin, #16)
 - Fixed-scope listings that clients buy without proposals ($250 logo, $900 SEO audit examples). Catalog moderation reportedly flags AI-generated imagery and stock-looking thumbnails (UpHunt 2026, unverified). Same new-seller ramp, per-order oversight and shrinking-market issues as Fiverr (#16: Fiverr revenue −10 % in Q2-2026). DesignCrowd and 99designs ban or restrict AI entries (#-earlier). Not a distinct edge over #16.
+
+### 247. VoiceMap audio walking tours — LOW
+- Publishers earn 50 % royalties (65 % on the higher tier; **80 % for three months on themed or priority-destination tours published by 03-31-2027**); the publisher keeps all rights; tours stay live 36+ months. AI script, voiceover or translation is allowed **with an "AI" label** (VoiceMap markets itself as "curiously human" with Stephen Fry and Dan Snow, so labelled tours are likely de-ranked).
+- Against: tours are GPS-timed routes, so quality needs walking the route; buyers are tourists paying ≈ $5–10; the whole marketplace is small (top tours sell hundreds a year). Tiny pool and slow; a labelled AI tour starts at a disadvantage. LOW.
