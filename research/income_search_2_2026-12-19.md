@@ -2392,3 +2392,7 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - **Claude Marketplace** (enterprise 03-2026; public 09-23-2026 with 2,000+ connectors and plugins): a B2B channel for partners selling into companies with Anthropic spend commitments. No individual revenue share for plugins or skills was found. LOW (same as #193/#270).
 - **Decentralised-social video apps** (Skylight, Loops, Upscrolled; Bluesky and Nostr zaps): no creator fund or pay programme found. LOW.
 - **Facebook Creator Fast Track** (03-2026): up to $3k/mo for creators who already have TikTok or YouTube audiences, and it needs a following we don't have. LOW.
+- **Japanese web-novel pools** (Kakuyomu Loyalty Program, Alphapolis incentive points), per koubo.jp's AI-rules comparison (07-2026):
+  - **Kakuyomu** allows AI text with three tags (≥ 50 % AI, < 50 % AI, assistive) and says tagging "won't count against you". It did warn (11-2025) against posting at an "excessive frequency", which is aimed at AI floods.
+  - **Alphapolis** allows AI posts (tagging recommended) but bars them from all contests and publication applications, and limits the HOT ranking to 1 work per account.
+  - Pay is ad/PV-based and small per view, needs native-quality Japanese, and payouts most likely need a Japanese bank account. LOW.
