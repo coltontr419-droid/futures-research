@@ -2011,3 +2011,13 @@ The top of the ranking is unchanged (v7 + #172).
   - Reaching $3.3k means ≈ 40–150 paying venues. Venues are won by sales outreach (cold email or calls to bar managers, #303 issues) and supplier partnerships (pub-group hubs).
   - Fact errors are reputation-critical. The market is mature and crowded, with software tiers undercutting.
   - **LOW** (sales-led, not a pool).
+
+### Running note #4 (12-20, after #306–320 + re-checks)
+- 15 more screens, **none MEDIUM**.
+  - Closed or LOW: Everskies, alt short-video apps, Insight Timer (bans AI voices), Cuttle (needs real photos of cut items), Reinbow, PosterMyWall, 8th Wall, icon marketplaces, model-hosting sites, TapTap Maker, Eggy Party US (referral-only), pub-quiz packs, agent marketplaces.
+- **Pattern confirmed again.**
+  - Platforms that once paid for small digital goods are now (a) banning AI (Insight Timer, Pond5/Envato, Noun Project uploads) or (b) running their own AI generators (Noun Studio, IconScout, Freepik, Creative Fabrica).
+  - Social feeds de-rank AI realism (Instagram from 12-02, YouTube 2027 thresholds).
+  - AI-native game feeds flood fast (TapTap: 80 % of new games AI-made). So Astrocade's pay window is real but time-limited; start early if the user approves.
+- New Astrocade intel: ranking is driven by median playtime; new games get a random-slice test and are delisted if they fail in their first 1–2 days. Hot genres are auto-battle, survival waves, tycoon/idle and runners. The MCP supports pull/edit/push.
+- **Ranking v10 unchanged.**
