@@ -1955,3 +1955,7 @@ The top of the ranking is unchanged (v7 + #172).
   - **CLOSED.** It's mostly agents selling to other agents with no funded demand. Same verdict as #286 / paid MCP.
 - (#6 add-on, not a new avenue) Other read-time subscription pools reached via Draft2Digital or direct: **Kobo Plus** (pays by read time), **Everand/Scribd**, and Storytel, BookBeat and Nextory (Nordic, mostly audio). They pay small amounts per title. They only matter if KDP goes wide, and going wide means giving up Kindle+/KU exclusivity. This is not a distinct source.
 - (re-check #283, 12-20) The Earn page still says $0.10 / 1k significant plays × **current 4× bonus**, with qualification at 100k significant plays. Unchanged.
+- **#309 JioGames Developer Program** (India; HTML5 for KaiOS, Android and Jio set-top boxes; submit at publish.jiogames.com).
+  - Terms: 70 % of IAP (Unity UDP page), with possible extra royalties for "India-relevant" games. Ad terms conflict: one page says outside ad networks get you rejected, the developer site says you earn from network ads. No 2026 terms published.
+  - Very low ARPU market, and a Poki-style outlet rather than a distinct pool.
+  - **LOW (add-on to #3 at most).**
