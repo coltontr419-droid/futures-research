@@ -1842,3 +1842,8 @@ The top of the ranking is unchanged (v7 + #172).
 - Tech bar: GameSnacks SDK required (no direct ad APIs, no localStorage, no external calls), 9:16 portrait, < 5–15 MiB first load, 30 fps on a Qualcomm-215 / 2 GB phone, an ad break about once a minute. These fit the same lightweight HTML5 builds as #1/#3/#283.
 - Concerns: release notes go silent after 04-2025 (no 2026 entries), there are no traffic numbers, and the 40 % share is low. Access looks self-serve (an AdSense account accepts the agreement), but the 2023 entries mention early access only for directly working partners, so it's unconfirmed.
 - **Use:** a free, non-exclusive extra outlet for every non-Poki-exclusive HTML5 game (like VIVERSE and GameDistribution, #168). Check Poki exclusivity (Google Play Games on Android may count as an "app store", which Poki leaves to us). Not a stream on its own.
+
+### Round 4 running note #2 (12-20 afternoon)
+- **Headline: #283 Astrocade → MEDIUM** (per-play cash for US creators + an official Claude Code MCP, launched 10-12-2026). Ranking v9 puts it #2 behind Snap.
+- Also new: #285 game-feed WATCH (Minit Games closed beta, Sekai with no pay yet); #289 GameSnacks as a 40 % ad-share outlet; the Etsy AI-pattern/instructions ban (10-22-2026) hurts the Etsy digital routes.
+- Closed this stretch: Quora/HubPages/Hive, overlays, craft patterns, CMS stores, Vidu/Kling, federal prizes, Live365, cTrader, Wattpad/Inkitt, Suno/Udio feeds, vibe-coding marketplaces, Episode/Chapters, Dashtoon.
