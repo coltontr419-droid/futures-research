@@ -2130,3 +2130,39 @@ The top of the ranking is unchanged (v7 + #172).
 - **Storychat:** the only income is a 30% referral share of a referred user's payments for 12 months, and it goes to whoever shared the link. That's an affiliate model that needs our own audience. CLOSED.
 - **Wibu:** marketing claims "up to 70%" of chats, calls and games. It is a companion app tied to the creator's own persona, so it is the Fanvue-type route (voice calls conflict with the no-voice rule). LOW.
 - Character.AI: still no creator revenue share (third-party check, 11-2026). Poe: unchanged (#55).
+
+### Astrocade week-1 concept sheet (prepared 12-20 so it can start the same day the user OKs it; all original IP, portrait, v3 rules)
+Each concept lists: title, hook (cover and title line), core loop, guaranteed first win (first 10 s), 30-s retention hook, sawtooth plan.
+1. **"Lantern Keeper"** (survival waves).
+   - Hook: "Keep the light alive until dawn."
+   - Core loop: drag the lantern; moths swarm in from the dark, and anything inside the light circle burns.
+   - First win: wave 1 is 5 slow moths, cleared in about 6 s, and gives a 3-card upgrade pick (wider light, chain sparks, orbiting fireflies).
+   - 30-s hook: the first "weird" upgrade (moths that die split into friendly fireflies), plus the dawn timer.
+   - Sawtooth: every 4th wave is a calm "refuel" wave. A boss on night 3.
+2. **"Pocket Legion"** (auto-battle, the fastest-growing genre).
+   - Hook: "Merge tiny soldiers. Watch them fight."
+   - Core loop: buy and merge units on a 3×4 grid; battles run on their own (10–15 s each); between fights there's a shop of 3.
+   - First win: battle 1 is against 2 straw dummies.
+   - 30-s hook: the first 3-merge evolves a unit visibly (a size and colour jump) and unlocks a synergy banner.
+   - Sawtooth: elite fights every 5 rounds, then an easy round.
+3. **"Snack Stand Tycoon"** (tycoon/idle; original theme, not grill-themed).
+   - Hook: "From one cart to a food court."
+   - Core loop: tap to serve customers; coins buy auto-servers and new stalls; offline-style catch-up is skipped because sessions are short.
+   - First win: the first customer pays 10× and buys the first upgrade within 5 s.
+   - 30-s hook: the second stall unlocks with a visual expansion and a queue rush event.
+   - Pacing: a new stall about every 45–60 s for the first 5 minutes.
+4. **"Stack the Sky"** (one-thumb arcade).
+   - Hook: "How high can you build?"
+   - Core loop: tap to drop swinging blocks; overhang is sliced off; a perfect drop grows the block back.
+   - First win: the first 3 drops auto-align (assist) and award "PERFECT ×3".
+   - 30-s hook: biome changes at heights 10, 25 and 50 (clouds, then birds, then space), plus a ghost of your best height.
+   - Sawtooth: wind gusts, then calm stretches.
+5. **"Slime Merge Lab"** (physics merge puzzle).
+   - Hook: "Drop. Merge. Make a giant slime."
+   - Core loop: drop slimes into a jar; two of the same size merge into the next tier; overflow ends the run.
+   - First win: the first two drops are pre-chosen to merge at once into a reaction with a giggle animation.
+   - 30-s hook: tier 5 reveals a new "species" card (collection meter).
+   - Note: the generic merge mechanic is fine, but the theme and art must not copy any named game.
+- **Per game:** a cover with one big readable subject and a high-contrast background; a 2–4 word title; first input within 2 s of load; no menus; sound effects only (no licensed music); assets small (procedural shapes and particles) to meet the 10-s / 3 Mbps load rule.
+- **Daily loop (Claude Code via MCP):** day 1 ship #1–2, day 2 #3–4, day 3 #5. On days 4–7 read each game's Play-Duration graph and fix the biggest 0–10 s drop-off (often load time or an unclear first input). Remix the best one into 2 variants (new theme, same loop).
+- **Kill or keep (unchanged):** a game is a keeper if its median is over 60 s and it is still in the feed after the first 1–2 days. Rethink the approach if nothing passes about 20k significant plays in 2 weeks.
