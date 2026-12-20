@@ -1785,3 +1785,7 @@ The top of the ranking is unchanged (v7 + #172).
 ### 281. Trading-tool stores (cTrader Store; TradingView invite-only scripts; NinjaTrader Ecosystem) — LOW (same bucket as MQL5 #?/line 143)
 - cTrader Store: ≈ 2,000 active products, 300 active sellers and **≈ 500 downloads a day across the whole store** (homepage, undated). Sellers keep 70 % (MQL5 takes 20 %). Subscriptions were added 05-2026, and the store was put inside ChatGPT (12-2026, Finance Magnates). The only earnings story contradicts itself ("$10k+" headline vs "$300+" in the text).
 - Buyers pay for bots that make money; with no real edge (our futures research found none), a seller relies on hype listings and gets reviews and refunds. TradingView has no in-platform payments, so invite-only scripts need outside marketing. LOW.
+
+### 282. Wattpad / Inkitt-Galatea serial fiction — CLOSED
+- Wattpad dropped Paid Stories in 10-2023 for invite-only "Originals" (freemium). There's no open pay for writers.
+- Inkitt picks stories by reader-tracking for its paid Galatea app, but it has **pivoted to writing its own AI romances** (co-written with Claude/ChatGPT; LADN report, ≈ 33M readers claimed). A former editor says Galatea editing work "completely dried up". The platform itself is the AI factory, so outside AI writers are its competitors, not its suppliers. Closed.
