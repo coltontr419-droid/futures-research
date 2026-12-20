@@ -1768,3 +1768,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 277. AI-video tool creator programmes (Vidu Earn/CPP, Kling, Hailuo) — LOW
 - Vidu Earn: Rookie, Showcase and CPP tiers by application (an impact.com form). Rewards are "cash and credits" for social-media posting, events, "creative missions" and award-winning work, with **no rates or payout basis published**. It's essentially an influencer/affiliate programme that needs your own social audience. No creator payout programme found for Kling or Hailuo. LOW.
+
+### 278. Federal prize challenges (challenge.gov: DARPA, HHS/ACL, DHS) — LOW
+- Open examples: DARPA Documentation & Decision Support Sprint ($1M total, 09-15-2026 → 03-01-2027), ACL Caregiver AI Prize ($2.5M, 2026–2029, phased), ONC EHIgnite (Phase 2 limited to Phase-1 winners). These are judged multi-phase competitions, often with pitches or demos and team or US-entity rules set per listing. They're lumpy, one-off lotteries against funded teams, not a monthly stream. LOW.
