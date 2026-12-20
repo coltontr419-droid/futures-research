@@ -1614,3 +1614,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 237. Benchmark-question and "stump the AI" bounties — LOW (sporadic lotteries)
 - No open pay-per-accepted-question programme in 2026 (Humanity's Last Exam-style calls have ended). What exists: Stormrae's King Arthur challenge (03-2026: 64.5k prompts, 5 winners shared $28k in SOL, closed); Codesota research bounties ($280 total across 42 tasks; raw AI output rejected); Kaggle "Build a Benchmark" ($2.5k pool, closed 10-2026); ARC Prize 2026 ($2M, scored, results 12-04). Red-teaming was already screened as #74. One-off, expertise-bound, and the opposite of AI automation (AI-solvable entries fail by design).
+
+### 238. Crowdfunding AI-made products (Kickstarter, Indiegogo) — CLOSED
+- Kickstarter requires "original, human-led creative work"; projects where AI output is most of the work are not allowed, AI use must be disclosed, and AI renders can't stand in for prototypes. Backer backlash is strong (an AI-art project was suspended; Terraforming Mars Automa was attacked over AI art). Campaigns also mean backer updates, fulfilment and often paid ads. Closed.
