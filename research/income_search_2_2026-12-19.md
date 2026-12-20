@@ -1608,3 +1608,4 @@ The top of the ranking is unchanged (v7 + #172).
 - **New distinct LOW-MEDIUMs from round 3b:** Sims 4 Marketplace (#229, 3D-craft-bound, anti-AI community); Second Life Marketplace (#185, 3D craft). Both need human 3D work, so they don't fit "AI-automated".
 - **New WATCH items:** GTA VI Creator Platform (#232), inZOI paid UGC (#231), smart-glasses stores (#206), ChatGPT Apps monetisation (#195), paid MCP (#63), Reddit 2027 fund.
 - **Lesson from round 3b (#217, #218, Fortune 08-2026):** AI-made *goods* (3D, art, templates, patterns, prompts) are flooded and buyers reject them. Money that still pays AI-built work is engagement or subscriber pools on young platforms with real users, which is exactly #1.
+- (#29 note) UEFN: Sponsored Row revenue goes **100 % into the engagement pool through the end of 2026** (Epic docs), falling to 50 % later. A Q4-2026 boost to the pool, but it ends 12-31. #29 stays LOW-MEDIUM.
