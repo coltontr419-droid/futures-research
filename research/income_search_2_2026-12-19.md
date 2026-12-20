@@ -2195,3 +2195,10 @@ Each concept lists: title, hook (cover and title line), core loop, guaranteed fi
   - **Toolchain:** the MSW Maker editor (Design Mode is drag-and-drop; Pro Mode is Lua). There's no documented external file, CLI or API route. **New: "HWICK", an AI creation tool with "HWICK MCP" for external AI tools**, piloted 12-11-2026 with a **global launch planned for 04-2027**, alongside 3D creation (PC, web and mobile). Generative-AI 3D models are accepted as assets. No AI-content ban found; the compliance terms weren't read.
   - Verdict: **WATCH for 04-2027.** If HWICK MCP lets Claude Code write worlds *and* the global Creator Revenue Program pays US creators, this fits the "young pool + agent toolchain" pattern (like Snap and Astrocade). Today it's GUI plus Lua with unknown global pay. LOW-for-now.
 - **EdenSpark** (Gaijin, announced 10-2025; AI-assisted, open source, console publishing route; 1.0 planned for summer 2026): **no in-ecosystem monetization terms**; creators keep full ownership and self-publish. The only money is **monthly game jams ($5k per jam; $250k a year in total)**, which is the lottery-style hackathon income closed at #14. LOW.
+- (null sweeps, 12-20 late) Nothing new found in any of these:
+  - Opera GX Mods: mods are free to users; the only money is one-off Browser Mod Jam prizes.
+  - GX.games: no current prize pool found.
+  - Tencent and NetEase party-game UGC (Dreamstar, Party Animals, Sausage Man): no global cash programs found.
+  - HTML5 playtime or subscription pools: none exist outside Snap, Astrocade, VIVERSE and Fortnite/Roblox.
+  - Asian OEM and lock-screen game distribution (Gamezop, Glance, Xiaomi/OPPO/vivo): already covered.
+  - Streaming (Kick, Twitch, Rumble): already covered.
