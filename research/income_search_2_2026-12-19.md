@@ -2067,10 +2067,11 @@ The top of the ranking is unchanged (v7 + #172).
   - No agent toolchain, sporadic payment reports, and discovery dominated by partnered studios. **LOW.**
 
 ### RETURN REPORT DRAFT (kept current; for when the user says they're back)
-- **Round 4 so far:** screens #252–324 plus about 40 re-checks.
+- **Round 4 so far:** screens #252–328 plus about 45 re-checks.
 - **One new MEDIUM: Astrocade via the official MCP (#283).**
   - Pay: $0.10 per 1k significant plays (≥ 30 s) × the current 4× bonus = **$0.40/1k**, once a creator has 100k significant plays in the last 30 days. US payouts monthly by Stripe.
   - Scale: 15M+ MAU, 350M plays/month.
+  - New 12-09: a $60M Series B-1 (Sequoia, Peak XV), more than 100k creators. The top 100 average "tens of thousands a year". **$3.3k/mo needs about 8.3M significant plays a month (about 2.4% of the platform), roughly a top-20 creator.** A realistic newcomer outcome is $100–1,000/mo unless a game breaks out, so it's one of the 3 stacked sources, not a $3.3k one on its own.
   - Ranking: manual review, then a small test scored on **play duration + CTR**, then the feed, then Featured. Games that flop in their first 1–2 days are delisted.
   - Toolchain: Claude Code connects directly (pull, edit, push, publish).
   - Ask: OK to create an Astrocade account and sign the MCP in.
