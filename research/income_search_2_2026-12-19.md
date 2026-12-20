@@ -2221,3 +2221,10 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 
 ### 334. Chai (AI character chat app; $120M ARR in 10-2026) — LOW
 - Revenue is real ($120M run-rate per its own site; Reuters 10-14-2026, "rise and fall" coverage), but **no official creator-payout program** is documented. The only source for "top 1% of creators earn thousands" is a blog. Poe's per-message pricing is unchanged since 2024, with no earnings data. LOW.
+
+### 335. Oz Chat (Japan, Trippy Inc.; AI character-story app) Creator Rewards — WATCH-LOW
+- Launched 11-01-2026. Creators get **30% of revenue** from works where they made both the character and the story (20% for a story only, 10% for a character only). Revenue counted: members' fees split by playtime, Emerald spend, and paid image generations. Discovery is a taste-based Explore feed, not a ranking.
+- **Paid as Emeralds (in-app, about ¥1 each). Bank withdrawals are only "being prepared" for partners** (30+ users in 28 days, or 10k confirmed). The audience is Japanese (web and Android). Text-only work, so the laptop could do it (Claude writes Japanese), but today it isn't cash and the pool size is unknown. WATCH for cash withdrawals.
+
+### 336. GitHub Marketplace paid apps — LOW
+- GitHub bills buyers and pays out monthly once revenue is at least $500 (developer keeps 75–95%; 2021 fee cut). **Paid plans need a verified-publisher org and at least 100 installs** (GitHub Apps) first. No 2026 earnings data. AI code-review and CI apps are the most crowded category in software. LOW.
