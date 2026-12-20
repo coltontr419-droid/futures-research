@@ -1656,3 +1656,9 @@ The top of the ranking is unchanged (v7 + #172).
 ### 249. Unity Asset Store (tools, scripts, assets; 70 % share) — LOW
 - AI content is allowed **with listing disclosure** (no resemblance to others, "significant value"); solely AI-made images can't be the showcase images (policy reviewed 04-10-2026); Submission Guidelines §1.6 Generative AI (05-20-2026) also rejects MCP/AI tools that slow the Editor. Buyers are asking for an AI filter.
 - The opening: **editor tools and scripts** (code, not art) are where AI coding fits and where buyers don't penalise "AI". But the store is mature with entrenched publishers (Odin, DOTween-type incumbents), discovery comes from bestseller lists and sales events, and there's no 2026 sales data. It's a long-ramp, catalogue-building shelf, the same profile as Fab (#-earlier). LOW.
+
+### 250. Avakin Life / Habbo / Club Cooee avatar-world creators — CLOSED
+- Avakin (500M lifetime downloads, but ≈ 1.6M MAU and 220k DAU): its creator programme "AVKN Trendsetters" pays in-game Avacoins and badges to social-media influencers, not cash for UGC items. Nothing found for Habbo or Club Cooee creator cash payouts. Closed.
+
+### Round 3b running note #3 (12-20 early)
+- #237–250: no MEDIUM. New WATCH: none beyond v8. Closed: benchmark bounties, crowdfunding, Nintendo, Goodnotes (paused), Clip Studio, search extensions, Meta AI Studio, Fourthwall-type storefronts, Avakin. LOW: Quest Horizon+ (6-month gate), Adobe CC plugins, Upwork catalog, VoiceMap/GPSmyCity, Unity Asset Store.
