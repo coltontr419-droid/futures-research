@@ -1517,3 +1517,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 213. Government micro-procurement (SAM.gov micro-purchases, Unison reverse auctions) — LOW
 - Unison: free seller registration, buyer pays ≈ 3 %, and > 90 % of awards go to small businesses (self-reported). But it's mostly commodity goods (physical, so capital and logistics), on razor-thin reverse-auction margins. Digital services need SAM/UEI registration, capability statements, contracting-officer emails and delivery reviews: people-facing, slow (weeks to award, net-30 pay), and a resale business, not an AI-built product. Fails the people and trend rules.
+
+### 214. AI astrology / tarot consumer apps — LOW
+- The category is big (vendor claim > $6B, +20 %/yr), but winners (Nebula, Co-Star types) run on paid UA. Real solo data: a sold Android AI tarot app had $402 ARR and 60 customers (asked $3k); AppGoblin shows small tarot apps with 54–309 MAU. Same as #129's RevenueCat median (< $50/mo after 12 months). App Store organic installs alone don't reach $3.3k without ads. Also needs a Mac for iOS.
