@@ -1811,3 +1811,4 @@ The top of the ranking is unchanged (v7 + #172).
 4. Reddit Devvit (only if 2027 terms appear; still none on 12-20).
 5. Fortnite UEFN (LOW-MEDIUM, leaning lower); Fanvue; KDP.
 - Distinct LOW-MEDIUMs: Sims 4 Marketplace (30 % share verified), Second Life. Cloud-marketplace images (#260) were measured down to LOW.
+- **#283 reliability note:** an independent review counts "three different rules in about a year, a temporary multiplier, and payout details behind a login". The multiplier cut (5x → 4x on 11-01-2026) comes from creators on Astrocade's Discord. Astrocade's own blog cited creators "earning up to $2,000 per month" (earlier 2026); TechCrunch (12-2026) says top earners make five figures. No payout-failure complaints found. Treat the rate as unstable: judge the test on plays (which can move to any pay rule) more than on $/1k.
