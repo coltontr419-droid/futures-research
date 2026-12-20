@@ -1626,3 +1626,6 @@ The top of the ranking is unchanged (v7 + #172).
 ### 240. Nintendo Switch / Switch 2 eShop — CLOSED for us
 - Dev-kit access is gated (≈ 5 % of indies had Switch 2 kits about 4 months after launch, per Cowcat), approval is cautious, and **new eShop rules from 01-06-2027 delist copycats, asset flips and low-effort games and can ban publishers**. Not open to an AI-built pipeline.
 - (#156 follow-up) Still no published Melon Sandbox AI policy (searched 12-20). The modding norm across platforms is now AI disclosure tags: Nexus Mods split its "AI-Generated Content" tag into finer categories and removes AI content on credible complaints; **Modrinth requires a "Contains AI-generated content" disclosure since 08-2026** and suspends accounts that dodge it. Expect Melon to follow. Still: read the EULA in a browser on the PC before any test.
+
+### 241. Goodnotes Marketplace (planners, stickers, digital paper) — CLOSED for now
+- Creators earn a contract-set commission or royalty per sale (non-exclusive), but **applications are paused** on the sign-up page, and Goodnotes is filling the shelf with licensed brands (Sanrio). Etsy digital planners are the open alternative and were already screened (#10). Re-check only if applications reopen.
