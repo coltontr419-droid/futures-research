@@ -2088,3 +2088,4 @@ The top of the ranking is unchanged (v7 + #172).
 - **Ranking v10:** Snap → Astrocade → Poki (back pocket) → Reddit Devvit (January check) → Fortnite/Fanvue/KDP.
 - **Small extras:** Cantina Character Studio (AI characters, ≈ $225–675/mo base); Horizon Worlds (Claude writes the TypeScript, the user lays out the world).
 - **Watch:** Claude Explore plaza, ChatGPT Apps pay, Horizon Worlds MCP request, Reddit 2027 fund, Spectacles January, Samsung Themes window, Godot paid assets.
+- **#325 PUBG: Battlegrounds "Playgrounds"** (Krafton's PC world-creation engine, with CurseForge). Only a **one-off $95k UGC contest** so far (closed 09-02, winners 09-14-2026). **No creator revenue share or engagement payout announced.** WATCH-LOW: a young PC UGC platform that could add a pool later. Distribution goes through CurseForge (Overwolf), which already pays mod creators.
