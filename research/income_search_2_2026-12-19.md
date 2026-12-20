@@ -2210,3 +2210,14 @@ Each concept lists: title, hook (cover and title line), core loop, guaranteed fi
   - VIVERSE also refuses AI training on creator content (finalboss.io), which is minor.
 - (watch re-check, 12-20 late) **Godot Asset Store:** live since 05-2026, free assets only. Paid assets will reach "a select group of creators" first, with no date and no commission rate published. The old Godot Marketplace closed on 10-30-2026. Unchanged, WATCH.
 - (watch re-check, 12-20 late) **Sekai:** creators still "can't directly monetize"; it's planned "once creators build momentum"; 15M+ mini-apps, 200k+ a day. Unchanged, WATCH.
+
+## Round 5 (12-20 evening): laptop-only routes, stop at MEDIUM-HIGH
+The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. Find a route the ARM Linux laptop can run with Claude Code (text, code, web; no Lens Studio or heavy builds), rated MEDIUM-HIGH or better.
+
+### 333. Canva Apps Marketplace: Premium Apps Program (pay per use of an app's premium features) — CLOSED for now / WATCH
+- Mechanism (canva.dev docs): an app marks features as "billable actions" that are unlocked for Canva paid plans, and **Canva pays the developer per use**, monthly. "Rates and pricing models are negotiated directly with the developer" (Canva staff, 09-2025). It's built with the Apps SDK (TypeScript/React), so the laptop could do it, and Canva now has an MCP in its unified Developers SDK.
+- **Blocked:** new Premium Apps applications have been **paused since 07-07-2026**; still paused on 12-14-2026 with no timeline (forum thread 8800). App Adoption Awards ended 06-01-2026 ($900k to 100 developers over 3 years), and **Canva said "AI increasingly able to replicate simpler app functionality"**, so it now wants deep third-party integrations and niche workflows. The only open route is external payment links (sell outside Canva yourself).
+- WATCH: if applications reopen, it's a real usage pool with 260M+ users, but entry is negotiated and selective. CLOSED for now.
+
+### 334. Chai (AI character chat app; $120M ARR in 10-2026) — LOW
+- Revenue is real ($120M run-rate per its own site; Reuters 10-14-2026, "rise and fall" coverage), but **no official creator-payout program** is documented. The only source for "top 1% of creators earn thousands" is a blog. Poe's per-message pricing is unchanged since 2024, with no earnings data. LOW.
