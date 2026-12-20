@@ -2067,7 +2067,7 @@ The top of the ranking is unchanged (v7 + #172).
   - No agent toolchain, sporadic payment reports, and discovery dominated by partnered studios. **LOW.**
 
 ### RETURN REPORT DRAFT (kept current; for when the user says they're back)
-- **Round 4 so far:** screens #252–328 plus about 45 re-checks.
+- **Round 4 so far:** screens #252–331 plus about 55 re-checks. A gap check of about 150 more categories found all of them already screened, so the broad space is exhausted.
 - **One new MEDIUM: Astrocade via the official MCP (#283).**
   - Pay: $0.10 per 1k significant plays (≥ 30 s) × the current 4× bonus = **$0.40/1k**, once a creator has 100k significant plays in the last 30 days. US payouts monthly by Stripe.
   - Scale: 15M+ MAU, 350M plays/month.
@@ -2075,6 +2075,7 @@ The top of the ranking is unchanged (v7 + #172).
   - Ranking: manual review, then a small test scored on **play duration + CTR**, then the feed, then Featured. Games that flop in their first 1–2 days are delisted.
   - Toolchain: Claude Code connects directly (pull, edit, push, publish).
   - Ask: OK to create an Astrocade account and sign the MCP in.
+  - Ready to go: a **week-1 concept sheet** with 5 original games (Lantern Keeper, Pocket Legion, Snack Stand Tycoon, Stack the Sky, Slime Merge Lab), plus a daily MCP loop and a kill/keep rule.
 - **Plan if approved:** week 1 = 5 original portrait games built to the Academy rules: time-to-fun 5–15 s, playable within 10 s on a 3 Mbps connection, no menus or text tutorials, a guaranteed first win. Mix: 2 survival/wave, 1 auto-battler, 1 tycoon/idle, 1 one-thumb arcade. Each gets a strong cover and title.
   - Then iterate on the best 1–2 using the Play-Duration graph.
   - Kill or rethink if nothing passes ≈ 20k significant plays in 2 weeks.
