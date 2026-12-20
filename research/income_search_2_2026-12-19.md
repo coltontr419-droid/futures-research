@@ -1781,3 +1781,7 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 280. Internet radio stations (Live365 AdShare) — CLOSED
 - 50 % of net ad receipts at ≈ $3 net eCPM (help-centre example: 10k impressions = $15). At least 4 min of ads per hour. Paid 90–180 days after the month, **usually as credits toward your Live365 bill**. Listening hours over the plan cost money (≈ $0.07/h, third-party figure). The audience has to come from outside. The economics can't reach $3.3k. Closed.
+
+### 281. Trading-tool stores (cTrader Store; TradingView invite-only scripts; NinjaTrader Ecosystem) — LOW (same bucket as MQL5 #?/line 143)
+- cTrader Store: ≈ 2,000 active products, 300 active sellers and **≈ 500 downloads a day across the whole store** (homepage, undated). Sellers keep 70 % (MQL5 takes 20 %). Subscriptions were added 05-2026, and the store was put inside ChatGPT (12-2026, Finance Magnates). The only earnings story contradicts itself ("$10k+" headline vs "$300+" in the text).
+- Buyers pay for bots that make money; with no real edge (our futures research found none), a seller relies on hype listings and gets reviews and refunds. TradingView has no in-platform payments, so invite-only scripts need outside marketing. LOW.
