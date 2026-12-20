@@ -2089,7 +2089,8 @@ The top of the ranking is unchanged (v7 + #172).
   - AI-game feeds flood fast (TapTap 80 % AI, Sekai 200k mini-apps per day), so Astrocade's window is time-limited.
 - **Ranking v10:** Snap → Astrocade → Poki (back pocket) → Reddit Devvit (January check) → Fortnite/Fanvue/KDP.
 - **Small extras:** Cantina Character Studio (AI characters, ≈ $225–675/mo base); Horizon Worlds (Claude writes the TypeScript, the user lays out the world).
-- **Watch:** Claude Explore plaza, ChatGPT Apps pay, Horizon Worlds MCP request, Reddit 2027 fund, Spectacles January, Samsung Themes window, Godot paid assets.
+- **Watch:** Claude Explore plaza, ChatGPT Apps pay, Horizon Worlds MCP request, Reddit 2027 fund, Spectacles January, Samsung Themes window, Godot paid assets, **MapleStory Worlds HWICK MCP (global launch 04-2027; about $35M paid to creators in 2025)**.
+- **Add-on outlet:** VIVERSE (about $2 per 1k unique players, now with an MCP/PlayCanvas route) for every non-exclusive HTML5 build.
 - **#325 PUBG: Battlegrounds "Playgrounds"** (Krafton's PC world-creation engine, with CurseForge). Only a **one-off $95k UGC contest** so far (closed 09-02, winners 09-14-2026). **No creator revenue share or engagement payout announced.** WATCH-LOW: a young PC UGC platform that could add a pool later. Distribution goes through CurseForge (Overwolf), which already pays mod creators.
 - **#326 AAA shooter UGC (Battlefield 6 Portal; Call of Duty / ARC Raiders found nothing).** The BF6 Creator Program gives in-game rewards, swag and Twitch-drop windows, **no cash payouts**. Portal is "not yet a full-fledged UGC platform" for creators to monetize (GamesBeat). **CLOSED.**
 
