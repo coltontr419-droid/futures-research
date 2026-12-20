@@ -2053,3 +2053,4 @@ The top of the ranking is unchanged (v7 + #172).
   - Character.AI: microdrama creator tools are only planned.
   - AI Dungeon: no creator pay.
   - Shares are tiny or gated, players pay per generation, and every app has its own AI generator, so the platform itself is the AI factory. **LOW.**
+- (re-check CrazyGames, 12-20) No official 2026 policy change found. 60M+ monthly users (10-2026, secondary). Basic launch (no SDK or money) then Full launch (SDK, 60 % ads / 70 % IAP, €100 minimum; third-party guide). No official AI policy statement. Unchanged as an outlet within #3.
