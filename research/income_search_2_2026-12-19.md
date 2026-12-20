@@ -1560,3 +1560,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 225. Crossword construction for newspapers (NYT, WSJ, LA Times, Universal) — LOW
 - NYT pays $500 for each of a constructor's first two weekday puzzles, then $750; Sunday $1,500, then $2,250 (local news, 08-2026). But **only 7–8 slots a week, and editors can take months or years to reply**; the NYT values "human-centric" craft (an unverified quote). Constructors already use word-list software, so the edge is the theme idea and clue wit, where AI is weak. Other outlets pay less ($100–500). A trickle of possible acceptances months later; fails the trend rule. LOW.
+
+### 226. Seeking Alpha contributor articles — CLOSED
+- Paid from a monthly budget by Premium/PRO readership, exclusivity required. But **AI is banned "for any purpose" in writing, and the ban is strictly enforced** (AI articles fell from a 13 % peak in 10-2023 to ≈ 4 % after enforcement, per an HBS study). Incompatible with AI automation. Closed.
