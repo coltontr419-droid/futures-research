@@ -1672,3 +1672,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 252. Atom (ex-Squadhelp) naming contests and name marketplace — LOW
 - Contest prizes are ≈ $100–1,000 per tier; one analysis of 59 recent winners found an **average of $202 per contest**, and each contest draws hundreds to thousands of entries from a large creative pool. Atom itself now sells a free AI generator (100 ranked names in 30 s), so clients can do the AI part themselves, and AI-made entries are the commodity baseline. The marketplace side (premium names with domains) is the domain-flipping profile (#39). Lottery odds at small prizes. LOW.
+
+### 253. Genies (AI avatars / "Parties") — CLOSED
+- "Earn from Party Platforms" appears on the site with no terms or amounts. Access is partnership-led for brands and IP owners (MLB Players, WEBTOON in early 2026), not self-serve. Nothing to join.
