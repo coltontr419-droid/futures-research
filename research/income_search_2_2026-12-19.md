@@ -1470,3 +1470,7 @@ The top of the ranking is unchanged (v7 + #172).
 ### 202. Open-source grants (NLnet NGI Zero, FLOSS/fund, FOSS United) — LOW (slow, written-application route)
 - NLnet funds many projects per call (67 in 06-2026, 60 in the 11th Commons call 08-2026), typically €5–50k each, paid against milestones. Calls run every two months, but the Commons Fund is currently closed; FOSS United fellowships are India-focused; no 2026 FLOSS/fund award data found.
 - Fit: the proposal is written, and code can be AI-built. But reviewers want public-interest internet infrastructure with a real track record, approval takes 2–3 months with email back-and-forth, money comes per milestone, and it's non-recurring. Fails the 1–2-week trend rule; at best a one-off side item.
+
+### 203. Kids' video: Kidoodle.TV licensing and YouTube Kids AI cartoons — LOW
+- Kidoodle.TV (A Parent Media Co.) licenses finished catalogues from studios (Sesame, Animotion, Splash, Janson); ad share by plays, with Playwire as the US ad partner. Deals are negotiated with distributors (people-facing), and there's no open portal for independents.
+- AI kids' cartoons on YouTube: the "AI kids cartoon gold rush" faces a COPPA tax (Made-for-Kids cuts revenue ≈ 80 %, TechTimes 07-2026), and YouTube's 07-2026 "inauthentic content" clarification demonetises mass-produced, repetitive work. YouTube faceless was closed earlier for the same reason.
