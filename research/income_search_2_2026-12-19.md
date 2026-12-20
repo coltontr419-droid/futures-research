@@ -1364,3 +1364,16 @@ Source: the official T&C PDF (read in full), plus the Lenslist challenge page an
 - The idea: list a digital product so that affiliates sell it for 40–75% commissions while we run no ads ourselves.
 - ClickBank requires product approval, and vendors can gate affiliates. Hotmart and Kiwify have large Brazilian affiliate bases (79% of BR affiliates use AI).
 - But affiliates pick offers by proven conversion (gravity/EPC). A new offer needs its own early sales, or JV recruiting, which means talking to people. The category reputation (info-products, refunds) is poor, and affiliates' traffic is mostly paid ads, which only moves the ad spend onto them. Chicken-and-egg, so LOW.
+
+### 178. Crypto hackathon sponsor bounties (ETHGlobal online events, ETHOnline) — LOW
+- Online and async events have pools of $100k+ split into many sponsor tracks (e.g. Hedera's $15k across 4 tracks at ETHOnline 2026). Entries need a public repo and a demo video under 5 minutes, and finalists go through live judging.
+- But online editions run only about 1–2 times a year (most are in person: NYC, Cannes, Tokyo), and AI-agent projects already crowd the tracks. Lumpy prize income, the same verdict as #14 Devpost. LOW.
+
+### 179. Skill-based cash-tournament games (Skillz Pro SDK, Triumph) — LOW
+- Developers take a profit share of paid entry fees. Skillz's Pro SDK (Unity) started developer access in Q2 2026 and planned self-serve onboarding for later in 2026. **But two developers made 74% of Skillz platform revenue in 2025**, Q1 2026 revenue was only $29.1M, and player acquisition falls on the developer (paid UA, excluded). It is also gambling-adjacent, with state restrictions. LOW.
+
+### 180. Getting paid by AI companies for content (Cloudflare Pay-per-Crawl, Perplexity Comet Plus, ProRata/Gist, Microsoft PCM) — LOW now, WATCH as a structural trend
+- Cloudflare Pay-per-Crawl: per-request pricing with Cloudflare as merchant of record. It was still a **private beta** in the Dec-2025 changelog (an undated report claims rollout to all customers, unconfirmed). It needs AI crawlers to sign up as well.
+- Perplexity Comet Plus: 80% of the $5/month subscriptions go to publishers. Joining is by email (publishers@perplexity.ai), with no sign of small-site intake.
+- ProRata/Gist: a 50/50 split, with about 500 deals, almost all large brands.
+- None pays AI-generated small sites today, and AI buyers want original data, not AI text. **Watch item:** if pay-per-crawl goes GA with open crawler demand, a site of *original structured data* (not AI prose) could earn per crawl with no ads. Re-check in Q2 2027.
