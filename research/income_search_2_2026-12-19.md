@@ -1959,3 +1959,7 @@ The top of the ranking is unchanged (v7 + #172).
   - Terms: 70 % of IAP (Unity UDP page), with possible extra royalties for "India-relevant" games. Ad terms conflict: one page says outside ad networks get you rejected, the developer site says you earn from network ads. No 2026 terms published.
   - Very low ARPU market, and a Poki-style outlet rather than a distinct pool.
   - **LOW (add-on to #3 at most).**
+- **#310 TikTok SoundOn** (TikTok's own music distributor; royalties when tracks are used or played on TikTok).
+  - No outright AI-music ban was found. Since 04-2026 there is ACRCloud derivative-work detection (aimed at speed- or pitch-shifted copies) and photo-ID verification for uploaders. TikTok and UMG renewed their deal to remove unauthorized AI music.
+  - No per-use rates are published. TikTok's per-use payments are known to be tiny, and getting a sound to trend needs creator adoption (audience and marketing).
+  - Same family as #11 AI music streaming. **LOW.**
