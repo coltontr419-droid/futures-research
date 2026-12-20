@@ -1972,3 +1972,7 @@ The top of the ranking is unchanged (v7 + #172).
   - **Cover photos must show the actual physical item, fully assembled, with no AI compositing.** AI is OK only as a design aid.
   - Needs a laser or cutter and photography (same blocker as Atomm #113). **LOW unless the user owns a laser; WATCH the 2027 window.**
 - **#313 Reinbow** (video app launched 03-11-2026; pays creators per like, not per view). No published rates, a tiny audience, and it's a short-video posting model (#68 family). **LOW.**
+- **#314 PosterMyWall template sellers** (open "sell" program).
+  - Pay: per-download royalties (e.g. $2.00 for an HD design with video; an older blog says 35 % of downloads and 10 % of prints). Premium subscriber revenue is split by usage: image 1×, stock-video 1.5×, own video 2×. Minimum $50 via PayPal, monthly.
+  - Templates are made in PosterMyWall's own GUI editor (preset sizes, no custom fonts), so there is no agent toolchain. No AI policy was found and no earnings data.
+  - Same family as Canva (#21, which bans AI) and Kittl (#222), a flooded template market. **LOW.**
