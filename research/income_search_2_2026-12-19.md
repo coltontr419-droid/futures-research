@@ -1527,3 +1527,6 @@ The top of the ranking is unchanged (v7 + #172).
 ### 216. AI-optimised daily fantasy sports (DraftKings / FanDuel / Pick6) — CLOSED
 - Texas: DFS runs in a legal grey area (no authorising law; the 2016 AG opinion called it likely illegal gambling; regulation bills failed). It's a sportsbook-adjacent wager, so the sportsbook exclusion applies.
 - Economics: ≈ 70 % of players break even or lose (Eilers); McKinsey's "curse of too much skill" shows the top ≈ 1 % of pro grinders, already running optimisers, take most of the profit; 10 %+ rake. It needs bankroll, not a product. Closed.
+
+### 217. 3D model marketplaces (CGTrader, TurboSquid, Sketchfab) with AI-generated models — CLOSED
+- CGTrader's 2026 report (06-2025 → 05-2026): **1 in 6 uploaded models is AI-generated, but AI models earn $1 of every $90** in revenue; only 5 % of buyers who tried an AI model found it worked well. CGTrader now sells its own AI generator inside subscriptions, competing with sellers. TurboSquid bans AI-made models outright; Cubebrush banned them in 05-2025. Clear evidence that buyers reject AI 3D assets. Closed.
