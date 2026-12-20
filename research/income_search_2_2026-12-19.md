@@ -1549,3 +1549,8 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 222. Kittl premium templates (usage royalty pool) — LOW
 - A monthly royalty pool split by template usage, paid through Tipalti; it launched as a beta with limited, invited creators, and it's unclear whether it's open now. Pool size isn't published ("sellers made over $25k" is marketing copy). It's the template-flood shape again (Canva closed, Envato closed), and the affiliate side (30–50 %) needs our own audience. No Gamma or presentation-template marketplace with creator pay was found. (Picsart Earn was already screened as #140.)
+
+### 223. Niche job boards (employers pay to post; Google for Jobs indexing) — LOW
+- Model: aggregate a niche's openings from public ATS feeds (Greenhouse/Lever/Ashby JSON), add JobPosting schema (free Google for Jobs placement), and charge employers $99–299 per featured post through Stripe. AI text outreach to hiring managers is allowed under the rules (CAN-SPAM opt-out).
+- Evidence: the famous example is Remote OK at ≈ $41–42k MRR, but it launched in 2015 with a big community behind it. 2026 sources have only unverified "$40k–500k ARR" tables and a general 6–18 months to $5k MRR. No current solo job-board case with a fast ramp was found. Google for Jobs also shows the same listing from many aggregators, so a new board gets little unique traffic.
+- Against: two-sided chicken-and-egg; employers pay only once job seekers arrive (SEO and community, slow); AI-built job boards were a common 2025–26 "vibe-coding" project. Fails the 1–2-week trend rule. LOW.
