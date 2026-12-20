@@ -1224,3 +1224,12 @@ Same rules as round 2. Snap is now run by the PC session; the leads below are ne
 
 ### 166. Elgato Marketplace (Stream Deck icons, plugins, profiles, LUTs, VST effects) and Logitech Marketplace — LOW
 - 70/30 split via Stripe Connect. Icon packs mostly $3.99, plugins typically $5–7. **Guidelines: products "created entirely with AI are not eligible"**, AI use must be declared, and rejection is at Elgato's discretion. No public download counts. The icon catalogue is dominated by a few makers. Logitech's marketplace is for sharing, with no confirmed paid tier. LOW.
+
+### 167. Quick batch 3 (12-19 evening), all LOW
+- **Decentraland Creator Fund** (launched 2026-11-11): a $30k beta pool for 11-15 → 12-31, in 3 cycles of $10k, paid by player engagement. Requires 18+ and owning LAND, a NAME or a World (crypto). Too small. LOW.
+- **Custom AI songs on Etsy/Fiverr**: Etsy allows AI items with disclosure, and Suno's paid tier grants commercial rights. But buyers can now make the same thing themselves for $10, the category is crowded, and Etsy Ads count as paid ads (excluded). LOW, same verdict as #10/#60.
+- **AI companion apps (Talkie, PolyBuzz, Linky)**: no creator pay programme found. LOW.
+- **AnkiHub / AnkiDecks**: AnkiHub sells collaboration subscriptions with no creator revenue share found. AnkiDecks pays per download via Stripe at unknown rates and is small. LOW.
+- **X Creator Revenue Sharing** closed to new enrolments on 2026-08-07 and retired on 2026-09-07, replaced by Original Content Rewards (#3, already LOW).
+- **Data point for #1:** PocketGamer.biz reports Playgama developers earned a little over $1M in Jan–Sep 2026 in total, across all developers. That confirms Playgama is an add-on outlet, not a main one.
+- **#99 Reddit re-check:** still no 2027 Developer Funds terms. New angle: Reddit closes the remaining public Data API in **March 2027** (about 14k registered apps), pushing bots and mod tools onto Devvit. Ported apps are said to qualify for free hosting and the Developer Funds. If the 2027 terms count mod-tool engagement, a port-a-popular-tool play opens. Re-check in early January, as planned.
