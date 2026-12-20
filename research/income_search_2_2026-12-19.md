@@ -1566,3 +1566,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 227. Study-note upload platforms (Studocu, Studydrive, Docsity, Stuvia) — CLOSED
 - Studocu rewards uploads with premium access, not cash. Studydrive "Course Experts" earn up to €500 per semester from views. Docsity and Stuvia sell notes for a few dollars. They need real course notes from enrolled students (originality checks), and AI-written "notes" are academic-integrity grey. Tiny pools.
+
+### 228. Prime Video Direct / Amazon GenAI Creators' Fund (AI films and series) — LOW
+- PVD's per-hour royalty (once $0.15/hr US) has been cut repeatedly (Digiday), and PVD stopped taking most unsolicited shorts and non-fiction years ago. Amazon MGM + AWS's **GenAI Creators' Fund** (05-2026) greenlit three AI-animated series for Prime Video, but these are commissioned projects with studios on Amazon's own tools (pitch-based and people-facing), with no open intake. Filmhub: no AI rule or 2026 data found. Same verdict as FAST/Tubi (#151).
