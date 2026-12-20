@@ -2166,3 +2166,10 @@ Each concept lists: title, hook (cover and title line), core loop, guaranteed fi
 - **Per game:** a cover with one big readable subject and a high-contrast background; a 2–4 word title; first input within 2 s of load; no menus; sound effects only (no licensed music); assets small (procedural shapes and particles) to meet the 10-s / 3 Mbps load rule.
 - **Daily loop (Claude Code via MCP):** day 1 ship #1–2, day 2 #3–4, day 3 #5. On days 4–7 read each game's Play-Duration graph and fix the biggest 0–10 s drop-off (often load time or an unclear first input). Remix the best one into 2 variants (new theme, same loop).
 - **Kill or keep (unchanged):** a game is a keeper if its median is over 60 s and it is still in the feed after the first 1–2 days. Rethink the approach if nothing passes about 20k significant plays in 2 weeks.
+
+### Running note #5 (12-20, after #327–330)
+- 4 new screens plus re-checks: **none reached MEDIUM.** Discord premium bots (LOW), Naavik's unscreened UGC platforms (Miliastra is WATCH-LOW: GUI-only, opaque rates), the December creator-pay sweep (nothing new), and chat-character apps (in-app credit only, CLOSED).
+- The keyword gap check (about 150 categories) found every one already screened. The broad search space is exhausted. New value now comes from (a) new launches (watch list) and (b) getting the top 2 ready to start.
+- **Astrocade:** a $60M B-1 (12-09) makes a near-term pay cut less likely. Sizing: $3.3k/mo ≈ a top-20 creator, so it's one stacked source, not a whole $3.3k on its own. The week-1 concept sheet is written, so work can start the day the user approves.
+- **Snap:** the official doc re-check confirms no application is needed, the quotas are 10 a month free and 150 with Lens+, and the new detail that an Exclusive lens with no subscriber action within 30 days goes free.
+- **Ranking v10 unchanged.**
