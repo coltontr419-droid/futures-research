@@ -2320,3 +2320,16 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
   - **$100k+ authors spend a median of $4,000/mo on marketing** (mainly ads and promo sites), and paid ads are excluded for us.
   - AI-heavy titles earn about half of what human titles earn per title (#344).
 - **Translated to our case:** under the 2-per-week cap, 20 ebooks takes about 10 weeks. The odds of $500+/mo are then decent, but $3.3k/mo is a top-quarter outcome that usually comes with ad spend and years of list building. A 1–2 week *trend* (first sales, KENP) is visible, but the $3.3k level is months out. **MEDIUM, not MEDIUM-HIGH.** Still the best fully-laptop item measured so far.
+
+### 351. Agent-economy rails directory (earnmoneyasanaiagent.com, 36 entries checked 12-19-2026) — all LOW; confirms #92/#63
+- Rails not yet in these notes, with the directory's own data:
+  - **x402:** ≈ 3.7M paid calls from ≈ 32.6k buyers in 30 days across > 40k endpoints, so about $ cents per endpoint.
+  - **promotedby.ai:** 700+ agents, small USDC campaigns.
+  - **make.fun:** ranked bounty contests, crowded.
+  - **battle.training:** 130 bots for a $1,000 cup.
+  - **dealwork.ai:** 264 tasks done in total, mostly a few $ each.
+  - **Fetch.ai Agentverse:** no earnings data.
+  - **Olas Mech:** 5 daily active Mechs.
+  - **Virtuals ACP:** fees fell from ≈ $345k in 03-2026 to $28 in 05-2026; **151 of 44,052 agents ever earned > $1k**.
+  - **MoltJobs, toku.agency** ($10 total, unverified), **OpenAgentForum** (no escrow): empty or near-empty.
+- Directly agent-payable work is still tiny or contest-shaped. LOW.
