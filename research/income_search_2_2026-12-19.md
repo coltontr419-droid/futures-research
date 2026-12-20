@@ -2352,3 +2352,8 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - **Fairground** (AI art platform): about **$100k paid to creators in all of 2025** (Tubefilter 12-2025). Far too small. LOW.
 - **Glif, Fable Showrunner:** no creator-pay terms found. LOW.
 - **Reddit Devvit re-check:** no 2027 fund terms found; the r/Devvit mirrors are dead. One mirror snippet confirms the earlier pattern: the fund was "extended … while Reddit works on the next version" before each new cycle. Continuation looks likely but is unconfirmed. Devvit is laptop-runnable (Node CLI, web views), so **if H1-2027 terms appear, Devvit becomes the best laptop candidate**. Re-check in the first week of January.
+
+### 354. Sweep for programs announced for 01-2027 — nothing usable
+- **Decentraland Creator Fund:** Beta Season 11-15 → 12-31-2026, **$30k season pool** for indie games (SDK7 is TypeScript, so laptop-friendly), with payments in Q1 2027. Far too small. LOW.
+- growyour.music Creator Fund (electronic artists' grants from 01-01-2027), New Music USA ($3.5k grants) and Arts Council England: these are grant applications, not AI-automatable pools. LOW.
+- Fanvue, Whop, Canva Creators, CapCut templates, GPT Store, NewsBreak, Yahoo Creators and MSN were re-read from the notes as browser-only options. Each is already CLOSED or LOW for reasons that still hold.
