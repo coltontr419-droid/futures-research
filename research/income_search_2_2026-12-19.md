@@ -1577,3 +1577,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 230. Bethesda Creations Verified Creator programme (Skyrim / Fallout 4 / Starfield paid mods) — CLOSED
 - Selling is only for vetted Verified Creators, every release goes through Bethesda QA, the royalty split isn't disclosed, and **Bethesda's FAQ says "Creations cannot contain anything produced through generative AI."** Poor reception (Softonic 03-2026). Closed for AI. (ARK premium mods sit under CurseForge/Overwolf, #94.)
+
+### 231. inZOI Canvas / ModKit (Krafton life sim) — CLOSED for now, WATCH
+- Canvas is a free content-sharing hub (likes-and-followers tiers, a non-monetary "seed" exchange); no paid marketplace yet. The only money was the 2025 Creator Code (10 % → 5 % of referred purchases), which needs an audience. Krafton is still deciding whether to open a full Editor (09-2026 interview). Interesting because inZOI embraces generative AI in-game, unlike EA and Bethesda. WATCH for any paid UGC marketplace in 2027.
