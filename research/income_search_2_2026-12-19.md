@@ -1346,3 +1346,21 @@ Source: the official T&C PDF (read in full), plus the Lenslist challenge page an
 
 ### v7 amendment (12-19 late evening)
 - Add **#172 Spectacles Community Challenge (MEDIUM, contest add-on to #1)** right under #1. It shares the Lens Studio + MCP skill on the PC. First possible entry: the January 2027 edition.
+
+## ROUND 3b (user 12-19 late: "keep searching for different avenues, not additions to ones we already have")
+
+### 174. Building RL environments and tasks for AI labs — LOW
+- Prime Intellect's Environments Hub bounties ($100–500 open, $1–5k by application) were **closed to new claims as of 2026-12-03**. Publishing to the hub is now unpaid, and the RL Residency is selective. Done bounties totalled about $34.8k across 88.
+- The remaining paid routes are contractor platforms (Surge, Fleet, Pareto, Terac, Handshake: $30–125/h; Epoch AI cites $200–2,000 per task). These are vetted jobs with interviews, hourly human work, and usually an AI-use ban for the work itself. That fails "no talking" and "AI-automated". LOW.
+
+### 175. Pay-per-call / pay-per-lead local SEO sites (no ads; calls go straight to buyers) — LOW
+- Lead Smart's own data (Aug 2026, 416k payouts): median qualified home-service call **$32.50**, mean $56.91. Calls route to the buyer, so we never speak to anyone.
+- But traffic must come from local SEO. "Near me" results are dominated by Google's map pack and LSAs (reportedly folded into Google Ads in Aug 2026), and AI Overviews take informational clicks. New sites need 3–6+ months, which fails the 1–2 week trend test, and the vertical is full of gray-hat cloaking. LOW.
+
+### 176. Premade book covers (BookCovers.com, ex-SelfPubBookCovers, owned by Draft2Digital) — LOW
+- A curated marketplace of 13.5k+ covers, each sold once. A third-party directory (verified 03-2026) says **"no AI accepted"**. Etsy premade covers are a crowded AI space. LOW.
+
+### 177. Vendor side of affiliate marketplaces (ClickBank, Digistore24, Hotmart/Kiwify in BR/LatAm) — LOW
+- The idea: list a digital product so that affiliates sell it for 40–75% commissions while we run no ads ourselves.
+- ClickBank requires product approval, and vendors can gate affiliates. Hotmart and Kiwify have large Brazilian affiliate bases (79% of BR affiliates use AI).
+- But affiliates pick offers by proven conversion (gravity/EPC). A new offer needs its own early sales, or JV recruiting, which means talking to people. The category reputation (info-products, refunds) is poor, and affiliates' traffic is mostly paid ads, which only moves the ad spend onto them. Chicken-and-egg, so LOW.
