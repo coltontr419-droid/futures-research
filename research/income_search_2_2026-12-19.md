@@ -2448,3 +2448,12 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
   - Web Lens API timeline: 0.1.0 on 10-05-2026 (leaderboards, Bitmoji, storage); **0.2.0 on 11-23-2026 adds Lens+ (`snapchat.subscription`)** and haptics; 0.3.0 adds multiplayer and NPC Bitmoji. FAQ: "games, interactive stories, tools, toys" are all allowed.
 - **So the laptop** (ARM Chromebook, 2.7 GB RAM; it can't run the x64 Easy Lens CLI) **can build and upload Lens+-enrolled Web Lens games**: Node/Vite or plain canvas, tested on the phone over the local network, uploaded in the browser. It's the same payout pool and account as the PC Snap stream (Lens+ quota is about 300/mo).
 - This is a division-of-labour option inside the existing Snap avenue (laptop: Web Lens games; PC: camera lenses and AI Clips), **not a new avenue**, so it doesn't end the round-5 search. Mention it to the user as a side note.
+
+### 363. Quick batch 9 (12-20, round 5) — all LOW
+- **KDP Virtual Voice** (re-check): still an invite-only beta, US only; invites go to people on KDP's news email list. No 12-2026 opening found. Part of KDP (#344/#350), not a new stream.
+- **Kongregate 2026 revenue-share window**: already in the notes (#1 add-on, 70 % window). Nothing new.
+- **ChatGPT Apps digital goods**: still not allowed per Sept–Oct 2026 secondary sources; Instant Checkout is a merchant private beta. WATCH stays.
+- **Google Connected Apps (Gemini + Search, preview 10-2026)**: no revenue share, no third-party ads allowed. LOW.
+- **Claude directory (submission portal 09-2026)**: usage dashboards only; no developer payout found. LOW (WATCH as before).
+- **Google "content offer pilot" (pays Play developers for app code, 06-2026)**: invite-only, confidential, needs existing published apps; terms unknown. LOW.
+- **Awesome-list diff** (GitHub awesome-passive-income, awesome-oss-monetization, ai-money-maker-handbook, OpenClaw-Money-Maker): of every linked domain not already named in these notes, the rest were generic hosts, affiliate networks, brokers, music distributors, freelance boards and dropship tools, all covered by earlier categories. New names: thanks.dev / StackAid (OSS dependency funding; tiny pools), CodeGrape / Codester (code marketplaces like CodeCanyon, LOW), logo-contest sites (DesignHill, LogoTournament; contest odds, AI bans). LOW.
