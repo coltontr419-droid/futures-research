@@ -1557,3 +1557,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 224. Android launcher icon packs (Google Play) — LOW
 - A crowded shelf of IAP and paid packs (AppGoblin puts most at "< $10k/mo", the only bucket it gives). Prolific developers ("italiano", Creativepixels) ship dozens of near-identical packs. Since 10-15-2025 the Play agreement forbids apps from blocking icon theming, and Android's own themed icons reduce the need for packs. Making icons for hundreds of apps is AI-friendly, but the market is a declining niche with known incumbents; per-pack income is in the tens of dollars a month. LOW.
+
+### 225. Crossword construction for newspapers (NYT, WSJ, LA Times, Universal) — LOW
+- NYT pays $500 for each of a constructor's first two weekday puzzles, then $750; Sunday $1,500, then $2,250 (local news, 08-2026). But **only 7–8 slots a week, and editors can take months or years to reply**; the NYT values "human-centric" craft (an unverified quote). Constructors already use word-list software, so the edge is the theme idea and clue wit, where AI is weak. Other outlets pay less ($100–500). A trickle of possible acceptances months later; fails the trend rule. LOW.
