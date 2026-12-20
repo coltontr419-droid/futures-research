@@ -1629,3 +1629,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 241. Goodnotes Marketplace (planners, stickers, digital paper) — CLOSED for now
 - Creators earn a contract-set commission or royalty per sale (non-exclusive), but **applications are paused** on the sign-up page, and Goodnotes is filling the shelf with licensed brands (Sanrio). Etsy digital planners are the open alternative and were already screened (#10). Re-check only if applications reopen.
+
+### 242. Clip Studio ASSETS (brushes, 3D, tones for Clip Studio Paint) — CLOSED
+- Creator earnings come as Clippy tickets convertible only to GOLD, tokens or licences, **not cash** (GOLD terms). **AI-image-generated materials are banned** (moderation policy 03-2024), and many materials were mass-hidden in 09-2026 under the policy (Celsys apologised). Closed. (Procreate is openly anti-AI too.)
