@@ -1678,3 +1678,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 254. ComfyUI workflow marketplaces (paid per run) — LOW
 - Civitai pays 25 % of each generation's charge to the creators of the resources used, from a shared pool (≈ 0.5 Buzz per generation per resource; the whole Civitai creator pool was ≈ $27k/mo, #145). ComfyUI itself ($500M valuation, 04-2026) earns on API margins and runs only a referral affiliate programme; a node marketplace is speculation. No RunningHub or RunComfy creator terms found. Tiny pools; LOW.
+
+### 255. Vocal Media (pay per read + writing challenges) — CLOSED
+- ≈ $0.001–0.006 per read (Vocal+ membership needed for the full rate); challenges with prizes of $500–20k are judged by editors and need Vocal+. Vocal's positioning is "bet everything on being human" (Briefglance analysis) and it is cutting back on AI slop. Most writers make < $50/mo in their first year. Closed for AI.
