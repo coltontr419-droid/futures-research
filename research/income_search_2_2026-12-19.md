@@ -2396,3 +2396,7 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
   - **Kakuyomu** allows AI text with three tags (≥ 50 % AI, < 50 % AI, assistive) and says tagging "won't count against you". It did warn (11-2025) against posting at an "excessive frequency", which is aimed at AI floods.
   - **Alphapolis** allows AI posts (tagging recommended) but bars them from all contests and publication applications, and limits the HOT ranking to 1 work per account.
   - Pay is ad/PV-based and small per view, needs native-quality Japanese, and payouts most likely need a Japanese bank account. LOW.
+
+### 358. Industry sweep (religion, travel, music, education niches) — LOW
+- **Church media marketplaces** (WorshipHouse Media, plus Sharefaith and SermonSpice in the same bucket): producers apply with a cover letter and 5+ pieces, get a **50 % non-exclusive** royalty, and are paid by mailed cheque monthly; review takes about 4 weeks. No AI policy is published (it would need an email to ask), and no earnings data exists. Motion backgrounds are cheap, commoditised items, often bundled in church subscriptions. Small, curated and slow. LOW.
+- Re-checked from the notes, all still LOW: VoiceMap/GPSmyCity tours (#247), sample packs/Splice (#234), TpT/Boom/Kahoot (#61/#147/#235), TrainingPeaks (#120). EarningsRank (5.7k disclosed incomes) is a survivor-biased disclosure list, not a base-rate source.
