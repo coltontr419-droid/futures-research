@@ -1168,3 +1168,29 @@ HTML5 game portals · Roblox · KDP/AI books/Virtual Voice · YouTube long-form 
 - Days 3–7: compare Lens+ score and plays by family (identity vs action vs game).
 - Day 14: produce 3× more of whatever family leads, and cut families with under 20% of the leader's score.
 - Month end: count the lenses that cleared 100. This feeds the kill rule from the starter kit (if zero qualify by month 1, stop).
+
+## ROUND 3 (12-19 evening, user: "continue the search with the same rules... we got niche and found something, so the plan worked")
+Same rules as round 2. Snap is now run by the PC session; the leads below are new streams or add-ons.
+
+### 156. Melon Sandbox (ex-Melon Playground, PlayDucky) workshop mods — LOW-MEDIUM, real money but crowded
+- Mobile 2D ragdoll sandbox, 25M+ monthly players, mostly young players. Creators publish mods and saves (Lua scripting for logic) to the in-game Store, and players buy them with Mels.
+- Terms (per the official EULA, as quoted in search results): **70/30 creator split**, cash-out by application, paid within 35 days after the month ends, minimum Mels balance (number not published). "Special Mels" cannot be cashed out.
+- Payouts (PocketGamer.biz, 2026-11-27): **$1.37M in Jan–Nov 2026** (+102% y/y). Of 426 creators paid in 2026, 153 earned > $1k and 27 earned > $10k. **The top earner made $111k in 10 months.** October was the biggest month at $158k.
+- Against: **5,000–6,000 submissions a day** with 100k+ items, so discovery is the whole game. Human moderators review every submission. The AI policy is unknown (EULA is JS-rendered and not readable here). The editor workflow (phone vs PC) is unverified. To make $3k/month we would need to be roughly top 10 of 426.
+- Fit: Lua plus 2D sprites is very AI-friendly. Cost $0, and the trend shows in sales within days. **Add-on test candidate**, not a stream, until the AI and editor rules are confirmed (read the EULA in a browser on the PC).
+
+### 157. s&box (Facepunch, Garry's Mod successor) Play Fund — LOW
+- Launched on Steam 2026-04-28 and went **free-to-play on 2026-12-15**, with an open-source renderer. The Play Fund pays by playtime ("roughly clamped individual player hours"), $100 threshold, discretionary under the EULA.
+- Fund doubled to **about $1M/year**, and creators must now **apply**. April 2026: $56.5k in Play Fund payouts vs $149.8k in Workshop sales.
+- **Facepunch demotes AI-generated thumbnails in ranking (since 2026-05-13), and Garry Newman says the policy targets "clickers, idle games, slop, UI-based games",** which are exactly the AI-easy formats. The pool is small and weighted toward the most-played games. LOW. A free-to-play player spike is the only reason to re-check in January.
+
+### 158. Highrise Studio Worlds (Pocket Worlds; Unity + Lua) — LOW-MEDIUM, a Lens+-style engagement model
+- Worlds earn **Earned Gold daily from time spent by HR+ subscribers** (the same mechanic as Snap Lens+). Requirements: rating ≥ 50% and ≥ 1 subscriber engaged per day. Rooms need 50 unique visitors and 2.5 h of playtime per day. Also in-world purchases (Payments API) and tips.
+- Cash-out at 35,000 Earned Gold through the Creator Exchange (application/acceptance needed), via Tipalti to bank or PayPal, once a month, W-9.
+- **No published rate per subscriber-minute and no gold-to-USD rate.** The split for in-world purchases conflicts between sources (90/10 vs 70/30). The audience is much smaller than Snap's.
+- Unity plus Lua is AI-codeable on the PC. Free to test. LOW-MEDIUM: test only after Snap shows its first numbers, and only if the Creator Exchange rate can be pinned down.
+- Side note: **Rec Room shut down on 2026-06-01** after Snap acquired it. Core and Crayta are also gone.
+
+### 159. ML prize competitions with AI agents (Kaggle / DrivenData / Zindi / AIcrowd / Solafune) — LOW
+- Agent-driven wins are real in 2026: an NVIDIA engineer's 3-agent team took 1st in a Kaggle playground (no cash prize), Meta's AIRA₃ placed 8th of about 4,000 with a gold medal, and an HSE team used 330 agents for gold in NeuroGolf.
+- But prize money goes to the top 1–5 only, is lumpy (payouts months after the end), and comes with code-review and licensing requirements. The big labs are now entering the same contests with agents. Smaller platforms have pools of about $10–20k per contest. Expected value is far below $3k/month and there is no compounding. LOW.
