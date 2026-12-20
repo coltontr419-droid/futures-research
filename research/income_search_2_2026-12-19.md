@@ -1812,3 +1812,7 @@ The top of the ranking is unchanged (v7 + #172).
 5. Fortnite UEFN (LOW-MEDIUM, leaning lower); Fanvue; KDP.
 - Distinct LOW-MEDIUMs: Sims 4 Marketplace (30 % share verified), Second Life. Cloud-marketplace images (#260) were measured down to LOW.
 - **#283 reliability note:** an independent review counts "three different rules in about a year, a temporary multiplier, and payout details behind a login". The multiplier cut (5x → 4x on 11-01-2026) comes from creators on Astrocade's Discord. Astrocade's own blog cited creators "earning up to $2,000 per month" (earlier 2026); TechCrunch (12-2026) says top earners make five figures. No payout-failure complaints found. Treat the rate as unstable: judge the test on plays (which can move to any pay rule) more than on $/1k.
+
+### 284. AI-music platforms' own feeds (Suno, Udio) — CLOSED (confirms #11)
+- No in-app pay-per-play for creators. Suno's "Spark" incubator has unknown amounts. Paid fan remixes (planned, 09-2026) are for label-signed artists who opt their catalogues in. Udio disabled downloads after its UMG deal. YouTube excludes fully AI tracks from subscription payouts (Suno backed the move). Closed.
+- (Pattern check after #283: no other creator platform found with a hosted MCP *plus* cash pay. Astrocade's MCP is unusual; keep watching for "publish via MCP" launches at Snap, Reddit Devvit, VIVERSE and Playgama.)
