@@ -1287,3 +1287,48 @@ Same rules as round 2. Snap is now run by the PC session; the leads below are ne
 
 ### 171. Yandex Games / Playhop (HTML5 portal, 50M+ MAU in 2025, developer revenue +75% y/y) — LOW (compliance)
 - Ads plus IAP under a unified licence. About 60% of the audience is in Russia/CIS. Payouts would come from a Russian company to a US person while Russia sanctions and banking restrictions apply. No clear terms for US developers were found. A compliance and payment-risk channel with little upside for an English-language catalogue. LOW, not pursued.
+
+### 172. Snap Spectacles Community Challenge (Snap × Lenslist, monthly) — **MEDIUM, a contest add-on that uses the same Lens Studio skill as #1**
+Source: the official T&C PDF (read in full), plus the Lenslist challenge page and winners posts. #17 winners were announced 2026-11-13, so the series is still running. The T&C says "at least nine consecutive months from 2025-04-01". The current December/January edition is not yet confirmed on the live page.
+- **Prize pool: $66,000 every month, 11 prizes.**
+  - New Lens: $14k, $10k, $6k, $4k, $2k.
+  - Lens Update: $10k, $6k, $2k.
+  - Open Source: $6k, $4k, $2k.
+  - Doubled in Jan 2026.
+- **Eligibility:**
+  - Open globally including the US. Exclusions are OFAC/EU non-cooperative lists. Age of majority.
+  - No entry fee.
+  - **Spectacles hardware is not required** (FAQ: "Yes you can, but we highly recommend to test your Lens on device"). The dev kit is $99/month with a 12-month commitment, so we won't buy it without the user's OK.
+- **Entering more than once:**
+  - Unlimited entries if "substantially different".
+  - **The Open Source prize can be won in the same month as a New Lens or Lens Update prize.**
+  - Lens Update needs "a substantial new feature" added that month, so one good lens can be re-entered monthly with real updates.
+  - Repeat winners appear in the lists. There is no repeat-win limit in the T&C.
+- **Judging (Snap judges, stage 1 is yes/no):**
+  - New Lens and Update are judged on UX, Completeness, Depth (multiple Specs features), Design & Polish, and Retentive Value.
+  - **Open Source is ⅔ code and project quality** (setup, code quality, README/docs, uniqueness) **and only ⅓ lens quality**. **It doesn't have to be published** (experimental APIs are fine).
+  - That weighting suits an AI-built, well-documented GitHub project.
+- **Steps per entry:**
+  - Publish the lens (24–48 h review).
+  - Make a demo video under 30 s.
+  - **Post the video on r/Spectacles.** A post is required, which is not "talking".
+  - Fill in the form (name, email, Snapchat username, country).
+- **Rules to respect:**
+  - §5.9(a) "your own original work, solely created by you". There is no AI clause, and recent winners use GenAI features.
+  - Not previously published or commercially exploited.
+  - No brands or trademarks. English materials.
+  - Snap gets a non-exclusive licence, and the IP stays with the creator.
+- **Payment:**
+  - Within **90 days** of the announcement, after an Awardee Agreement (DocuSign) and ID/role verification.
+  - Bank transfer. The organizer is in Poland.
+  - **10% Polish flat withholding** unless an IRS residence certificate (Form 6166, $85) is filed within 45 days, in which case the US–Poland treaty applies.
+- **Unknown:** entries per month (never published). The field is the small Spectacles dev community; winners are mostly small studios and indie AR devs.
+- **Fit:**
+  - Uses Lens Studio and its built-in MCP (#170) on the PC, which the Snap stream already uses.
+  - A realistic target is **Open Source 2nd/3rd ($2–4k)** plus occasional Lens Update placings.
+  - About 6–10 human hours per month for review, video capture and posting.
+  - The risk is UX polish judged without a device.
+- **Timing vs rules:**
+  - The trend shows at the first announcement, about 3–7 weeks after submitting.
+  - Cash arrives within 90 days after that, slower than "$ by day 30". The user accepted that results can take longer than 30 days.
+- **Action (needs the user's OK; nothing created):** let the PC session try one Open Source Specs lens in January (submissions close at month end, judging early February, winners around 02-15/20).
