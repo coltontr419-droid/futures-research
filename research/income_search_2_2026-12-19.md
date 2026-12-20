@@ -1985,3 +1985,4 @@ The top of the ranking is unchanged (v7 + #172).
 5. **Fortnite UEFN** (LOW-MEDIUM, slightly worse for 2027: the in-island share drops to 50 % on 02-01-2027 and new custom-outfit islands lose engagement pay). **Fanvue, KDP** unchanged.
 - **Small extra:** Cantina Character Studio (#299). Each AI character needs its own new TikTok/IG account; the base ceiling is ≈ $225–675/mo.
 - **WATCH list now:** Claude Explore (#296), Meta Pocket, Sekai, ChatGPT Apps monetization, Samsung Themes window, Cuttle 2027 window (needs a laser), Spectacles January, Reddit 2027, GTA VI, inZOI, Alexa+, YouTube Playables, TikTok Minis.
+- **#315 Other AR platforms (8th Wall / Niantic Studio, Zappar).** 8th Wall went **free and open source with its hosted services shut down** (2026). It is a tool, not a paid pool, so there are no creator payouts. Meta Spark closed in 2025. Snap (#1) and TikTok Effect House (#?, AI effects not eligible) remain the only AR engagement pools. **CLOSED.**
