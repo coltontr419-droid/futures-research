@@ -1389,3 +1389,8 @@ Source: the official T&C PDF (read in full), plus the Lenslist challenge page an
 - **Epic Games Store mobile self-publishing** (planned for Aug 2026; 88/12, or 0% with third-party payments; Web Shops keep 100% of the first $1M). Only about 30M mobile store downloads by March 2026, mostly for Fortnite, so there is no audience for indie apps. LOW.
 - **mod.io Marketplace (paid mods in console/PC games)**: **invitation-only**, and each studio gates creators (Partner Program). Creators get **20–40% of a UGC sale** after processor, studio and mod.io cuts. LOW.
 - **Overwolf (#94)**: the $400M for 2026 is mostly Tebex servers plus CurseForge mods. The app-developer share is unpublished. #94 stays MEDIUM-LOW. The PC removes the hardware block, but approval plus QA kills the 1–2 week trend, and big incumbents own the popular games.
+
+### 30 (re-check 12-19 late): Mass AI podcasts — downgrade MEDIUM-LOW → **LOW**
+- Policies: Apple guideline 1.11 allows AI audio with prominent disclosure. Spotify has no AI-disclosure rule but bans impersonation (May 2026) and added Verified badges, which favour humans. Quartz (May 2026): "podslop" is flooding both directories, so supply is exploding.
+- Money gates: the **Podbean Ads Marketplace needs ≥ 1,000 downloads per show in the last 30 days** (US only, 70% of net, audio only). Acast's dashboard Marketplace has no published split or CPM for small shows.
+- Inception Point's network averages about 69 listens per episode across 5k shows and makes money through its own ad sales. A newcomer spread over many small shows would sit under the per-show threshold. The model only works at network scale with its own ad sales, which means talking to people. LOW.
