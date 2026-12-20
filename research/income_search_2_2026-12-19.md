@@ -2520,3 +2520,12 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - TikTok Shop: 12 % at $10k *revenue* (needs on-camera content or affiliates; dropship-adjacent). Excluded.
 - Niche content sites: ≈ 1.5 %. Faceless YouTube: < 1 % (9 % reach $1k). Micro-SaaS: < 1 %. Patreon newcomers: < 1 %.
 - **Structural read:** the routes where *many* ordinary people reach $10k/mo are client services (agencies, freelance dev, consulting, sales), on-camera creator businesses, paid-ads-driven commerce, or capital-heavy resale. Our four standing limits (no talking, no face/voice, no ads, AI-automated) remove exactly those. Among what's left, nothing measured shows a double-digit $10k share for new entrants. Search continues, but any route that clears the bar will likely need one of these limits relaxed.
+
+## Round 6b (12-20 late): user relaxed "no talking" to **text-only client contact** (user may text and email; not 100 % AI). Still no calls/face/voice, no ads, laptop, $100/wk.
+### 371. Text-only freelancing on Upwork — measured $10k share
+- MBO 2026 (secondary write-up): **5.8M US independents earn $100k+/yr** (≈ 8 % of 74.9M). So "many reach six figures" does exist in services, but mostly among experienced professionals.
+- **upworkmrr.com** (daily rebuild from public Upwork earnings, read 12-20):
+  - **US "AI Automation":** only **3 freelancers ≥ $10k/mo** (Virgil N. $22k at $150/hr, Taiwo S. $16k, Richard A. $15k). #10 earns $3.1k; 41 tracked; median profile rate ≈ $64/hr.
+  - **"Started in 2026":** **24,100 freelancers got a first client in 2026; ≈ 85 are at $10k+/mo → ≈ 0.35 %.** Those 85 are mostly senior pros (consultants, directors, ex-McKinsey/Stripe/Edelman, solutions architects, senior full-stack devs). A few AI-build profiles do appear: Full-Stack AI Engineer (Claude/RAG/MCP) $26k; Rapid AI App Prototype/MVPs $17k; AI Systems & Automation Architect (Claude, n8n) $15k.
+  - Upwork posted rates for AI automation: median $29.50/hr, 90th percentile $60 (Upwatcher 05-2026).
+- **Read:** marketplace freelancing doesn't pass "many reach $10k" for a newcomer (≈ 0.35 %), and the winners sell seniority. At 14 h/wk, $10k/mo needs ≈ $165/hr effective, which only fixed-price, AI-leveraged builds could approach.
