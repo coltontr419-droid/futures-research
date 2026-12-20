@@ -1457,3 +1457,12 @@ The top of the ranking is unchanged (v7 + #172).
 ### 198. Selling footage or images for AI training (Troveo, Wirestock) — LOW
 - Troveo: $20M+ paid to content owners (05-2026; its page says $50M+ and 7M+ hours). One creator reported ≈ $33 per hour of footage; payout 4–5 months after a licence; buyers want ≈ 500+ hours of real niche footage. Wirestock: cents per item in bulk, up to $15–20 for specific requests; 20× YoY growth in payouts (company claim).
 - AI labs want real, non-synthetic capture, so AI generation doesn't help. We'd have to film hundreds of hours (phone or drone, no face). Slow, labour-bound, and no trend in 1–2 weeks. LOW.
+
+### 199. MSN Partner Hub (syndicated articles, ad revenue share) — LOW
+- The ad share on full articles is automatic for partners, with monthly statements. But onboarding is by application for established publishers, and the MSN AI content policy bans unreviewed AI-generated content and AI rewrites (AI-assisted only, with disclosure). The Microsoft Publisher Content Marketplace (AI licensing, 02-2026) is for big publishers via an interest form. Gated and anti-AI.
+
+### 200. WhatsApp Channel subscriptions — LOW
+- Announced 06-2025 (a monthly fee inside a range, probably through Meta Pay) and rolled out gradually; no US availability, revenue-share terms or earnings data found by 12-2026. It also needs a large channel following first, so it's an audience play with no discovery edge.
+
+### 201. Hotmart / LatAm digital-product markets (Spanish/Portuguese AI ebooks) — LOW
+- 9.9 % + $1 per sale; company claims 200k creators, 35M buyers, 188 countries, and foreign creators can sell. Sales are affiliate-driven (#177: the vendor side is chicken-and-egg), and buyers come from paid ads and Instagram funnels, which are excluded. No organic marketplace discovery.
