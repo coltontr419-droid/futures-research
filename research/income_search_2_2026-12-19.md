@@ -2248,3 +2248,19 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 ### 340. OpenClaw ClawHub skill marketplace (paid agent skills) — LOW
 - ClawHub is the public skill registry for the open-source OpenClaw agent. Third-party guides say **about 95% of skills are free**; the best paid skills earn "$100–1,000/month" (unsourced); prices are $5–200. The fee terms conflict across sources, and 341 malicious skills were reported ("ClawHavoc"), which hurts trust in paid installs. Same verdict as #193 (paid skill marketplaces): LOW.
 - (#5 Facebook Content Monetization, deeper re-screen 12-20, laptop angle: automated text and AI-image Page posts through the Graph API) **Still LOW.** It pays on Reels, photos, text posts and stories by qualified views (≥ 5 s, repeats excluded), and the dashboard has shown an "Earnings Rate per 1k qualified views" since 03-18-2026. But (a) entry is still **invite-only** with no rate card (third-party thresholds conflict); (b) third-party RPM estimates span $0.02–10 per 1k, with no disclosed sample; (c) Meta's 2026 originality rules call the "AI does 90%, you walk away" model the fastest way to lose reach and monetization; unlabeled AI content loses recommendations; and penalties hit "all posts from that account". The 06-2026 Oversight Board found enforcement inconsistent. Fully automated faceless pages are exactly what's targeted.
+
+### 341. Atlassian Connect sunset: replace orphaned Connect apps with Forge copies (#52 re-test with live Marketplace data, 12-20) — stays MEDIUM-LOW; the copy strategy failed the data test
+- **Setup:** Connect apps can't ship updates since 03-2026; Connect end of support is **01-31-2027** (moved from 12-2026). Customers now see a "This app might stop working soon" banner. Forge is laptop-friendly (Node CLI) and the fee is 0% up to $1M.
+- **Data pull** (public Marketplace REST API `rest/2/addons?hosting=cloud&withVersion=true`, all 8,619 cloud apps; `deployment.connect` flag):
+  - **827 apps are still on Connect** (148k installs).
+  - **371 of them are paid through Atlassian, with 28.9k installs**, a real stranded-demand pool.
+  - There are 7,792 Forge apps.
+- **The test that matters:** for each big orphaned paid Connect app, do new Forge look-alikes win its customers?
+  - **CQL Search** (954 installs, Connect): **five Forge copies have 0–2 installs each** (Kitefold, SolutionApps, Upgrade Solutions, Tomáš Buchta, TELCOMA).
+  - **RTL for Confluence** (245): four Forge copies at 1–4 installs.
+  - **Icons for Confluence** (221): Forge copies at 1–6.
+  - **Questions & Answers** (640): new Forge copies at 2–3, while Atlassian's own "Questions for Confluence" has 3,547.
+  - **Simple PDF Export** (184): the Forge copy has 6, and the established Better PDF Exporter has 4,031.
+  - **Google Drive & Docs** (2,680): established Forge rivals (ikuTeam, about 1.5k each) already exist; the AI-micro-vendor copies (Apps+) have 18–84.
+- **Read:** customers aren't leaving working Connect apps before they break, and when they do switch they pick established vendors with reviews (hundreds of reviews and thousands of installs). A swarm of AI-built copies already exists in almost every gap and sits at about 0 installs. That's the same pattern as #52's "median new paid app = 1 install".
+- Verdict: no window advantage for a newcomer. #52 stays MEDIUM-LOW (slow, review-driven B2B). A useful negative result: **copying an orphaned app isn't enough; reviews and vendor trust decide.**
