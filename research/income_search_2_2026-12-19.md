@@ -1638,3 +1638,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 244. Search-monetised new-tab / search extensions (Bing or Yahoo search feeds via System1/Perion-type partners) — CLOSED
 - The CWS rules are tightening: from 08-01-2026 the single-purpose data rule (collect only what's strictly necessary, disclosed); the 2025 affiliate-ads policy (affiliate links only on user action with a real benefit); search-settings hijacks are a classic removal reason. Search-feed partners want paid user acquisition, and the whole category is the adware grey zone the store polices hardest. Ban risk is high; it fails the "nothing that gets you banned" spirit of the user's rules. Closed.
+
+### 245. Meta AI Studio custom AIs — CLOSED (no payouts)
+- Creators can build chatbots that run across Instagram, Messenger, WhatsApp and the web, but there's no payout mechanism. Meta's money programmes stay tied to Reels and followers ("Creator fast track" pays $1–3k/mo, but only to accounts with 100k+ followers elsewhere), and the 2026 Creator Studio app is analytics only. Same as Character.AI (no cash-out).
