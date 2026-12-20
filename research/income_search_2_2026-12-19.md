@@ -1481,3 +1481,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 205. Darwinex Zero / DarwinIA — CLOSED (prop-firm category)
 - Monthly notional allocations (SILVER €30k, GOLD €50k) with a 15 % performance fee on high-water-mark returns, for a subscription. Review sites list it under prop-trading firms, and it works like one (notional capital, a rating formula). That falls under the user's ban on prop firms; US eligibility is also unconfirmed.
+
+### 206. Smart-glasses apps (Meta Ray-Ban Display SDK, Android XR) — LOW, WATCH 2027
+- Meta's developer preview (05-2026) has native iOS/Android and web app routes to the in-lens display, with curated submissions shown in the Meta AI app's Explore tab. No paid apps, ad inventory or revenue share has been announced; the grants are US-only "tech for good". The screen model was ≈ 1 % of 2025 smart-glasses shipments, so the install base is tiny. Android XR: no store or monetization terms found. A first-mover position with no money yet → WATCH for a store or monetization launch.
