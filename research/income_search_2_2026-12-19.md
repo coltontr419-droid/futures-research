@@ -1963,3 +1963,4 @@ The top of the ranking is unchanged (v7 + #172).
   - No outright AI-music ban was found. Since 04-2026 there is ACRCloud derivative-work detection (aimed at speed- or pitch-shifted copies) and photo-ID verification for uploaders. TikTok and UMG renewed their deal to remove unauthorized AI music.
   - No per-use rates are published. TikTok's per-use payments are known to be tiny, and getting a sound to trend needs creator adoption (audience and marketing).
   - Same family as #11 AI music streaming. **LOW.**
+- (re-check #293 Gamealia, 12-20) The ModDB company listing now says **60 % ad share, 70 % for launch partners until 06-30-2027, 100 % on traffic the developer brings via their own link**, no exclusivity, paid monthly. It also lists **no games published yet**, and there is still no evidence that ads are live. Still an outlet-only WATCH. The other watch items (Minit, Sekai, Godot paid assets) had no new results.
