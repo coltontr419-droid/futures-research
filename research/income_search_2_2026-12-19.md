@@ -2274,3 +2274,11 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - The public plugins API (`browse=new`) shows **17,500 new plugins added 07-11 → 12-20-2026, about 115 a day** (it was 500 a week in 03-2026).
 - Active installs today: **85% have 0; 13% under 100; 256 (1.5%) at 100–999; 27 (0.15%) at 1k+.** Almost every 1k+ plugin belongs to an established vendor or brand (WordPress.org's own MCP adapter, Softaculous, WP All Import, RunCloud, WPDevelop, Automattic, Neil Patel). Several winners are **MCP/AI connectors**, a trend the big vendors captured first.
 - A freemium plugin needs about 10k+ actives to make $3k/mo at 1–3% conversion. A newcomer's odds are about 0.15% per plugin for even 1k actives. LOW.
+
+### 344. KDP AI genre fiction (#6/#24) re-read for base rates, laptop-doable — stays MEDIUM, not MEDIUM-HIGH
+- arXiv 2607.20349, supplement tables:
+  - **Launch-window revenue per selling title** (pre-orders + 90 days, gross consumer spend), 2025 cohort: all books mean **$17,312**, median **$5,235**; substantial-AI mean **$11,576** (2026 partial: $11,487).
+  - The top 15 AI-heavy author identities earned $8.8M of $25.5M of AI-heavy revenue (34.7 %, Gini 0.48 on output). 8 of those 15 made more than $400k within 12 months.
+- **Why this is not a base rate:** the frame was titles in a Big Five publisher's panel of about 500k tracked ASINs that ranked under 1.5M at least once. A median of $5k in 90 days is far above typical KDP outcomes, so the sample is already conditioned on traction. The study shows that AI-heavy books *can* reach scale and take about 19 % of Top-25 slots (2026 Q1). It does **not** show what share of new AI catalogues get there.
+- The binding constraint is unchanged: **2 new titles per format per week** (since 09-21-2026). That rules out Coral-Hart-style volume, and read-through on series becomes the lever.
+- Laptop fit is full (text, plus covers from an image API or code), so KDP is the strongest *laptop* item among the earlier screens, but its odds are not measured. Stays MEDIUM.
