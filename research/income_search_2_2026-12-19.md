@@ -1450,3 +1450,10 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 196. Threads bonus program — CLOSED
 - It was invite-only, and Meta quietly ended it (Engadget: payments stopped around late April). Nothing to join.
+
+### 197. UGC-for-brands marketplaces (Billo, Insense, JoinBrands, Collabstr) — CLOSED
+- Pay is $50–500 per video, but these are briefs from brands (talking to people) and almost always show a human face or hands with the product. The AI-actor side (Arcads, $5–15M ARR est.) is the tool vendor, not a seller marketplace. Fails the people and face rules.
+
+### 198. Selling footage or images for AI training (Troveo, Wirestock) — LOW
+- Troveo: $20M+ paid to content owners (05-2026; its page says $50M+ and 7M+ hours). One creator reported ≈ $33 per hour of footage; payout 4–5 months after a licence; buyers want ≈ 500+ hours of real niche footage. Wirestock: cents per item in bulk, up to $15–20 for specific requests; 20× YoY growth in payouts (company claim).
+- AI labs want real, non-synthetic capture, so AI generation doesn't help. We'd have to film hundreds of hours (phone or drone, no face). Slow, labour-bound, and no trend in 1–2 weeks. LOW.
