@@ -1834,3 +1834,5 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 288. Dashtoon (AI comic studio + reader app) — LOW
 - The "Studio Creator's Program" is by application, with a free Studio Pro upgrade, promotion and a success manager. Monetisation happens in the Dashtoon reader app, with **no published split or earnings data**. Writer Beware flagged contract terms (an Authors Program that licenses existing books). It's a small reader app ($5M seed, 2023) in a webcomic market where AI comics face reader backlash (#webtoon note). LOW.
+- (#97 re-check, 12-20) TikTok Minis: still "**only available to approved partners**", in Japan and the US. US launch needs business verification, an industry qualification and US launch approval (third-party guide: USDS TPRM review, 15–30 business days). Money comes from in-app ads (incl. rewarded video) and IAP via invoiced settlement. Gated, and it needs a business. Still WATCH-LOW.
+- (#283 note) Astrocade's ToS bans scraping, so its play distribution was **not** measured by crawling. Use the in-app analytics after joining.
