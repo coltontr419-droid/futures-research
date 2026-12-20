@@ -2047,3 +2047,9 @@ The top of the ranking is unchanged (v7 + #172).
 - **#321 Rune** (multiplayer HTML5 games in the Rune app; 10M+ installs; JS SDK, `npx rune upload`, 2–3 day review; developers keep control). The **creator fund is metric-based but tiny.** It is credits at 10,000 per USD: a US next-day return is worth ≈ $0.0035, a share ≈ $0.04 and an hour played ≈ $0.0005. You need 100+ hours/month and a 5 % return rate to apply. Minimum payout $10 (rolls over). No ads or IAP yet, and the 5× launch boost ended 03-2025. $3.3k/mo would need ≈ 80k+ shares/month. It is buildable by an agent, but **LOW.**
 - **#322 Verse8** (AI-native multiplayer game platform; 3.5M MAU; 5k creators made 25k games; $5M seed from Story Foundation, NEXPACE and others). Monetization is IAP and **crypto IP royalties via Story Protocol** (Azuki/Moonbirds NFT IPs, splits between creator, NFT holder and IP owner). No per-play pool and no published shares. Close to the crypto/NFT ecosystem. **LOW.**
 - Also seen: Kinetix $1M AI-UGC fund (selective developer grants), SPARQ (founder's op-ed claim of 70 %, unverified), ChainCraft (AI multiplayer builder, no pay terms). None is a pool. Decentraland's $30k beta (#167) ends 12-31.
+- **#323 AI interactive-story platforms with creator pay** (Hidden Door, Isekai Zero, Character.AI microdramas, AI Dungeon).
+  - Hidden Door: revenue shares with *licensed writers and IP holders* (curated deals, not open), and the service is still free during launch.
+  - Isekai: creators earn only on *paid* plays, at 25 % of a 30 % markup on the base cost, i.e. ≈ 7.5 % of spend.
+  - Character.AI: microdrama creator tools are only planned.
+  - AI Dungeon: no creator pay.
+  - Shares are tiny or gated, players pay per generation, and every app has its own AI generator, so the platform itself is the AI factory. **LOW.**
