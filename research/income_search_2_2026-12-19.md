@@ -1847,3 +1847,6 @@ The top of the ranking is unchanged (v7 + #172).
 - **Headline: #283 Astrocade → MEDIUM** (per-play cash for US creators + an official Claude Code MCP, launched 10-12-2026). Ranking v9 puts it #2 behind Snap.
 - Also new: #285 game-feed WATCH (Minit Games closed beta, Sekai with no pay yet); #289 GameSnacks as a 40 % ad-share outlet; the Etsy AI-pattern/instructions ban (10-22-2026) hurts the Etsy digital routes.
 - Closed this stretch: Quora/HubPages/Hive, overlays, craft patterns, CMS stores, Vidu/Kling, federal prizes, Live365, cTrader, Wattpad/Inkitt, Suno/Udio feeds, vibe-coding marketplaces, Episode/Chapters, Dashtoon.
+
+### 290. Amazon Kids+ / Fire tablet apps — CLOSED
+- No developer engagement pool for Kids+ found (it's a family subscription; Amazon curates content partners). Appstore Small Business Accelerator: 80/20 under $1M. But the Amazon Appstore closed on non-Fire Android in 08-2025, so the audience is Fire devices only. Kids apps add COPPA work and curation. Closed.
