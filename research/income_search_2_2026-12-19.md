@@ -1675,3 +1675,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 253. Genies (AI avatars / "Parties") — CLOSED
 - "Earn from Party Platforms" appears on the site with no terms or amounts. Access is partnership-led for brands and IP owners (MLB Players, WEBTOON in early 2026), not self-serve. Nothing to join.
+
+### 254. ComfyUI workflow marketplaces (paid per run) — LOW
+- Civitai pays 25 % of each generation's charge to the creators of the resources used, from a shared pool (≈ 0.5 Buzz per generation per resource; the whole Civitai creator pool was ≈ $27k/mo, #145). ComfyUI itself ($500M valuation, 04-2026) earns on API margins and runs only a referral affiliate programme; a node marketplace is speculation. No RunningHub or RunComfy creator terms found. Tiny pools; LOW.
