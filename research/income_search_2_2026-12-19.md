@@ -2037,3 +2037,10 @@ The top of the ranking is unchanged (v7 + #172).
   - **Godot Asset Store:** still **free assets only**. Paid assets come after the 4.7/4.8 quality goals, rolling out to a select group first. No fee terms yet.
   - **Sekai:** still **no creator monetization**. The CEO is "not currently focused on monetization". It has 15M+ mini-apps and ≈ 200k new per day, which is extreme flooding even before pay exists.
   - Both unchanged: WATCH-LOW.
+- (#283 official algorithm doc, Astrocade's public Notion "Astrocade UGC Algorithm: How Games Are Reviewed, Tested, and Promoted")
+  1. **Manual review** of every game: it must work on mobile and desktop, core gameplay must function, and it must meet safety and content rules.
+  2. **Initial test** with a small player group plus Playtest sections. Key metrics: **play duration, click-through rate (CTR)** and engagement signals.
+  3. **Scaled distribution** to the TikTok-style feed and the New section for strong performers.
+  4. **Featured / Top Picks** for games that clear a higher bar.
+  - The earn threshold is confirmed as 100k significant plays in the **last 30 days** (blog).
+  - **New test requirement:** **CTR matters, so cover art and title are a ranking input.** Each game needs a strong thumbnail and title; generate 2–3 cover variants and keep the best (if the MCP lets us edit covers). It also has to work on desktop, not only phones.
