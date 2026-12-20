@@ -2292,3 +2292,11 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - **Opera MiniPay Mini Apps** (Celo; incentive programme 04-2026): up to $1M in CELO and grants, paid for real **on-chain transaction activity**, plus a $5k monthly prize pool. There are only about 50 Mini Apps live across 15M+ wallets. The apps that win are local fintech (bill pay, airtime, commerce) in African and emerging markets, which need business operations and local partners, not AI content. LOW.
 - **Creator / content coins** (Zora content coins, pump.fun creator fees): the creator earns a share of the speculative trading volume on its own token. Pay depends on speculators, and launching coins around AI posts raises honesty and regulatory problems. LOW; not pursued on ethics grounds.
 - **Immunefi web3 bug bounties with an AI agent:** the Safe Harbor terms list "AI-generated/automated scanner bug reports" as prohibited conduct (a ban offence since 12-2022). Report submissions rose 136 % YoY in Jan–Sep 2026, which is an AI flood, and Immunefi added duplicate pre-checks. Same picture as #2/#41. LOW.
+
+### 347. Own-site micro-SaaS / AI tools, sold direct (data test on TrustMRR's Stripe-verified listings) — LOW
+- TrustMRR lists about 14.3k startups whose revenue is verified through Stripe and similar providers. I fetched a random sample of about 160 startup pages, politely at about 1 page per 1–2 s.
+  - **All listings:** median $0 last-30-day revenue; 53 % at $0; 10 % ≥ $1k; 5 % ≥ $3.3k.
+  - **Founded 2026 (n ≈ 78):** median $0; 59 % at $0; **3 % ≥ $1k; ≈ 1 % ≥ $3.3k.** Founded since 06-2026 (n ≈ 36): none ≥ $1k.
+  - Owners list on TrustMRR by choice, which favours products with revenue, so the true base rate is lower.
+- The young winners on its leaderboards (AI photo apps at $70k, Whop prediction tools, a KDP book studio at $22k, faceless-reel generators at $20k) grow through paid UGC/ads, an existing audience, or affiliate armies. Those channels are excluded or slow for us.
+- Confirms #9/#414 "micro-SaaS via SEO is broken". LOW.
