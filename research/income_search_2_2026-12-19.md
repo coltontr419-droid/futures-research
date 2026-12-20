@@ -1569,3 +1569,8 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 228. Prime Video Direct / Amazon GenAI Creators' Fund (AI films and series) — LOW
 - PVD's per-hour royalty (once $0.15/hr US) has been cut repeatedly (Digiday), and PVD stopped taking most unsolicited shorts and non-fiction years ago. Amazon MGM + AWS's **GenAI Creators' Fund** (05-2026) greenlit three AI-animated series for Prime Video, but these are commissioned projects with studios on Amazon's own tools (pitch-based and people-facing), with no open intake. Filmhub: no AI rule or 2026 data found. Same verdict as FAST/Tubi (#151).
+
+### 229. The Sims 4 Marketplace / Maker Program (paid custom content, launched 03-17-2026) — LOW-MEDIUM, craft-bound
+- A new official pool: in-game Marketplace on PC/Mac (03-2026) and consoles (04-16-2026); makers price their own Maker Packs (sold for Moola) and keep creative ownership. Creators reportedly get 30 % (blog; no EA source). **600k+ unique Maker Pack downloads** by 06-2026. Sims CC is a proven paid niche (big Patreon CC creators).
+- Entry: apply at 18+ with good English, pass a technical test (two assets), human review of all content; content sold elsewhere can't also be in the programme (exclusive per item).
+- Against: CAS clothing and Build/Buy objects mean Blender meshes plus Sims4Studio, and AI 3D is weak (#217 data). The Sims community is strongly anti-AI (CurseForge and Patreon backlash). No earnings data; a 30 % split; EA review times unknown. A distinct, new pool worth a WATCH if the user enjoys 3D modelling (Roblox experience helps), but not AI-automated. Trend: possible in ≈ 3–6 weeks (application → test → first pack).
