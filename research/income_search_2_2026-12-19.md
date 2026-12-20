@@ -1649,3 +1649,6 @@ The top of the ranking is unchanged (v7 + #172).
 - Publishers earn 50 % royalties (65 % on the higher tier; **80 % for three months on themed or priority-destination tours published by 03-31-2027**); the publisher keeps all rights; tours stay live 36+ months. AI script, voiceover or translation is allowed **with an "AI" label** (VoiceMap markets itself as "curiously human" with Stephen Fry and Dan Snow, so labelled tours are likely de-ranked).
 - Against: tours are GPS-timed routes, so quality needs walking the route; buyers are tourists paying ≈ $5–10; the whole marketplace is small (top tours sell hundreds a year). Tiny pool and slow; a labelled AI tour starts at a disadvantage. LOW.
 - (#247 add) GPSmyCity (converts travel blog posts into in-app walking-tour articles; the split is unpublished; exclusive app rights): the **whole app grosses ≈ $40k/mo** (Apptopia estimate), so the author pool is a fraction of that. Too small. LOW, same bucket as VoiceMap.
+
+### 248. Fourthwall / Stan / Sellfy creator storefronts — CLOSED (no discovery)
+- 5 % (or 0 % on Pro) on digital products, but **zero marketplace discovery**: every sale needs traffic we drive ourselves. Gumroad Discover (30 % fee) was already screened (#83: no organic discovery in practice). Storefronts are tools, not income sources; they only matter once an audience exists (e.g. Fanvue funnels).
