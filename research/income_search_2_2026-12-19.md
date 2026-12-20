@@ -2433,3 +2433,6 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - **Leanpub Reader Memberships:** a shared revenue pool for opted-in authors (since 2022, now credit-based). Leanpub's reader base is small, so the pool is tiny. LOW.
 - **Lovable/v0/Bolt template shops** (StarterHub and similar third-party sites; Replit Cycles take rate): small third-party marketplaces with no official revenue share. Same as #286. LOW.
 - **Studypool/Course Hero-style study uploads:** covered by #227, plus academic-integrity risk. LOW.
+- (#350 add, K-lytics via Author Media / PublishDrive, 2026) **Cozy fantasy has the best sales-to-competition ratio, 23.1** (nearly double the next niche), and fantasy overall has the strongest average sales rank K-lytics has recorded. Cozy fantasy and LitRPG are the 2026 "hottest" niches. Christmas romance earns ≈ 84 % of royalties from KU.
+  - **Flood warning:** K-lytics estimates **62 % of new paranormal-romance titles in 09-2026 were "likely junk AI books"**.
+  - **For a KDP test:** cozy fantasy or LitRPG series, not paranormal romance. KDP stays MEDIUM (unchanged).
