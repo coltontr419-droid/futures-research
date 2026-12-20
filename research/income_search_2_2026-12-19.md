@@ -2427,3 +2427,9 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 - **Demand is shrinking too:** developers report App Store traffic and installs **falling since 05–07-2026** as **Sidekick** (Shopify's AI) replaces app discovery and merchants vibe-code their own custom apps. One once-popular app went from 20+ installs a day to none in 6 days.
 - My own random sample was stopped early once the census turned up. Only 9 pages parsed (launched 2023–2026), and all 9 had 0 reviews. The sample is too small to weigh, but it is consistent with the census.
 - Supply is exploding while discovery is collapsing. LOW.
+
+### 360. Quick batch 8 — text-course and tech-book platforms, vibe-coding template shops — LOW
+- **Educative.io** (text-based interactive courses): you apply through an author form and then work with an "Author Representative" and a success coordinator, which means people-facing onboarding. The royalty rate isn't published; payout is monthly on the 15th. Educative now also generates courses with AI itself. LOW.
+- **Leanpub Reader Memberships:** a shared revenue pool for opted-in authors (since 2022, now credit-based). Leanpub's reader base is small, so the pool is tiny. LOW.
+- **Lovable/v0/Bolt template shops** (StarterHub and similar third-party sites; Replit Cycles take rate): small third-party marketplaces with no official revenue share. Same as #286. LOW.
+- **Studypool/Course Hero-style study uploads:** covered by #227, plus academic-integrity risk. LOW.
