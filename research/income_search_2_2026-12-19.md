@@ -2173,3 +2173,7 @@ Each concept lists: title, hook (cover and title line), core loop, guaranteed fi
 - **Astrocade:** a $60M B-1 (12-09) makes a near-term pay cut less likely. Sizing: $3.3k/mo ≈ a top-20 creator, so it's one stacked source, not a whole $3.3k on its own. The week-1 concept sheet is written, so work can start the day the user approves.
 - **Snap:** the official doc re-check confirms no application is needed, the quotas are 10 a month free and 150 with Lens+, and the new detail that an Exclusive lens with no subscriber action within 30 days goes free.
 - **Ranking v10 unchanged.**
+- (watch re-checks, 12-20 late)
+  - **Spectacles Community Challenge:** the last one confirmed is #13 (05-2026, winners 06-30), monthly, up to $5k. No Dec 2026 or Jan 2027 edition found. Unchanged.
+  - **Claude Explore:** a beta on web and desktop since 12-09; the public page shows Anthropic staff and invited creators; not available in the EU or UK. The only creator perk is a reserved username (Ultra tier). No revenue share; uxplanet's revenue-share idea is speculation. Unchanged, WATCH.
+  - **ChatGPT Apps:** digital goods, subscriptions and in-app services are still not allowed; link-outs only for physical goods; "exploring additional monetization options over time". Unchanged, WATCH.
