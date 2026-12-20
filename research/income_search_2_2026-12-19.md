@@ -1194,3 +1194,20 @@ Same rules as round 2. Snap is now run by the PC session; the leads below are ne
 ### 159. ML prize competitions with AI agents (Kaggle / DrivenData / Zindi / AIcrowd / Solafune) — LOW
 - Agent-driven wins are real in 2026: an NVIDIA engineer's 3-agent team took 1st in a Kaggle playground (no cash prize), Meta's AIRA₃ placed 8th of about 4,000 with a gold medal, and an HSE team used 330 agents for gold in NeuroGolf.
 - But prize money goes to the top 1–5 only, is lumpy (payouts months after the end), and comes with code-review and licensing requirements. The big labs are now entering the same contests with agents. Smaller platforms have pools of about $10–20k per contest. Expected value is far below $3k/month and there is no compounding. LOW.
+
+### 160. CapCut US Template Creator Program — LOW
+- US-only. Earnings are "based on how often your templates are used and exported", plus boost and cash-reward pools for Elite (level 5+). An "AI Template Program" is open to Level 3+.
+- The creator terms (2026-01-22) say incentives are discretionary, under "separate terms", with "no minimum guarantee". **No public rate or pool size.** Music rights are not licensed to creators. Templates are hand-edited in the CapCut GUI around TikTok trends, so they are hard to automate. LOW.
+
+### 161. OEM phone theme stores (Xiaomi HyperOS, OPPO/realme ColorOS, vivo) — LOW
+- Paid themes exist, but there is no public international designer revenue programme for 2026. Xiaomi tightened theme moderation in July 2026 (no changes to key UI elements). Samsung (#100) already covers this space and is curated. LOW.
+
+### 162. Lemon8 — LOW
+- No open creator fund. The paid programme is invite-only, and brand deals are the real income. US operations moved to the TikTok USDS JV on 2026-01-22. LOW.
+
+### 163. Non-exclusive game licensing (Prodigy flat fees, Coolmath, Arkadium) and Google Play Pass — LOW-MEDIUM add-on to #1, needs a separate game set from Poki
+- **Prodigy Education** (10M+ students a month, 90k schools): **guaranteed flat fee, non-exclusive** ("exclusively for the Prodigy platform, and that's it"). Unity only (they port to WebGL). Ages 6–13. Must run on a 4 GB Celeron Chromebook. Self-serve form, then a contract by email, live in 4–10 weeks. The fee amount is not published.
+- **Coolmath Games**: non-exclusive licensing per staff posts (games@coolmath.com), via a developer-portal form. Terms are unpublished, and its 2026 jam has closed.
+- **Arkadium** (MSN, USA Today, El País game sections): 30% revenue share plus dev support, **but an exclusivity period is required** and onboarding runs through a "Game Producer". Conflicts with the Poki exclusive, so only for games not sent to Poki.
+- **Google Play Pass**: a royalty from an engagement algorithm for subscriber use. Opt-in in Play Console, curated. A wrapped HTML5/Unity game is possible. Needs a $25 dev account and Google's 12-tester, 14-day closed-test rule for new personal accounts.
+- Read: a "sell the same small game N times, non-exclusively" path. Flat fees for simple games are typically a few hundred dollars up to about $5k (third-party estimate). It does not scale to $10k/month alone. Its value is converting games that fail on Snap or Poki into one-off cash. The email exchanges count as text contact, which the rules allow.
