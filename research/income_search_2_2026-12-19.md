@@ -1717,3 +1717,9 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 265. Adult / companion chatbot platforms (SpicyChat, CrushOn, Joyland) — CLOSED
 - No creator payout programme found for any of them, in addition to the earlier Talkie/PolyBuzz/Linky check (#168 area). One small story-chat site (0z.chat, 11-2026) offers a 10–30 % revenue share on character stories; it's tiny and unverified. Closed.
+
+### 266. Printable murder-mystery / party-game kits (Etsy digital) — LOW
+- Live listings (12-20) show a crowded category: Christmas, Halloween, Regency, 1920s and "Traitors"-style kits at ≈ $2–45, many on permanent sale. Shops have had thousands of sales since 2016 (GuiltyGames 3,980). Many sellers already disclose AI text and art. A buyer review says they chose a kit because it "didn't look AI-generated", so AI look counts against you. Demand also spikes around holidays (seasonal), and Etsy reach leans on its ads. Same flood as other Etsy digital goods. LOW.
+
+### 267. Chessable / chess-course platforms — LOW
+- Courses are quality-checked by Chessable and paid by commission. Authorship relies on chess credibility (titled players, contest winners; the 2024 contest offered a $5k advance). No public terms for unknown or AI/engine-generated authors. Engine lines are a commodity, and buyers pay for a trusted name. LOW.
