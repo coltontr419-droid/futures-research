@@ -2381,3 +2381,9 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
   - This shows long-form AI sleep content still monetised after the 07-2025 inauthentic-content clarification (re-checked active 10-2026).
   - Against: the Fortune piece set off a flood of copies of this exact niche. YPP needs 1k subscribers and 4k watch hours first, and YouTube's 2026 "AI slop" stance puts automated channels at demonetisation risk.
   - #4 moves **LOW → LOW-MEDIUM** on this proof. Not MEDIUM-HIGH, because base rates are unknown and the niche is crowded.
+- (#356 base rate) **The founder's public incubator dashboard** (ranchen.org/incubator, MPV updated 10-22-2026) covers **11 AI-built free content sites** running on ads:
+  - **1 site (Open Exam Prep, 12-2025):** ≥ $10k/mo, 1.8M MPV.
+  - **4 sites from 02–03-2026:** "profitable", but at 7k–35k MPV each and **none has reached $1k/mo after 7–8 months**.
+  - **6 sites from 08–10-2026:** 0.3k–12k MPV, no or little revenue.
+  - The incubating sites together earned **≈ $613/mo** (7-day average × 30; AdSense + Adsterra), steady at $645–707 through 10-2026.
+- **Reading:** a skilled solo AI operator got **1 hit in 5 sites older than 6 months**. The other sites are worth tens of $/mo, and a new site "takes about 3 months before traffic starts". It's a real but slow, hit-driven portfolio play that fails the 1–2 week trend test. **Programmatic content sites: MEDIUM-LOW** (up from LOW for utility/structured-data sites only; generic AI content stays LOW).
