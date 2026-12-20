@@ -1377,3 +1377,15 @@ Source: the official T&C PDF (read in full), plus the Lenslist challenge page an
 - Perplexity Comet Plus: 80% of the $5/month subscriptions go to publishers. Joining is by email (publishers@perplexity.ai), with no sign of small-site intake.
 - ProRata/Gist: a 50/50 split, with about 500 deals, almost all large brands.
 - None pays AI-generated small sites today, and AI buyers want original data, not AI text. **Watch item:** if pay-per-crawl goes GA with open crawler demand, a site of *original structured data* (not AI prose) could earn per crawl with no ads. Re-check in Q2 2027.
+
+### 18 (re-check 12-19 late, now that a PC exists): FiveM scripts — stays LOW-MEDIUM, not upgraded
+- Context: Overwolf says **GTA V UGC payouts passed $115M in 2026 through Tebex**. Most of that is roleplay servers' own stores (perks and donations), not script sellers.
+- **Cfx Marketplace** (official, Rockstar/Cfx, opened 2026-01-12): **application-only, about 16 creators at launch and 39 by mid-September 2026**, and the criteria are unpublished. A newcomer won't get in quickly. Prices run $5.49–285.99, with bundles up to $389.99.
+- Own Tebex store: about a 15% fee for FiveM (5% + 10% publisher), with Asset Escrow protection. Discovery depends on our own Discord, the Cfx forum releases section and preview videos (faceless is fine).
+- Earnings claims ($2–10k/month) come only from course sellers. The market is crowded, with a leak culture and support load (text, AI-handleable).
+- Testing needs GTA V (about $15–30, inside budget). A 1–2 week trend is possible only if a forum release gets traction. Verdict unchanged.
+
+### 181. Other storefront and marketplace checks — all LOW
+- **Epic Games Store mobile self-publishing** (planned for Aug 2026; 88/12, or 0% with third-party payments; Web Shops keep 100% of the first $1M). Only about 30M mobile store downloads by March 2026, mostly for Fortnite, so there is no audience for indie apps. LOW.
+- **mod.io Marketplace (paid mods in console/PC games)**: **invitation-only**, and each studio gates creators (Partner Program). Creators get **20–40% of a UGC sale** after processor, studio and mod.io cuts. LOW.
+- **Overwolf (#94)**: the $400M for 2026 is mostly Tebex servers plus CurseForge mods. The app-developer share is unpublished. #94 stays MEDIUM-LOW. The PC removes the hardware block, but approval plus QA kills the 1–2 week trend, and big incumbents own the popular games.
