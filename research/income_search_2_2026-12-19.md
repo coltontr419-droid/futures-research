@@ -1756,3 +1756,8 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 274. Stream overlay / alert packs (Streamlabs library, OWN3D, Nerd or Die, Etsy) — CLOSED
 - Streamlabs: no self-serve listing (partnerships via email to BD, a people-facing step). Its library is bundled into the Ultra subscription and says overlays are "designed and developed by professional, human designers" (no AI art). OWN3D-type marketplaces reportedly keep 30–50 % (vendor claim). The Etsy and Fiverr overlay shelves are crowded. Closed.
+
+### 275. Craft patterns (knitting, crochet, cross-stitch, sewing) on Etsy, Ravelry, LoveCrafts, Ribblr — CLOSED, plus an Etsy-wide rule change
+- **Etsy, 10-22-2026: new AI guidelines ban AI-generated patterns, recipes and instructions** (knitting, crochet, sewing, embroidery, quilting, beading …), and **every listing must carry at least one unedited photo of the real item** (Digital Commerce 360, Value Added Resource, Fortune 11-02-2026). Enforcement is patchy (a fresh AI copy of a viral beanie appeared 6 days later), but the rule is there.
+- Ribblr: AI patterns "strictly prohibited" (100+ removed in 2026). LoveCrafts: requires AI-use disclosure in its designer handbook. Ravelry: no formal policy, but removes obvious AI patterns. Demand side: one designer's sales fell ≥ 50 % in 6 months, and in her poll 70 % of 2,000 followers no longer buy patterns on Etsy. Closed.
+- **Cross-cutting:** the Etsy "real photo" rule and the instructions ban also hurt the other Etsy digital routes in these notes (printables and party kits #266, planners and templates). Etsy is now a worse home for AI-made digital goods than when they were screened.
