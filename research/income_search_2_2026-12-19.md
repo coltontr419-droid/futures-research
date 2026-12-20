@@ -2440,3 +2440,11 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
 ### 361. Library lending pools (Hoopla pay-per-borrow, OverDrive/Libby, cloudLibrary via aggregators) — LOW for AI books
 - Hoopla pays per checkout and takes self-published books through aggregators. After the 404 Media investigation (02-2025) it **removed thousands of AI books and summary titles** and revised its collection policy. A 2026 Hoopla document reports **about 300 titles blocked every day** on quality grounds, flagged from AI-typical traits plus self-disclosure. Librarians' collection policies increasingly exclude AI books.
 - An AI catalogue would be filtered out of the channel. At best this is an add-on to #6 for human-edited books. LOW.
+
+### 362. Laptop-capability note for #136 (not a new avenue): Snap Web Lens games need neither Lens Studio nor the CLI
+- Snap docs (developers.snap.com/web-lenses/{home,publishing,faq,lens-plus,release-notes}, read 12-20):
+  - "You build it with standard web technology, zip the build output, and upload it through **My Lenses** … **You never open Lens Studio**." The FAQ answers "Do I need Lens Studio?" with "No".
+  - Limits: zip ≤ 8 MB, `index.html` ≤ 1 MB, fully offline, portrait, pointer input.
+  - Web Lens API timeline: 0.1.0 on 10-05-2026 (leaderboards, Bitmoji, storage); **0.2.0 on 11-23-2026 adds Lens+ (`snapchat.subscription`)** and haptics; 0.3.0 adds multiplayer and NPC Bitmoji. FAQ: "games, interactive stories, tools, toys" are all allowed.
+- **So the laptop** (ARM Chromebook, 2.7 GB RAM; it can't run the x64 Easy Lens CLI) **can build and upload Lens+-enrolled Web Lens games**: Node/Vite or plain canvas, tested on the phone over the local network, uploaded in the browser. It's the same payout pool and account as the PC Snap stream (Lens+ quota is about 300/mo).
+- This is a division-of-labour option inside the existing Snap avenue (laptop: Web Lens games; PC: camera lenses and AI Clips), **not a new avenue**, so it doesn't end the round-5 search. Mention it to the user as a side note.
