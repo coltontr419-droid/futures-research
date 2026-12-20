@@ -1583,3 +1583,7 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 232. GTA VI "Creator Platform" (future UGC economy) — WATCH (not open)
 - Rockstar is staffing a Creator Platform division (FiveM, RedM, Cfx Marketplace, "creator monetization tools") and has talked with top Roblox and Fortnite creators (Digiday). Reports expect community-hosted servers and a Roblox-like UGC economy in GTA VI, but nothing is confirmed: no tools, no split, possibly PC-only and later than the console launch. If it opens, it would be the largest new UGC pool since UEFN, and early entrants win. WATCH via Rockstar Newswire and Cfx; the user's Roblox experience transfers.
+
+### 233. Corporate e-learning libraries (Go1 content partners, OpenSesame publishers) — LOW, gated
+- **Go1**: premium-subscription revenue is pooled monthly and split by each partner's share of **time spent**, times the agreed rate ("passive income, no customer acquisition cost"), but rates vary by programme and territory, and volume-purchase deals carry no share. **OpenSesame**: 60–68k curated titles, a 39-point quality bar, expert review, multilingual on request, and 2,000+ AI-related courses added last year.
+- Against: partners are training companies onboarded through partnership managers (people-facing); there are no public rates or AI-content terms, buyers are enterprise L&D wanting accredited experts, and AI narration may not pass quality review. A usage-pool model is attractive, but entry is a B2B negotiation. LOW.
