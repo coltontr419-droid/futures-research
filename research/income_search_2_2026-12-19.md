@@ -1563,3 +1563,6 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 226. Seeking Alpha contributor articles — CLOSED
 - Paid from a monthly budget by Premium/PRO readership, exclusivity required. But **AI is banned "for any purpose" in writing, and the ban is strictly enforced** (AI articles fell from a 13 % peak in 10-2023 to ≈ 4 % after enforcement, per an HBS study). Incompatible with AI automation. Closed.
+
+### 227. Study-note upload platforms (Studocu, Studydrive, Docsity, Stuvia) — CLOSED
+- Studocu rewards uploads with premium access, not cash. Studydrive "Course Experts" earn up to €500 per semester from views. Docsity and Stuvia sell notes for a few dollars. They need real course notes from enrolled students (originality checks), and AI-written "notes" are academic-integrity grey. Tiny pools.
