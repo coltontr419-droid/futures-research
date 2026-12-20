@@ -1723,3 +1723,8 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 267. Chessable / chess-course platforms — LOW
 - Courses are quality-checked by Chessable and paid by commission. Authorship relies on chess credibility (titled players, contest winners; the 2024 contest offered a $5k advance). No public terms for unknown or AI/engine-generated authors. Engine lines are a commodity, and buyers pay for a trusted name. LOW.
+
+### 268. Godot Asset Store (official, store.godotengine.org) — WATCH-LOW
+- Went live in 05-2026 (beta), with full integration in Godot 4.7. **Paid assets aren't live yet.** The Foundation says paid assets will roll out "once we are happy with the new platform", starting with selected creators and then everyone. Its commission is "specified when uploading", with no percentage published. The Godot community is small and spends little on assets, so it's a weak payer even once paid assets open. Re-check in 2027 for paid-asset terms. LOW until then.
+
+- **Watch re-checks (12-20 ≈ 11:15 AM):** (a) **Reddit:** the Devvit docs page `earn-money/reddit_developer_funds` still redirects to the **H2-2026 Terms** article, so there are no 2027 terms yet. The H2 programme ends 12-31-2026, and the $1k migration bounty closed 11-30. Re-check early January. (b) **ChatGPT Apps:** digital goods and subscriptions are still not allowed inside apps (Sept–Oct 2026 reports). Instant Checkout is a private beta for selected merchants and physical goods. No change; still WATCH.
