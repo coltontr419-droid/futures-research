@@ -2420,3 +2420,10 @@ The user's rule: Snap and Astrocade are PC jobs, and the space isn't exhausted. 
   - Content-site incubator (#356): 1 in 5.
 - **Pattern confirmed:** open marketplaces give newcomers roughly 1–2 % odds. Only young, quota-limited engagement pools beat that, and the ones found so far (Snap, Astrocade, Poki) are PC jobs.
 - **Next directions:** new young pools (watch list), non-English pools that pay foreigners, and any 2027 relaunches (Devvit, Canva Premium Apps, Sekai or Wabi creator pay).
+
+### 359. #7 Shopify App Store re-test (live data plus a developer-forum census) — LOW, worse than before
+- A census posted on community.shopify.dev (10-28-2026, Patrick Jakubik, from every live listing) counted **29,245 apps from 18,376 partners**. **Half were released in 2026, and 80 % of the 2026 apps have zero reviews.** One vendor ("Unreact") has 201 apps. Shopify began removing hundreds of spam apps.
+- Another thread (10-05-2026): about **1,600 apps were added in a single month**, mostly AI clones in categories that already hold 1,000+ apps (discounts, upsell, SEO, analytics), with keyword-stuffed names and bought reviews.
+- **Demand is shrinking too:** developers report App Store traffic and installs **falling since 05–07-2026** as **Sidekick** (Shopify's AI) replaces app discovery and merchants vibe-code their own custom apps. One once-popular app went from 20+ installs a day to none in 6 days.
+- My own random sample of app pages (launch date plus review count; stopped early once the census turned up) matches this.
+- Supply is exploding while discovery is collapsing. LOW.
