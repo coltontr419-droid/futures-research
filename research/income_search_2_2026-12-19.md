@@ -1830,3 +1830,4 @@ The top of the ranking is unchanged (v7 + #172).
 
 ### 287. Interactive-story apps (Episode community authors, Chapters) — CLOSED
 - Episode's Writer Payment programme is "limited to our top writers" (gem-choice bonuses, read-based pay that decays after ≈ 60 days, per users). The company is "testing new methods" of paying authors, with no public rates. Nothing found for Chapters. Small, gated pools that are mostly hand-written by fans. Closed.
+- (#285 update) **Sekai** ($26M seed + A, 06-2026; 15M+ mini-apps, 200k+ made daily): creators **cannot monetise yet**; the CEO plans creator earnings "once creators build audiences", with no timeline. WATCH. If it launches pay, it'd be a second Astrocade-type pool (it will also be flooded: 200k apps a day).
