@@ -315,3 +315,8 @@ Search was short: 10 searches, 7 page-read tasks finished, 3 stopped. Two page r
 - AI MUSIC CHANNELS on YouTube: $1-5 per 1,000 views, main target of the "inauthentic" rule = LOW.
 - What Now Atlanta (new-restaurant news from permits): 17 years, 33 markets, earns from a partner program sold to suppliers = needs selling.
 - Restaurant-inspection look-ups: free public data, one TikTok creator went viral reading them, no income data, no new site in the US top 100k.
+### 36. FREE CRAFT-PATTERN TOOL — NEW, OPEN, not checked in depth (12-30, 9:20 AM CT)
+- makebead.com (free, turns a photo into a bead / cross-stitch / crochet / diamond-painting pattern in the browser; registered 03-30-2026, Google ads): not in the US list a year ago -> US top 100k in 08-2026 -> top 50k in 11-2026. Income, owner and traffic source unknown. One site only.
+### 13 update g. COMPANION SITES FADE: taskbarhero.wiki (16.3M visits in 06-2026, its first month, SiteData estimate) was at the bottom of the US top 1M in 08-2026 and is gone from the list in 11-2026. Good for a quick burst, not for steady income. 82-0.com also slid from top 10k (Aug) to top 50k (Nov).
+### 13 update h. WHAT THE ODDS MEAN: at 7 in 100 per launch, 12 launches give ~58% for at least one site in the US top 50k (~0.5-2.5M visits a month, where $10k/mo becomes possible) and ~15% for one in the top 10k. Assumes our games do as well as the average LISTED game and that launches are independent; new games per month went from ~20-46 (May-Sep) to 162 (Dec), so real odds may be lower.
+### SESSION NOTE: the search ran 2:55-6:04 AM CT on 12-30; the session then closed and nothing ran until 9:18 AM.
