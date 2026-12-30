@@ -199,3 +199,12 @@ Search was short: 10 searches, 7 page-read tasks finished, 3 stopped. Two page r
 - STAYING POWER: 18 listed games that were in the US top 50k in August: 18 of 18 still there in November; of 18 in the next band (top 100k), 17 held or rose, 1 fell out. (Includes some older sites.) Much steadier than YouTube breakouts.
 - CASE: 2 Minute Drill (Max Ashton, 20, student): built in two days after a tied NFL game, one X post (16M+ views), ~700,000 players on day one (his figure; Fox Sports 10-22-2026). His father's LinkedIn post claims 11M+ visits, ads + paid tiers, and that the business was SOLD to ICISIC Media (price not given, unconfirmed).
 - RISKS: hit-driven; trademark names (2 Minute Drill dropped "NFL" from its web address; "Krillion" and Pokemon names invite takedowns); ad networks need traffic first; clones crowd a wave within weeks.
+### 13 update b. INCOME OF GAME MAKERS: what is on record (searched 12-30, ~5 AM)
+- KRILLION (krillion.io): one anonymous 23-year-old ("kp"), launched 07-15-2026; ~6M daily players (his statement to Fast Company / The Observer, 11-2026); Similarweb est. 154.5M visits in October (4.7x September); Mediavine ads + $5 one-time unlock + merch. Income only modelled by mrrideas.com: $900k-3.6M/mo, low confidence. Idea = remix of the BBC quiz "Pointless" + a film meme.
+- 82-0 (NBA roster game): made by developer Roy Saar with PlayVault/Vaulty Studios (a company, not a lone builder). A blog claims "$1M annualized after 17 days", no source.
+- ACTORLE: creator says ~$3-4k/mo from ads (2024), down from the Wordle peak. ONLINE SOLITAIRE: ~$10k/mo (2022, creator). Harpagia (idle phone game, in-app purchases, no ads bought): $150k in a year, ~500-600 daily players, one Reddit post moved it from $1k to $10k/mo = in-app sales, close to "selling products".
+- ANUL AGARWAL: $13,210 in 10-2026 after four years; games $6,800 incl. many browser-game licences.
+- PORTAL ROUTE IS WEAK: decent casual HTML5 game on portals = $50-1,500/mo; 100k plays ~ $400/mo (pixelgamecraft.com, public benchmarks).
+- No public income found: Clues by Sam, Doctordle, rngdle, Era Ball, Better 82-0, Poople. MapTap (US top 5k) shows no ads and lives on a $14.99/yr plan.
+- OUT: Spawn creator fund (same model as Astrocade); Slotbound (selling a Steam game); "unblocked games" sites (no credible income evidence); RV complaint site (rvcrunch.com already does it).
+- 82-0 WAVE in the US list: goat-lab, 20-0, 2mindrills, 82-0, better-82-0, build-a-player, eraball in the top 50k; 84-0 in the top 100k; ~10 more in the top 500k.
