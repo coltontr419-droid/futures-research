@@ -288,3 +288,30 @@ Search was short: 10 searches, 7 page-read tasks finished, 3 stopped. Two page r
 - AUSTRALIA: three games already (Bushwalk, Reef Rush on krillionau.io, Boreen Australia). No news coverage or player numbers found.
 - Clock note: the "~6:30 AM" and "~7 AM" times in #13f and #25 are wrong; the real time was ~5:15-5:50 AM CT.
 ### 29. GAME SERVER LISTS (Hytale, Minecraft) — LOW: long-running lists are flat or falling in the US top 1M (minecraftservers.org 50k -> 100k in a year); the Hytale lists are not in the top 1M at all; they earn from sponsored slots ($5 minimum bid at one), no income published.
+### 25 update 3. WHICH PLACE FIRST: MINNESOTA OR MICHIGAN, NOT TEXAS (12-30 ~6:10 AM CT)
+- STATE PRIDE (YouGov, 5,400+ people, 19 states large enough to report): Minnesota 79% and Michigan 79% proud of their state (39% / 35% "very proud"), Virginia 72%, US average 58%, Texas only 46%, Missouri 30%. Local (city/town) pride: Minnesota 83%, Florida and Arizona 72%, Texas 64%.
+- Older check (Gallup 2013, 600 people per state, "best or one of the best places to live"): Montana and Alaska 77%, Utah 70%, Wyoming 69%, Texas 68%, Colorado 65%, Minnesota/Oregon/Vermont ~61%, Illinois 19%, Rhode Island 18%.
+- => MINNESOTA is high in both polls, has ~5.8M people (Ireland has ~5.4M), and no daily game was found for it. MICHIGAN is joint first in the newer poll with ~10M people and no game found (low in the 2013 poll).
+- Searches on 12-30 for Louisiana, Ohio, Wisconsin, Michigan, Philadelphia, Chicago, New Orleans, Minnesota, Boston, Kentucky, Buffalo found no local daily trivia game.
+- Boreen USA (us.boreen.ie, 11-28-2026) asks generic American questions (McDonald's menu, NFL teams), nothing local to one state.
+### 30. QUIZ / PERSONALITY-TEST SITES — big new traffic, but bought (LOW for us)
+- MEASURED: 410 new quiz/test/trivia domains in the US top 1M since 11-2025. personalityvibe.com, quizbreaks.com, vibquiz.com (all registered 05-2026) are in the US top 5,000, melodyquiz.com top 10,000: all four share ONE AdSense account. Nostalgia quizzes for older adults. Many others are numbered look-alikes (quizwinz, roboxquiz): the signature of ad arbitrage (buy cheap clicks, show many ads).
+- No proof of the profit; needs large ad budgets and risks AdSense bans => not for $100 a week.
+- The free version of the idea = one viral test: K-Test (Korea), 2 people at the start, "under 3 billion won" (~$2M) in total from display ads (founder-reported, ProvenStartups).
+### 31. LOTTERY SCRATCH-OFF ODDS SITES — OPEN, small: lottoedge.com US top 50k for a year (steady), scratchsmarter.com + scratchodds.com top 500k; free public data from ~43 states, updated daily; they earn from subscriptions. No income published; already 4+ good sites. lotteryusa.com and lotterypost.com are in the US top 1,000.
+### 32. AI SLEEP DOCUMENTARIES ON SPOTIFY + YOUTUBE — NEW, LOW-MEDIUM (owner's claim only)
+- WHY IT CAN PAY: Spotify pays Partner Program shows by listening TIME (50% of ads + a share for Premium video); people leave sleep shows on for hours. Entry: 3 episodes, 2,000 hours and 1,000 listeners in 30 days (official page). AI voices are not banned (only impersonation is, 05-2026).
+- CLAIM: "The Snoozetorian" (Wanner Aarts, who sells coaching): Spotify $627 in 04-2026 -> $10,658 in 09-2026; $22,285 in 28 days on YouTube. No independent proof found. He already had the YouTube audience and runs 3+ such shows.
+- YOUTUBE SIDE: Interstellar Dreams (joined 03-18-2026, 2-hour calm space videos, NASA pictures): 373k views/mo x $23 per 1,000 = ~$8,690/mo est. in 11-2026, BUT its newest upload is about a month old = it stopped right after YouTube's November crackdown. Bedtime History Relaxation (12-2025): 333k views/mo, never monetized, no upload for ~2 months. Still running: Sleepless Historian (720k subs, ~1M views on 24 uploads in 30 days), The Sleepy History Channel (07-2025, 359k views on 11 uploads).
+- CROWDING (measured in Apple's directory): 296 sleep-named shows, 92 with "history", 59 of those active in the last 30 days, several with 600+ episodes. 35% of all new podcast feeds were AI-made in 05-2026. Two human-voiced sleep shows are in Apple's US top 100 (#54, #93).
+### 33. YOUTUBE DOUBLES ITS ENTRY BAR ON 02-01-2027 — makes lead D weaker: new channels will need 1,000 subscribers + 8,000 qualified watch hours in 365 days (4,000 until 01-31) or 20M Shorts views in 90 days. In the November wave some creators also lost earnings already booked ($18,277 and $7,637, own reports).
+### 34. SELLING THE SITE LATER (exit value, measured on Empire Flippers sales since 07-2025)
+- Display-ad sites: 14 sold, median 30x monthly profit (profit median $3,774/mo -> price ~$115k). YouTube channels: 20 sold, median 20x. All types: 158 sold, 29x. Very few display-ad sites sold were younger than 18 months (2 of 14), so this is a later step, not month 2.
+### 35. MORE CASES (ProvenStartups, founder-reported unless noted)
+- Geo Games (GeoSports): ~$40k/mo in 2026: $30-35k from ads at 700,000 monthly users (~4.5 cents per user per month) + ~1,800 paying subscribers.
+- Boring directories (Frey Chu): 3 sites, 80,000-100,000 visitors a month in total, $2,300-3,000/mo for three years. His plasma-center site made only $1,521 in total. WaterfallHikes.com $1,400 total. CountryTaxCalc $1,000/mo. => directories work but small.
+- DiskPrices.com (one page of Amazon links sorted by price per terabyte): ~$5,000/mo (second-hand; the owner said > $500/mo in 2019).
+- AI "evolution of a city" time-lapse videos: ~$18 per 1,000 views, $6,000 from 400,000 views in total.
+- AI MUSIC CHANNELS on YouTube: $1-5 per 1,000 views, main target of the "inauthentic" rule = LOW.
+- What Now Atlanta (new-restaurant news from permits): 17 years, 33 markets, earns from a partner program sold to suppliers = needs selling.
+- Restaurant-inspection look-ups: free public data, one TikTok creator went viral reading them, no income data, no new site in the US top 100k.
