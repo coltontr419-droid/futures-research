@@ -624,3 +624,11 @@ Search was short: 10 searches, 7 page-read tasks finished, 3 stopped. Two page r
 - CRUNCH: pays USDC, US allowed (W-9), KYC before a prize; $1,000 a week with 1,310 entrants; the bigger contest feeds Bittensor's Synth subnet. ALPHANOVA: not a coin, up to $2,500 per two-week cycle, no country limit found, but its terms take a perpetual licence on every submission, winner or not.
 - NO: Numerai, FLock, Olas (own money staked); Morpheus (~$5,000 of coin traded a day); Virtuals (reward programme ran 02-11 to 03-23-2026, $1.02M, none since); Recall (shut down); Gensyn, Akash, io.net, Render, Nosana (graphics cards); Hypertensor (Bittensor-like subnets, no main network found yet).
 - LESSON: read the terms for a US ban BEFORE measuring pay.
+
+### 72. HOW VISITORS FIND DIRECTORIES AND STATE GAMES (the USER asked, logged 12-30 1:23 PM CT)
+- DIRECTORIES = SEARCH ENGINES, one page per town. SECOND INDEPENDENT NEWCOMER: quiltmap.com (registered 04-11-2026, not S.Ler) = US top 1M from 06-2026, top 500k from 10-2026; quiltshopatlas.com (S.Ler) is in the same niche and also top 500k, so one niche can carry two.
+- SEARCH CHECK (my search tool, not Google itself): "quilt shops near Loveland Ohio" = quiltmap.com's Loveland page first; "junkyards salvage yards in Toledo Ohio" = BBB first, then several small junkyard directories; "laundromats in Fresno CA" = MapQuest and BBB nearly everywhere; "shooting ranges in Georgia" = state agencies.
+- ABOVE US ON THE PAGE: Google's map box on 94.6% of near-me keywords (BrightEdge, 10-2026). AI answers are rare there: 4.0% of "[category] near me", 8.6% of "[category] [city]", 27.0% of "best [category] in [city]" (Synup, 53,900 result pages, 09-2026).
+- S.LER'S OWN WORDS (slergroup.com): trades "the large platforms ignore: salvage yards, laundromats, notaries, quilt shops, shooting ranges"; free dataset on GitHub, owners write in with corrections.
+- STATE GAMES = PEOPLE, NOT SEARCH: shared scores, private leagues, local press (evidence in #25). Needs a first push in the user's name: posts in state groups and e-mails to local reporters. Rules of r/Michigan and r/minnesota could not be read (blocked); Reddit groups set their own self-promotion rules.
+- FIT: directories need no promotion at all = better fit for this user; the game gives an answer sooner.
