@@ -639,3 +639,53 @@ Search was short: 10 searches, 7 page-read tasks finished, 3 stopped. Two page r
 - AGAINST TEXAS: only 46% proud of their state (Michigan 79%, YouGov, #25 update 3); one rival, Ten Gallon (registered 12-22-2026, one person + AI, private "posses", city scoreboard, no ads.txt, Ko-fi tips, questions loaded for 42 days; player count not public). Texas Monthly runs a daily crossword and Word Wrangler, no trivia.
 - FIELD ON 12-30: Jerseyillion (New Jersey) also has no ads yet; Uncommon Trivia (12-29) and Microsoft's Trivia For You (Windows, 12-15) are new general games = the window is closing.
 - PLAN: build now, user looks before paying for the address, launch Mon 01-04-2027 with posts and e-mails I write and the user sends, verdict Mon 01-18-2027. First ad payout late February at the earliest.
+
+## NEW ROUND from 12-30 1:36 PM CT: only routes we can work ON OUR OWN (no audience, no customers; a company, network or contest pays for the result)
+
+### 74. DRIPS WAVE / STELLAR WAVE (monthly pool for solved GitHub issues) — LOW, measured ≈ $1 per issue (logged 12-30 1:58 PM CT)
+- Real monthly pool: $60k (Jan–Mar), **$75,000 every month since April 2026** (Waves 4–12, drips.network/wave/stellar). Open to US adults, KYC with ID + selfie, paid by share of points (100/150/200 per issue). AI code is allowed if tested and understood.
+- **Measured with GitHub search (label "Stellar Wave", closed as completed inside each round):** 2,106 (Jan) → 30,868 (Apr) → 49,511 (Jul) → 68,434 (Nov) → **74,356 (Dec)**. So ≈ $1.01 per solved issue. Limits: 15 open applications, 4 issues per organisation, and a maintainer must assign you first. At 50–100 issues a month that is ≈ $50–100. Dead.
+
+### 75. RUST STANDARD LIBRARY VERIFICATION CONTEST (AWS + Rust Foundation) — LOW, real money but the queue is full (logged 12-30 1:58 PM CT)
+- Rewards are written in the challenge files: **≈ $230,000 across 18 open challenges with an amount** ($5k–$25k each), plus 2 "TBD". Anyone may enter, no meetings, pure proof writing (Kani, VeriFast, Flux). Earlier rewards: $10–20k each on 5 resolved ones.
+- **Measured queue:** > 130 open submissions, nearly every challenge has 3–8 rival solutions, many "complete" and AI-made at speed (one author opened about 15 in a week). A new challenge posted 11-02 had a full solution by 11-08. The first accepted complete solution wins, and reviews take months. Entering now = last in line.
+
+### 76. VESUVIUS CHALLENGE (reading burnt Roman scrolls from CT scans) — STRONGEST FIT SO FAR under the new rule; re-rated from #338 (LOW-MEDIUM) (logged 12-30 1:58 PM CT)
+- **Who pays:** Scroll Prize, Inc. (US non-profit). $2,487,250 paid since 2023 (its winners page). No audience, no customers, result judged from images/code. Open worldwide, US fine. All work must be open-sourced to collect.
+- **Paid in the last 3 months (winners page, counted):** ten $50,000 "First Letters" prizes (Oct 2, Nov 3, Dec 5) and monthly progress prizes of $40,500 (Sep), $40,750 (Oct), $38,000 (Nov). **One software engineer (Priyank Aranke) won three $50k prizes in Nov–Dec.** Another (Samir Lerognon) won $20k + $2.5k + $20k in Sep/Oct/Nov.
+- **Entries:** "almost 500 submissions in total" for the First Letters round (12-28 post), so ≈ 2 % won, ≈ $1,000 average per entry. That round is now fully awarded.
+- **AI does the work:** Aranke's write-up says AI agents traced most of the papyrus surface on their own and a "swarm of agents" fixed seams; the team itself runs research agents 24/7. Winners used free public models without retraining.
+- **Open now:** monthly progress prizes ($20,000 guaranteed to the best entry every month, others $250–$20,000; deadlines 12-31, 01-31 …); 3D ink detection $150,000 (deadline 01-10-2027); Scroll 1 title $50,000; 2027 grand prize $800k + $100k + $50k + $50k (06-25-2027).
+- **Needs:** an NVIDIA card with ≥ 10–12 GB (32 GB for whole-scroll fits) or a rented one; data streams from a public bucket. Fits $100/week of rented GPU.
+- **Catch:** irregular; small fixes earn $250–$500, the big awards go to 1–2 people a month; ≈ 380 code submissions a month on their GitHub.
+
+### SESSION NOTE (12-30 3:00 PM CT): the session that wrote #74-#76 was lost (laptop rebooted ~2:32 PM CT, scratch files gone). #77-#81 below were measured between 1:50 and 2:01 PM CT and are recovered from its transcript.
+
+### 77. BUG BOUNTIES WITH AI, 2026 FIGURES — real money at the top, no proof yet that a beginner gets it (recovered; measured 12-30 ~1:52 PM CT)
+- **Microsoft:** > $20 million to 562 researchers, 07-01-2025 to 06-30-2026 (year before: $17M to 344), 2,531 eligible reports = about $7,900 per accepted report and ~$35,600 per paid researcher (my division; says nothing about how many got $0). Largest single payout $200,000. $2.3M of it came from the Zero Day Quest event. Microsoft says AI use drove the rise in reports (The Register, 08-04-2026).
+- **Against us:** Microsoft's own agents ("Hyenas") found 225 Windows bugs, at ~$4,718 of AI fees per run on only 225 files. Curl stopped paying in January 2026 because of AI slop. No write-up found of a beginner earning steadily with Claude Code.
+- **Mozilla 0DIN (jailbreaks and flaws in AI models):** $500 / $2,500 / $5,000 / $15,000 per accepted finding, 61 models + 11 apps in scope; duplicates of medium or higher within 7 days split the money. Leaderboard: the busiest person has 157 submissions, the tenth 18; best acceptance quality 75 %, tenth 25 %. Rule on automation not found.
+- **ZDI (Trend):** buys bugs, US people OK (W-9), pays 2-3 weeks after an accepted offer. Submissions up 450 % in a year (April 2026).
+
+### 78. SOLANA ARBITRAGE BOTS — first live, measured pay table of a "work alone" route; MEDIUM-LOW until the newcomer question is answered (recovered; measured 12-30 ~1:55 PM CT, source mev.live public data)
+- **Whole market:** ~$89,000 a day so far in December, $116,000 in November, $323,000 in September, $490,000 in May 2025 = shrinking and uneven.
+- **Per wallet, last 7 days, after tips and fees (6,311 wallets):** median $0.01 a week. Pace of ≥ $1,000 a month: 95 wallets (1.5 %); ≥ $3,000: 52 (0.8 %); ≥ $10,000: 15 (0.24 %). The top wallet takes 38 %, the top ten 70 %.
+- **Per bot program (533):** ≥ $1,000 a month: 62 (12 %); ≥ $3,000: 37 (7 %); ≥ $10,000: 10 (2 %); 98 lose money.
+- **Newcomers do appear:** of 27 private programs earning ≥ $1,000 a month with a known launch date, 5 were launched in the last 30 days, 10 in the last 60, 12 in the last 90. OPEN QUESTION: new people, or old operators with a new version? (owner-wallet check was running when the session died)
+- Bitquery study (12 months to 08-29-2026, five other chains): 139M trades, $95.8M, 69 cents a trade; BNB Chain $21.8M, Base $6.0M, Arbitrum $1.0M in 2026; 47.7 % of trades book under a cent; 3 days in December 2025 = a quarter of BNB Chain's year. Robinhood Chain (2 months old then) had similar margins.
+- One team reports ~$5M in 8 months on HyperEVM (own account), margin fell from 0.15 % to 0.04 % as rivals came = the money is in NEW chains, early.
+
+### 79. HUTTER PRIZE (compress 1 GB of Wikipedia) — REVIVED, pure solo work, money moving fast; race against other AI users (recovered; measured 12-30 ~1:59 PM CT; old note said LOW)
+- **Who pays:** Marcus Hutter's fund, EUR 500,000 x relative improvement, minimum 1 % (~EUR 5,000). Anyone may enter; source must be published; 30-day public comment before the award.
+- **Awards in 2026:** EUR 5,050 (06-26, Marcouch + Orav), EUR 5,240 (07-19, Freelan), **EUR 37,300 (07-24, Ivanov, fx2-cmix-T, 100.42 MB)**. Before that one award every 1-3 years.
+- **Waiting in line (passed tests, public comment, Mahoney 12-18):** zmix 99.31 MB (09-14), cmix-neif 1.0 95.91 (10-05), beehive 94.71 (10-23), cmix-neif 2.0 93.39 (10-30), brainfreeze 92.38 (12-08). Under test: 91.34 and 91.43 MB (12-21/22). So the next entry must be about 90.4 MB or smaller.
+- Test run takes ~4 days on their machine. A member (Benny Goldstein) posted "A month of tests on top of cmix-neif and brainfreeze: what helped, and what to skip".
+
+### 80. OPEN MACHINE-LEARNING CONTESTS WITH CASH (recovered; mlcontests.com list, 12-30 ~1:58 PM CT)
+- Open now: Google "physical engineering" agents $400k (01-05), Google Quantum circuits $150k (01-20), NFL $100k (01-06), Kaggle Name That LLM $50k (01-13), Santa 2026 $50k (01-28), Squares in Squares $50k (07-18), browser-game agent $50k (03-01), PetFinder $50k (02-28), Novartis $50k (03-18), Crunch $52k (12-31), MYOCARDIA $27k (03-31).
+- All contests ending in 2026 on that list: ~$9.99M in 147 contests (my sum) = ~$833k a month for the whole world.
+- Google Quantum contest = automatic checker, rewards bit-twiddling by AI agents; runs on one CPU core. Entrant count not checked yet.
+
+### 81. PAY PER ACCEPTED AI-TRAINING TASK (recovered; 12-30 ~2:01 PM CT) — mostly closed to us by the no-interview rule
+- Labs pay $200-2,000 per task (Epoch AI, January 2026). Platforms hire by the hour ($50-125) after an AI or human interview = OUT by the user's rule.
+- Without an interview: Hashlist ("direct signup", pay per accepted task) = CHECK. Prime Intellect's open bounties are closed to new claims (read 11-30-2026 by a job board).
