@@ -283,3 +283,8 @@ Search was short: 10 searches, 7 page-read tasks finished, 3 stopped. Two page r
 ### 27. RULE-CHANGE TOOL SITES (overtime tax, tariffs, Medicaid work rules, SNAP) — LOW: apart from two election look-ups, no new independent site is above the US top 100k-500k; government pages take the traffic.
 ### 28. CLASSROOM TOOLS — distribution lesson, no income: shysafari.com (free noise meter by a teacher, registered 09-24-2026) is in the US top 10,000 after two months because teachers recommend it on TikTok; no ads. argosatlas.com (200,000 public live cameras on one map, registered 05-23-2026, US top 50k) earns from video ads + a paid plan = another "free public feeds on one page" case.
 
+### 25 update 2. PLACES OUTSIDE THE US STATES (12-30 ~5:45 AM CT)
+- QUEBEC: dailyQC already exists (French, hobby project on GitHub Pages, ~12-16-2026, seven questions, 25 seconds each, friend leaderboards). No news coverage or player numbers found.
+- AUSTRALIA: three games already (Bushwalk, Reef Rush on krillionau.io, Boreen Australia). No news coverage or player numbers found.
+- Clock note: the "~6:30 AM" and "~7 AM" times in #13f and #25 are wrong; the real time was ~5:15-5:50 AM CT.
+### 29. GAME SERVER LISTS (Hytale, Minecraft) — LOW: long-running lists are flat or falling in the US top 1M (minecraftservers.org 50k -> 100k in a year); the Hytale lists are not in the top 1M at all; they earn from sponsored slots ($5 minimum bid at one), no income published.
