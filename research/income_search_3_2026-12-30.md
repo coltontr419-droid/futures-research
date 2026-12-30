@@ -608,3 +608,10 @@ Search was short: 10 searches, 7 page-read tasks finished, 3 stopped. Two page r
 - HOBBY DAILY GAMES: one person has two in the US top 100k: hookeddailygame.com (fishing, registered 11-06-2026) and moonshotdailygame.com (10-03-2026); ads + $5 pass.
 - YARDSTICK: playzebra.io (US top 50k in 11-2026) showed 11,349 players on 12-05 (third-party page) = ~$2,500-3,500 a month at $0.007-0.01 per player (my arithmetic).
 ### STATUS: user asked for a stopping point and a report on 12-30 at ~12:32 PM CT. Timer deleted, search STOPPED. Nothing built, bought, opened or sent.
+
+### 70. MINING COINS OTHER THAN BITTENSOR (the USER asked, logged 12-30 12:50 PM CT) = NO for $10k
+- TODAY'S PAY (WhatToMine 12-30) less Texas home power at 15.9 cents/kWh, card power only: RTX 5090 $5.08 a day = ~$89 a month; RTX 4090 $3.92 = ~$80; RTX 5080 $2.57 = ~$55; RTX 4070 $1.41 = ~$29; RTX 3060 $0.50 = ~$7. All of it from one coin, Pearl (PRL). $10k = ~125 RTX 4090 (~$600,000 at the listed $4,799).
+- MACHINES: Antminer Z15 Pro (Zcash) $26.94 a day = ~$522 a month after power, lowest offer $4,750 (12-03), ~277 days to pay back if nothing changes; $10k = ~19 machines, ~$91,000, ~49 kW. Antminer X9 (Monero) ~$461 a month, price not checked. Bitcoin: hashprice ~$24, newest machine (S23 XP Hyd) LOSES ~$187 a month at Texas power prices.
+- DECAY: Pearl launched 04-27-2026; RTX 5090 ~$33.80 a day early, ~$17.19 weeks later (Tom's Hardware via Gate), ~$10 on 10-11 (MinerCompare), $5.08 now.
+- NEW-COIN MINING WITH RENTED CARDS: paid on Pearl for a few weeks (my arithmetic at launch pay and $0.40-0.72 an hour rent: ~$100-250 profit per $100 of rent; thin selling venues then). Now a rented 5090 loses ~$13 a day at the median price (Coinro 12-28). Quantus (09-09-2026): ~$8 a day on day one = below rental cost. 1 of 2 launches paid = gamble. Not measured: how often it paid over more launches.
+- CODE INSTEAD OF HARDWARE: Allora still the closest to Bittensor, ~$300-500 a month ceiling (checked 12-19, 23 topics now, pay not refreshed).
